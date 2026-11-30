@@ -4,6 +4,7 @@ Interior Web Transformer
 Six boundary transformers.
 A shared interior of sparse packet slots that is itself learned content.
 Writes are sparse (top-k attention); reads are full attention over packets.
+Packets persist across forward passes so the interior holds memory.
 """
 
 import torch
@@ -36,18 +37,19 @@ class BoundaryTransformer(nn.Module):
 
 class InteriorWeb(nn.Module):
     """
-    Shared interior: fixed packet slots that are learned content.
+    Shared interior: fixed packet slots that are learned content and persist.
     Sparse write via top-k attention deposit.
     Read via attention from boundary tokens to packets.
     """
 
-    def __init__(self, n_packets: int, d_model: int, top_k: int = 4):
+    def __init__(self, n_packets: int, d_model: int, top_k: int = 4, decay: float = 0.95):
         super().__init__()
         self.n_packets = n_packets
         self.d_model = d_model
         self.top_k = top_k
+        self.decay = decay
 
-        # Learnable packet content
+        # Learnable + persistent packet content
         self.packets = nn.Parameter(torch.randn(n_packets, d_model) * 0.02)
 
         # Projections for write (boundary summary -> query/key/value)
@@ -65,7 +67,7 @@ class InteriorWeb(nn.Module):
     def write(self, boundary_states: list[torch.Tensor]) -> torch.Tensor:
         """
         Sparse write: each boundary summary attends to packets, only top-k get the deposit.
-        Returns updated packets (functional, so gradients flow).
+        Returns updated packets (functional, so gradients flow through the current step).
         """
         # Summarize each boundary: [n_boundaries, D]
         summaries = torch.stack([s.mean(dim=(0, 1)) for s in boundary_states], dim=0)
@@ -84,11 +86,18 @@ class InteriorWeb(nn.Module):
         sparse_scores.scatter_(1, topk_idx, topk_vals)
         attn = F.softmax(sparse_scores, dim=-1)  # [6, P]
 
-        # Deposit: weighted update to packets (mean over boundaries)
+        # Deposit: weighted update to packets
         deposit = torch.matmul(attn.T, self.write_v(summaries))  # [P, D]
-        # Residual update with decay so packets stay stable
-        updated = 0.95 * self.packets + 0.05 * self.norm_packets(deposit)
+        # Residual update with decay so packets stay stable and accumulate
+        updated = self.decay * self.packets + (1.0 - self.decay) * self.norm_packets(deposit)
         return updated
+
+    def commit(self, updated_packets: torch.Tensor) -> None:
+        """Persist the updated packets for the next forward (memory)."""
+        # Detach so the optimizer sees the parameter update separately;
+        # gradients still flowed through the read that used this update.
+        with torch.no_grad():
+            self.packets.copy_(updated_packets)
 
     def read(self, boundary_state: torch.Tensor, packets: torch.Tensor) -> torch.Tensor:
         """
@@ -138,7 +147,7 @@ class InteriorWebTransformer(nn.Module):
         # Run all boundaries independently
         face_states = [boundary(x) for boundary in self.boundaries]
 
-        # Sparse write into interior (functional update)
+        # Sparse write into interior (functional update that gradients can flow through)
         updated_packets = self.interior.write(face_states)
 
         # Attention read from the updated interior back into each face
@@ -146,17 +155,24 @@ class InteriorWebTransformer(nn.Module):
             self.interior.read(fs, updated_packets) for fs in face_states
         ]
 
+        # Persist the new packet state for the next step (true memory)
+        self.interior.commit(updated_packets)
+
         # Concatenate for readout
         concat = torch.cat(face_states, dim=-1)  # [B, T, 6*D]
         logits = self.readout(concat)
         return logits
 
     def inspect(self, tokens: torch.Tensor):
-        """Return boundary states and current interior packets (after write)."""
+        """Return boundary states and current (persisted) interior packets."""
         x = self.embed(tokens)
         faces = [boundary(x) for boundary in self.boundaries]
-        updated = self.interior.write(faces)
-        return faces, updated.detach()
+        return faces, self.interior.packets.detach()
+
+    def reset_interior(self):
+        """Clear memory (useful between independent sequences)."""
+        with torch.no_grad():
+            self.interior.packets.normal_(0, 0.02)
 
 
 if __name__ == "__main__":
