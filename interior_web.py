@@ -3,6 +3,7 @@ Interior Web Transformer
 
 Six boundary transformers.
 A shared interior of sparse packet slots that is itself learned content.
+Writes are sparse (top-k attention); reads are full attention over packets.
 """
 
 import torch
@@ -35,45 +36,80 @@ class BoundaryTransformer(nn.Module):
 
 class InteriorWeb(nn.Module):
     """
-    Shared interior: a fixed number of packet slots.
-    Boundaries write sparsely into it; everyone reads a gated mix back.
-    The packets are content, not routing.
+    Shared interior: fixed packet slots that are learned content.
+    Sparse write via top-k attention deposit.
+    Read via attention from boundary tokens to packets.
     """
 
-    def __init__(self, n_packets: int, d_model: int):
+    def __init__(self, n_packets: int, d_model: int, top_k: int = 4):
         super().__init__()
         self.n_packets = n_packets
+        self.d_model = d_model
+        self.top_k = top_k
+
+        # Learnable packet content
         self.packets = nn.Parameter(torch.randn(n_packets, d_model) * 0.02)
 
-        # Write projection (boundary -> packet space)
-        self.write_proj = nn.Linear(d_model, d_model)
-        # Read projection (packet space -> boundary)
-        self.read_proj = nn.Linear(d_model, d_model)
+        # Projections for write (boundary summary -> query/key/value)
+        self.write_q = nn.Linear(d_model, d_model)
+        self.write_k = nn.Linear(d_model, d_model)
+        self.write_v = nn.Linear(d_model, d_model)
 
-        # Per-boundary gate for how much interior to mix in
-        self.read_gate = nn.Linear(d_model, 1)
+        # Projections for read (boundary tokens attend to packets)
+        self.read_q = nn.Linear(d_model, d_model)
+        self.read_k = nn.Linear(d_model, d_model)
+        self.read_v = nn.Linear(d_model, d_model)
 
-    def write(self, boundary_states: list[torch.Tensor]) -> None:
-        """
-        Sparse write: each boundary contributes to a soft selection of packets.
-        For the skeleton we do a simple mean deposit; later this becomes top-k or attention.
-        """
-        # boundary_states: list of 6 tensors [B, T, D]
-        # Collapse sequence and batch for a crude global write
-        stacked = torch.stack([s.mean(dim=(0, 1)) for s in boundary_states], dim=0)  # [6, D]
-        deposit = self.write_proj(stacked.mean(0))  # [D]
-        # Soft update all packets (placeholder for sparse)
-        self.packets.data = 0.99 * self.packets.data + 0.01 * deposit.unsqueeze(0)
+        self.norm_packets = nn.LayerNorm(d_model)
 
-    def read(self, boundary_state: torch.Tensor) -> torch.Tensor:
+    def write(self, boundary_states: list[torch.Tensor]) -> torch.Tensor:
         """
-        Each boundary reads a gated mix of the interior packets.
+        Sparse write: each boundary summary attends to packets, only top-k get the deposit.
+        Returns updated packets (functional, so gradients flow).
         """
-        # boundary_state: [B, T, D]
-        packet_mix = self.packets.mean(0)  # [D] — later: attention over packets
-        packet_mix = self.read_proj(packet_mix)  # [D]
-        gate = torch.sigmoid(self.read_gate(boundary_state.mean(dim=1, keepdim=True)))  # [B, 1, 1]
-        return boundary_state + gate * packet_mix
+        # Summarize each boundary: [n_boundaries, D]
+        summaries = torch.stack([s.mean(dim=(0, 1)) for s in boundary_states], dim=0)
+
+        # Queries from boundaries, keys/values from current packets
+        q = self.write_q(summaries)          # [6, D]
+        k = self.write_k(self.packets)       # [P, D]
+        v = self.write_v(self.packets)       # [P, D]
+
+        # Attention scores: boundaries -> packets
+        scores = torch.matmul(q, k.T) / (self.d_model ** 0.5)  # [6, P]
+
+        # Top-k sparse: keep only the highest scoring packets per boundary
+        topk_vals, topk_idx = scores.topk(self.top_k, dim=-1)  # [6, top_k]
+        sparse_scores = torch.full_like(scores, float("-inf"))
+        sparse_scores.scatter_(1, topk_idx, topk_vals)
+        attn = F.softmax(sparse_scores, dim=-1)  # [6, P]
+
+        # Deposit: weighted update to packets (mean over boundaries)
+        deposit = torch.matmul(attn.T, self.write_v(summaries))  # [P, D]
+        # Residual update with decay so packets stay stable
+        updated = 0.95 * self.packets + 0.05 * self.norm_packets(deposit)
+        return updated
+
+    def read(self, boundary_state: torch.Tensor, packets: torch.Tensor) -> torch.Tensor:
+        """
+        Attention read: each token in the boundary attends to the interior packets.
+        """
+        # boundary_state: [B, T, D], packets: [P, D]
+        B, T, D = boundary_state.shape
+        q = self.read_q(boundary_state)                 # [B, T, D]
+        k = self.read_k(packets).unsqueeze(0)           # [1, P, D]
+        v = self.read_v(packets).unsqueeze(0)           # [1, P, D]
+
+        # Expand keys/values for batch
+        k = k.expand(B, -1, -1)
+        v = v.expand(B, -1, -1)
+
+        scores = torch.matmul(q, k.transpose(-2, -1)) / (D ** 0.5)  # [B, T, P]
+        attn = F.softmax(scores, dim=-1)
+        mixed = torch.matmul(attn, v)  # [B, T, D]
+
+        # Residual mix
+        return boundary_state + mixed
 
 
 class InteriorWebTransformer(nn.Module):
@@ -85,27 +121,30 @@ class InteriorWebTransformer(nn.Module):
         d_ff: int = 512,
         n_packets: int = 32,
         n_boundaries: int = 6,
+        top_k: int = 4,
     ):
         super().__init__()
         self.embed = nn.Embedding(vocab_size, d_model)
         self.boundaries = nn.ModuleList(
             [BoundaryTransformer(d_model, n_heads, d_ff) for _ in range(n_boundaries)]
         )
-        self.interior = InteriorWeb(n_packets, d_model)
+        self.interior = InteriorWeb(n_packets, d_model, top_k=top_k)
         self.readout = nn.Linear(d_model * n_boundaries, vocab_size)
 
     def forward(self, tokens: torch.Tensor) -> torch.Tensor:
         # tokens: [B, T]
         x = self.embed(tokens)  # [B, T, D]
 
-        # Run all boundaries
+        # Run all boundaries independently
         face_states = [boundary(x) for boundary in self.boundaries]
 
-        # Write into interior (shared content)
-        self.interior.write(face_states)
+        # Sparse write into interior (functional update)
+        updated_packets = self.interior.write(face_states)
 
-        # Read entangled interior back into each face
-        face_states = [self.interior.read(fs) for fs in face_states]
+        # Attention read from the updated interior back into each face
+        face_states = [
+            self.interior.read(fs, updated_packets) for fs in face_states
+        ]
 
         # Concatenate for readout
         concat = torch.cat(face_states, dim=-1)  # [B, T, 6*D]
@@ -113,10 +152,11 @@ class InteriorWebTransformer(nn.Module):
         return logits
 
     def inspect(self, tokens: torch.Tensor):
-        """Return boundary states and current interior packets."""
+        """Return boundary states and current interior packets (after write)."""
         x = self.embed(tokens)
         faces = [boundary(x) for boundary in self.boundaries]
-        return faces, self.interior.packets.detach()
+        updated = self.interior.write(faces)
+        return faces, updated.detach()
 
 
 if __name__ == "__main__":
