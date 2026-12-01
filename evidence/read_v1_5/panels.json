@@ -1,0 +1,10540 @@
+{
+ "keyed": [
+  {
+   "trial_id": 0,
+   "replicate": "A",
+   "context_id": 0,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 29,
+   "donor_trial_id": 1,
+   "history": [
+    70258,
+    100,
+    29,
+    70022
+   ],
+   "delay": [
+    70150,
+    70318
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 1,
+   "replicate": "A",
+   "context_id": 0,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 25,
+   "donor_trial_id": 0,
+   "history": [
+    70258,
+    100,
+    25,
+    70022
+   ],
+   "delay": [
+    70150,
+    70318
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 2,
+   "replicate": "A",
+   "context_id": 0,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65565,
+   "donor_trial_id": 3,
+   "history": [
+    70258,
+    100,
+    65565,
+    70022
+   ],
+   "delay": [
+    70150,
+    70318
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 3,
+   "replicate": "A",
+   "context_id": 0,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65561,
+   "donor_trial_id": 2,
+   "history": [
+    70258,
+    100,
+    65561,
+    70022
+   ],
+   "delay": [
+    70150,
+    70318
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 4,
+   "replicate": "A",
+   "context_id": 1,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 28,
+   "donor_trial_id": 5,
+   "history": [
+    70131,
+    100,
+    28,
+    70182
+   ],
+   "delay": [
+    70260,
+    70058
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 5,
+   "replicate": "A",
+   "context_id": 1,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 4,
+   "donor_trial_id": 4,
+   "history": [
+    70131,
+    100,
+    4,
+    70182
+   ],
+   "delay": [
+    70260,
+    70058
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 6,
+   "replicate": "A",
+   "context_id": 1,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65564,
+   "donor_trial_id": 7,
+   "history": [
+    70131,
+    100,
+    65564,
+    70182
+   ],
+   "delay": [
+    70260,
+    70058
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 7,
+   "replicate": "A",
+   "context_id": 1,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65540,
+   "donor_trial_id": 6,
+   "history": [
+    70131,
+    100,
+    65540,
+    70182
+   ],
+   "delay": [
+    70260,
+    70058
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 8,
+   "replicate": "A",
+   "context_id": 2,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 2,
+   "donor_trial_id": 9,
+   "history": [
+    70027,
+    100,
+    2,
+    70478
+   ],
+   "delay": [
+    70108,
+    70096
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 9,
+   "replicate": "A",
+   "context_id": 2,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 23,
+   "donor_trial_id": 8,
+   "history": [
+    70027,
+    100,
+    23,
+    70478
+   ],
+   "delay": [
+    70108,
+    70096
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 10,
+   "replicate": "A",
+   "context_id": 2,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65538,
+   "donor_trial_id": 11,
+   "history": [
+    70027,
+    100,
+    65538,
+    70478
+   ],
+   "delay": [
+    70108,
+    70096
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 11,
+   "replicate": "A",
+   "context_id": 2,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65559,
+   "donor_trial_id": 10,
+   "history": [
+    70027,
+    100,
+    65559,
+    70478
+   ],
+   "delay": [
+    70108,
+    70096
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 12,
+   "replicate": "A",
+   "context_id": 3,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 0,
+   "donor_trial_id": 13,
+   "history": [
+    70492,
+    100,
+    0,
+    70312
+   ],
+   "delay": [
+    70054,
+    70208
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 13,
+   "replicate": "A",
+   "context_id": 3,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 26,
+   "donor_trial_id": 12,
+   "history": [
+    70492,
+    100,
+    26,
+    70312
+   ],
+   "delay": [
+    70054,
+    70208
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 14,
+   "replicate": "A",
+   "context_id": 3,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65536,
+   "donor_trial_id": 15,
+   "history": [
+    70492,
+    100,
+    65536,
+    70312
+   ],
+   "delay": [
+    70054,
+    70208
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 15,
+   "replicate": "A",
+   "context_id": 3,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65562,
+   "donor_trial_id": 14,
+   "history": [
+    70492,
+    100,
+    65562,
+    70312
+   ],
+   "delay": [
+    70054,
+    70208
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 16,
+   "replicate": "A",
+   "context_id": 4,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 18,
+   "donor_trial_id": 17,
+   "history": [
+    70402,
+    100,
+    18,
+    70500
+   ],
+   "delay": [
+    70420,
+    70493
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 17,
+   "replicate": "A",
+   "context_id": 4,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 13,
+   "donor_trial_id": 16,
+   "history": [
+    70402,
+    100,
+    13,
+    70500
+   ],
+   "delay": [
+    70420,
+    70493
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 18,
+   "replicate": "A",
+   "context_id": 4,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65554,
+   "donor_trial_id": 19,
+   "history": [
+    70402,
+    100,
+    65554,
+    70500
+   ],
+   "delay": [
+    70420,
+    70493
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 19,
+   "replicate": "A",
+   "context_id": 4,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65549,
+   "donor_trial_id": 18,
+   "history": [
+    70402,
+    100,
+    65549,
+    70500
+   ],
+   "delay": [
+    70420,
+    70493
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 20,
+   "replicate": "A",
+   "context_id": 5,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 16,
+   "donor_trial_id": 21,
+   "history": [
+    70112,
+    100,
+    16,
+    70093
+   ],
+   "delay": [
+    70191,
+    70250
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 21,
+   "replicate": "A",
+   "context_id": 5,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 21,
+   "donor_trial_id": 20,
+   "history": [
+    70112,
+    100,
+    21,
+    70093
+   ],
+   "delay": [
+    70191,
+    70250
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 22,
+   "replicate": "A",
+   "context_id": 5,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65552,
+   "donor_trial_id": 23,
+   "history": [
+    70112,
+    100,
+    65552,
+    70093
+   ],
+   "delay": [
+    70191,
+    70250
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 23,
+   "replicate": "A",
+   "context_id": 5,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65557,
+   "donor_trial_id": 22,
+   "history": [
+    70112,
+    100,
+    65557,
+    70093
+   ],
+   "delay": [
+    70191,
+    70250
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 24,
+   "replicate": "A",
+   "context_id": 6,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 15,
+   "donor_trial_id": 25,
+   "history": [
+    70302,
+    100,
+    15,
+    70229
+   ],
+   "delay": [
+    70248,
+    70504
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 25,
+   "replicate": "A",
+   "context_id": 6,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 1,
+   "donor_trial_id": 24,
+   "history": [
+    70302,
+    100,
+    1,
+    70229
+   ],
+   "delay": [
+    70248,
+    70504
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 26,
+   "replicate": "A",
+   "context_id": 6,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65551,
+   "donor_trial_id": 27,
+   "history": [
+    70302,
+    100,
+    65551,
+    70229
+   ],
+   "delay": [
+    70248,
+    70504
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 27,
+   "replicate": "A",
+   "context_id": 6,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65537,
+   "donor_trial_id": 26,
+   "history": [
+    70302,
+    100,
+    65537,
+    70229
+   ],
+   "delay": [
+    70248,
+    70504
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 28,
+   "replicate": "A",
+   "context_id": 7,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 24,
+   "donor_trial_id": 29,
+   "history": [
+    70455,
+    100,
+    24,
+    70364
+   ],
+   "delay": [
+    70495,
+    70125
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 29,
+   "replicate": "A",
+   "context_id": 7,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 14,
+   "donor_trial_id": 28,
+   "history": [
+    70455,
+    100,
+    14,
+    70364
+   ],
+   "delay": [
+    70495,
+    70125
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 30,
+   "replicate": "A",
+   "context_id": 7,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65560,
+   "donor_trial_id": 31,
+   "history": [
+    70455,
+    100,
+    65560,
+    70364
+   ],
+   "delay": [
+    70495,
+    70125
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 31,
+   "replicate": "A",
+   "context_id": 7,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65550,
+   "donor_trial_id": 30,
+   "history": [
+    70455,
+    100,
+    65550,
+    70364
+   ],
+   "delay": [
+    70495,
+    70125
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 32,
+   "replicate": "A",
+   "context_id": 8,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 10,
+   "donor_trial_id": 33,
+   "history": [
+    70381,
+    100,
+    10,
+    70451
+   ],
+   "delay": [
+    70333,
+    70053
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 33,
+   "replicate": "A",
+   "context_id": 8,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 8,
+   "donor_trial_id": 32,
+   "history": [
+    70381,
+    100,
+    8,
+    70451
+   ],
+   "delay": [
+    70333,
+    70053
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 34,
+   "replicate": "A",
+   "context_id": 8,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65546,
+   "donor_trial_id": 35,
+   "history": [
+    70381,
+    100,
+    65546,
+    70451
+   ],
+   "delay": [
+    70333,
+    70053
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 35,
+   "replicate": "A",
+   "context_id": 8,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65544,
+   "donor_trial_id": 34,
+   "history": [
+    70381,
+    100,
+    65544,
+    70451
+   ],
+   "delay": [
+    70333,
+    70053
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 36,
+   "replicate": "A",
+   "context_id": 9,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 11,
+   "donor_trial_id": 37,
+   "history": [
+    70173,
+    100,
+    11,
+    70012
+   ],
+   "delay": [
+    70065,
+    70334
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 37,
+   "replicate": "A",
+   "context_id": 9,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 27,
+   "donor_trial_id": 36,
+   "history": [
+    70173,
+    100,
+    27,
+    70012
+   ],
+   "delay": [
+    70065,
+    70334
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 38,
+   "replicate": "A",
+   "context_id": 9,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65547,
+   "donor_trial_id": 39,
+   "history": [
+    70173,
+    100,
+    65547,
+    70012
+   ],
+   "delay": [
+    70065,
+    70334
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 39,
+   "replicate": "A",
+   "context_id": 9,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65563,
+   "donor_trial_id": 38,
+   "history": [
+    70173,
+    100,
+    65563,
+    70012
+   ],
+   "delay": [
+    70065,
+    70334
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 40,
+   "replicate": "A",
+   "context_id": 10,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 31,
+   "donor_trial_id": 41,
+   "history": [
+    70290,
+    100,
+    31,
+    70328
+   ],
+   "delay": [
+    70045,
+    70415
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 41,
+   "replicate": "A",
+   "context_id": 10,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 9,
+   "donor_trial_id": 40,
+   "history": [
+    70290,
+    100,
+    9,
+    70328
+   ],
+   "delay": [
+    70045,
+    70415
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 42,
+   "replicate": "A",
+   "context_id": 10,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65567,
+   "donor_trial_id": 43,
+   "history": [
+    70290,
+    100,
+    65567,
+    70328
+   ],
+   "delay": [
+    70045,
+    70415
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 43,
+   "replicate": "A",
+   "context_id": 10,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65545,
+   "donor_trial_id": 42,
+   "history": [
+    70290,
+    100,
+    65545,
+    70328
+   ],
+   "delay": [
+    70045,
+    70415
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 44,
+   "replicate": "A",
+   "context_id": 11,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 3,
+   "donor_trial_id": 45,
+   "history": [
+    70103,
+    100,
+    3,
+    70240
+   ],
+   "delay": [
+    70135,
+    70141
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 45,
+   "replicate": "A",
+   "context_id": 11,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 30,
+   "donor_trial_id": 44,
+   "history": [
+    70103,
+    100,
+    30,
+    70240
+   ],
+   "delay": [
+    70135,
+    70141
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 46,
+   "replicate": "A",
+   "context_id": 11,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65539,
+   "donor_trial_id": 47,
+   "history": [
+    70103,
+    100,
+    65539,
+    70240
+   ],
+   "delay": [
+    70135,
+    70141
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 47,
+   "replicate": "A",
+   "context_id": 11,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65566,
+   "donor_trial_id": 46,
+   "history": [
+    70103,
+    100,
+    65566,
+    70240
+   ],
+   "delay": [
+    70135,
+    70141
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 48,
+   "replicate": "A",
+   "context_id": 12,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 6,
+   "donor_trial_id": 49,
+   "history": [
+    70305,
+    100,
+    6,
+    70425
+   ],
+   "delay": [
+    70227,
+    70167
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 49,
+   "replicate": "A",
+   "context_id": 12,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 7,
+   "donor_trial_id": 48,
+   "history": [
+    70305,
+    100,
+    7,
+    70425
+   ],
+   "delay": [
+    70227,
+    70167
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 50,
+   "replicate": "A",
+   "context_id": 12,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65542,
+   "donor_trial_id": 51,
+   "history": [
+    70305,
+    100,
+    65542,
+    70425
+   ],
+   "delay": [
+    70227,
+    70167
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 51,
+   "replicate": "A",
+   "context_id": 12,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65543,
+   "donor_trial_id": 50,
+   "history": [
+    70305,
+    100,
+    65543,
+    70425
+   ],
+   "delay": [
+    70227,
+    70167
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 52,
+   "replicate": "A",
+   "context_id": 13,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 22,
+   "donor_trial_id": 53,
+   "history": [
+    70014,
+    100,
+    22,
+    70223
+   ],
+   "delay": [
+    70088,
+    70017
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 53,
+   "replicate": "A",
+   "context_id": 13,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 17,
+   "donor_trial_id": 52,
+   "history": [
+    70014,
+    100,
+    17,
+    70223
+   ],
+   "delay": [
+    70088,
+    70017
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 54,
+   "replicate": "A",
+   "context_id": 13,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65558,
+   "donor_trial_id": 55,
+   "history": [
+    70014,
+    100,
+    65558,
+    70223
+   ],
+   "delay": [
+    70088,
+    70017
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 55,
+   "replicate": "A",
+   "context_id": 13,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65553,
+   "donor_trial_id": 54,
+   "history": [
+    70014,
+    100,
+    65553,
+    70223
+   ],
+   "delay": [
+    70088,
+    70017
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 56,
+   "replicate": "A",
+   "context_id": 14,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 20,
+   "donor_trial_id": 57,
+   "history": [
+    70179,
+    100,
+    20,
+    70156
+   ],
+   "delay": [
+    70070,
+    70030
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 57,
+   "replicate": "A",
+   "context_id": 14,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 12,
+   "donor_trial_id": 56,
+   "history": [
+    70179,
+    100,
+    12,
+    70156
+   ],
+   "delay": [
+    70070,
+    70030
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 58,
+   "replicate": "A",
+   "context_id": 14,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65556,
+   "donor_trial_id": 59,
+   "history": [
+    70179,
+    100,
+    65556,
+    70156
+   ],
+   "delay": [
+    70070,
+    70030
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 59,
+   "replicate": "A",
+   "context_id": 14,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65548,
+   "donor_trial_id": 58,
+   "history": [
+    70179,
+    100,
+    65548,
+    70156
+   ],
+   "delay": [
+    70070,
+    70030
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 60,
+   "replicate": "A",
+   "context_id": 15,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 19,
+   "donor_trial_id": 61,
+   "history": [
+    70345,
+    100,
+    19,
+    70335
+   ],
+   "delay": [
+    70476,
+    70105
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 61,
+   "replicate": "A",
+   "context_id": 15,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 5,
+   "donor_trial_id": 60,
+   "history": [
+    70345,
+    100,
+    5,
+    70335
+   ],
+   "delay": [
+    70476,
+    70105
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 62,
+   "replicate": "A",
+   "context_id": 15,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65555,
+   "donor_trial_id": 63,
+   "history": [
+    70345,
+    100,
+    65555,
+    70335
+   ],
+   "delay": [
+    70476,
+    70105
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 63,
+   "replicate": "A",
+   "context_id": 15,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65541,
+   "donor_trial_id": 62,
+   "history": [
+    70345,
+    100,
+    65541,
+    70335
+   ],
+   "delay": [
+    70476,
+    70105
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 64,
+   "replicate": "B",
+   "context_id": 16,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 11,
+   "donor_trial_id": 65,
+   "history": [
+    71346,
+    100,
+    11,
+    71032
+   ],
+   "delay": [
+    71232,
+    71499
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 65,
+   "replicate": "B",
+   "context_id": 16,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 9,
+   "donor_trial_id": 64,
+   "history": [
+    71346,
+    100,
+    9,
+    71032
+   ],
+   "delay": [
+    71232,
+    71499
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 66,
+   "replicate": "B",
+   "context_id": 16,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65579,
+   "donor_trial_id": 67,
+   "history": [
+    71346,
+    100,
+    65579,
+    71032
+   ],
+   "delay": [
+    71232,
+    71499
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 67,
+   "replicate": "B",
+   "context_id": 16,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65577,
+   "donor_trial_id": 66,
+   "history": [
+    71346,
+    100,
+    65577,
+    71032
+   ],
+   "delay": [
+    71232,
+    71499
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 68,
+   "replicate": "B",
+   "context_id": 17,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 4,
+   "donor_trial_id": 69,
+   "history": [
+    71478,
+    100,
+    4,
+    71072
+   ],
+   "delay": [
+    71117,
+    71175
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 69,
+   "replicate": "B",
+   "context_id": 17,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 23,
+   "donor_trial_id": 68,
+   "history": [
+    71478,
+    100,
+    23,
+    71072
+   ],
+   "delay": [
+    71117,
+    71175
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 70,
+   "replicate": "B",
+   "context_id": 17,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65572,
+   "donor_trial_id": 71,
+   "history": [
+    71478,
+    100,
+    65572,
+    71072
+   ],
+   "delay": [
+    71117,
+    71175
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 71,
+   "replicate": "B",
+   "context_id": 17,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65591,
+   "donor_trial_id": 70,
+   "history": [
+    71478,
+    100,
+    65591,
+    71072
+   ],
+   "delay": [
+    71117,
+    71175
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 72,
+   "replicate": "B",
+   "context_id": 18,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 13,
+   "donor_trial_id": 73,
+   "history": [
+    71413,
+    100,
+    13,
+    71308
+   ],
+   "delay": [
+    71370,
+    71511
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 73,
+   "replicate": "B",
+   "context_id": 18,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 25,
+   "donor_trial_id": 72,
+   "history": [
+    71413,
+    100,
+    25,
+    71308
+   ],
+   "delay": [
+    71370,
+    71511
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 74,
+   "replicate": "B",
+   "context_id": 18,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65581,
+   "donor_trial_id": 75,
+   "history": [
+    71413,
+    100,
+    65581,
+    71308
+   ],
+   "delay": [
+    71370,
+    71511
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 75,
+   "replicate": "B",
+   "context_id": 18,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65593,
+   "donor_trial_id": 74,
+   "history": [
+    71413,
+    100,
+    65593,
+    71308
+   ],
+   "delay": [
+    71370,
+    71511
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 76,
+   "replicate": "B",
+   "context_id": 19,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 26,
+   "donor_trial_id": 77,
+   "history": [
+    71221,
+    100,
+    26,
+    71509
+   ],
+   "delay": [
+    71065,
+    71095
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 77,
+   "replicate": "B",
+   "context_id": 19,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 6,
+   "donor_trial_id": 76,
+   "history": [
+    71221,
+    100,
+    6,
+    71509
+   ],
+   "delay": [
+    71065,
+    71095
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 78,
+   "replicate": "B",
+   "context_id": 19,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65594,
+   "donor_trial_id": 79,
+   "history": [
+    71221,
+    100,
+    65594,
+    71509
+   ],
+   "delay": [
+    71065,
+    71095
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 79,
+   "replicate": "B",
+   "context_id": 19,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65574,
+   "donor_trial_id": 78,
+   "history": [
+    71221,
+    100,
+    65574,
+    71509
+   ],
+   "delay": [
+    71065,
+    71095
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 80,
+   "replicate": "B",
+   "context_id": 20,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 20,
+   "donor_trial_id": 81,
+   "history": [
+    71428,
+    100,
+    20,
+    71228
+   ],
+   "delay": [
+    71501,
+    71173
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 81,
+   "replicate": "B",
+   "context_id": 20,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 0,
+   "donor_trial_id": 80,
+   "history": [
+    71428,
+    100,
+    0,
+    71228
+   ],
+   "delay": [
+    71501,
+    71173
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 82,
+   "replicate": "B",
+   "context_id": 20,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65588,
+   "donor_trial_id": 83,
+   "history": [
+    71428,
+    100,
+    65588,
+    71228
+   ],
+   "delay": [
+    71501,
+    71173
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 83,
+   "replicate": "B",
+   "context_id": 20,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65568,
+   "donor_trial_id": 82,
+   "history": [
+    71428,
+    100,
+    65568,
+    71228
+   ],
+   "delay": [
+    71501,
+    71173
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 84,
+   "replicate": "B",
+   "context_id": 21,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 24,
+   "donor_trial_id": 85,
+   "history": [
+    71479,
+    100,
+    24,
+    71285
+   ],
+   "delay": [
+    71025,
+    71100
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 85,
+   "replicate": "B",
+   "context_id": 21,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 14,
+   "donor_trial_id": 84,
+   "history": [
+    71479,
+    100,
+    14,
+    71285
+   ],
+   "delay": [
+    71025,
+    71100
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 86,
+   "replicate": "B",
+   "context_id": 21,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65592,
+   "donor_trial_id": 87,
+   "history": [
+    71479,
+    100,
+    65592,
+    71285
+   ],
+   "delay": [
+    71025,
+    71100
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 87,
+   "replicate": "B",
+   "context_id": 21,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65582,
+   "donor_trial_id": 86,
+   "history": [
+    71479,
+    100,
+    65582,
+    71285
+   ],
+   "delay": [
+    71025,
+    71100
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 88,
+   "replicate": "B",
+   "context_id": 22,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 30,
+   "donor_trial_id": 89,
+   "history": [
+    71477,
+    100,
+    30,
+    71326
+   ],
+   "delay": [
+    71364,
+    71059
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 89,
+   "replicate": "B",
+   "context_id": 22,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 31,
+   "donor_trial_id": 88,
+   "history": [
+    71477,
+    100,
+    31,
+    71326
+   ],
+   "delay": [
+    71364,
+    71059
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 90,
+   "replicate": "B",
+   "context_id": 22,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65598,
+   "donor_trial_id": 91,
+   "history": [
+    71477,
+    100,
+    65598,
+    71326
+   ],
+   "delay": [
+    71364,
+    71059
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 91,
+   "replicate": "B",
+   "context_id": 22,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65599,
+   "donor_trial_id": 90,
+   "history": [
+    71477,
+    100,
+    65599,
+    71326
+   ],
+   "delay": [
+    71364,
+    71059
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 92,
+   "replicate": "B",
+   "context_id": 23,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 2,
+   "donor_trial_id": 93,
+   "history": [
+    71362,
+    100,
+    2,
+    71170
+   ],
+   "delay": [
+    71525,
+    71333
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 93,
+   "replicate": "B",
+   "context_id": 23,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 12,
+   "donor_trial_id": 92,
+   "history": [
+    71362,
+    100,
+    12,
+    71170
+   ],
+   "delay": [
+    71525,
+    71333
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 94,
+   "replicate": "B",
+   "context_id": 23,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65570,
+   "donor_trial_id": 95,
+   "history": [
+    71362,
+    100,
+    65570,
+    71170
+   ],
+   "delay": [
+    71525,
+    71333
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 95,
+   "replicate": "B",
+   "context_id": 23,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65580,
+   "donor_trial_id": 94,
+   "history": [
+    71362,
+    100,
+    65580,
+    71170
+   ],
+   "delay": [
+    71525,
+    71333
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 96,
+   "replicate": "B",
+   "context_id": 24,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 22,
+   "donor_trial_id": 97,
+   "history": [
+    71431,
+    100,
+    22,
+    71434
+   ],
+   "delay": [
+    71254,
+    71037
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 97,
+   "replicate": "B",
+   "context_id": 24,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 21,
+   "donor_trial_id": 96,
+   "history": [
+    71431,
+    100,
+    21,
+    71434
+   ],
+   "delay": [
+    71254,
+    71037
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 98,
+   "replicate": "B",
+   "context_id": 24,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65590,
+   "donor_trial_id": 99,
+   "history": [
+    71431,
+    100,
+    65590,
+    71434
+   ],
+   "delay": [
+    71254,
+    71037
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 99,
+   "replicate": "B",
+   "context_id": 24,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65589,
+   "donor_trial_id": 98,
+   "history": [
+    71431,
+    100,
+    65589,
+    71434
+   ],
+   "delay": [
+    71254,
+    71037
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 100,
+   "replicate": "B",
+   "context_id": 25,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 28,
+   "donor_trial_id": 101,
+   "history": [
+    71249,
+    100,
+    28,
+    71264
+   ],
+   "delay": [
+    71239,
+    71519
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 101,
+   "replicate": "B",
+   "context_id": 25,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 5,
+   "donor_trial_id": 100,
+   "history": [
+    71249,
+    100,
+    5,
+    71264
+   ],
+   "delay": [
+    71239,
+    71519
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 102,
+   "replicate": "B",
+   "context_id": 25,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65596,
+   "donor_trial_id": 103,
+   "history": [
+    71249,
+    100,
+    65596,
+    71264
+   ],
+   "delay": [
+    71239,
+    71519
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 103,
+   "replicate": "B",
+   "context_id": 25,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65573,
+   "donor_trial_id": 102,
+   "history": [
+    71249,
+    100,
+    65573,
+    71264
+   ],
+   "delay": [
+    71239,
+    71519
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 104,
+   "replicate": "B",
+   "context_id": 26,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 29,
+   "donor_trial_id": 105,
+   "history": [
+    71092,
+    100,
+    29,
+    71188
+   ],
+   "delay": [
+    71379,
+    71377
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 105,
+   "replicate": "B",
+   "context_id": 26,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 10,
+   "donor_trial_id": 104,
+   "history": [
+    71092,
+    100,
+    10,
+    71188
+   ],
+   "delay": [
+    71379,
+    71377
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 106,
+   "replicate": "B",
+   "context_id": 26,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65597,
+   "donor_trial_id": 107,
+   "history": [
+    71092,
+    100,
+    65597,
+    71188
+   ],
+   "delay": [
+    71379,
+    71377
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 107,
+   "replicate": "B",
+   "context_id": 26,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65578,
+   "donor_trial_id": 106,
+   "history": [
+    71092,
+    100,
+    65578,
+    71188
+   ],
+   "delay": [
+    71379,
+    71377
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 108,
+   "replicate": "B",
+   "context_id": 27,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 17,
+   "donor_trial_id": 109,
+   "history": [
+    71069,
+    100,
+    17,
+    71288
+   ],
+   "delay": [
+    71368,
+    71048
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 109,
+   "replicate": "B",
+   "context_id": 27,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 1,
+   "donor_trial_id": 108,
+   "history": [
+    71069,
+    100,
+    1,
+    71288
+   ],
+   "delay": [
+    71368,
+    71048
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 110,
+   "replicate": "B",
+   "context_id": 27,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65585,
+   "donor_trial_id": 111,
+   "history": [
+    71069,
+    100,
+    65585,
+    71288
+   ],
+   "delay": [
+    71368,
+    71048
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 111,
+   "replicate": "B",
+   "context_id": 27,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65569,
+   "donor_trial_id": 110,
+   "history": [
+    71069,
+    100,
+    65569,
+    71288
+   ],
+   "delay": [
+    71368,
+    71048
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 112,
+   "replicate": "B",
+   "context_id": 28,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 8,
+   "donor_trial_id": 113,
+   "history": [
+    71396,
+    100,
+    8,
+    71233
+   ],
+   "delay": [
+    71098,
+    71223
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 113,
+   "replicate": "B",
+   "context_id": 28,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 3,
+   "donor_trial_id": 112,
+   "history": [
+    71396,
+    100,
+    3,
+    71233
+   ],
+   "delay": [
+    71098,
+    71223
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 114,
+   "replicate": "B",
+   "context_id": 28,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65576,
+   "donor_trial_id": 115,
+   "history": [
+    71396,
+    100,
+    65576,
+    71233
+   ],
+   "delay": [
+    71098,
+    71223
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 115,
+   "replicate": "B",
+   "context_id": 28,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65571,
+   "donor_trial_id": 114,
+   "history": [
+    71396,
+    100,
+    65571,
+    71233
+   ],
+   "delay": [
+    71098,
+    71223
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 116,
+   "replicate": "B",
+   "context_id": 29,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 18,
+   "donor_trial_id": 117,
+   "history": [
+    71061,
+    100,
+    18,
+    71334
+   ],
+   "delay": [
+    71270,
+    71441
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 117,
+   "replicate": "B",
+   "context_id": 29,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 15,
+   "donor_trial_id": 116,
+   "history": [
+    71061,
+    100,
+    15,
+    71334
+   ],
+   "delay": [
+    71270,
+    71441
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 118,
+   "replicate": "B",
+   "context_id": 29,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65586,
+   "donor_trial_id": 119,
+   "history": [
+    71061,
+    100,
+    65586,
+    71334
+   ],
+   "delay": [
+    71270,
+    71441
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 119,
+   "replicate": "B",
+   "context_id": 29,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65583,
+   "donor_trial_id": 118,
+   "history": [
+    71061,
+    100,
+    65583,
+    71334
+   ],
+   "delay": [
+    71270,
+    71441
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 120,
+   "replicate": "B",
+   "context_id": 30,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 16,
+   "donor_trial_id": 121,
+   "history": [
+    71096,
+    100,
+    16,
+    71443
+   ],
+   "delay": [
+    71449,
+    71081
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 121,
+   "replicate": "B",
+   "context_id": 30,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 7,
+   "donor_trial_id": 120,
+   "history": [
+    71096,
+    100,
+    7,
+    71443
+   ],
+   "delay": [
+    71449,
+    71081
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 122,
+   "replicate": "B",
+   "context_id": 30,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65584,
+   "donor_trial_id": 123,
+   "history": [
+    71096,
+    100,
+    65584,
+    71443
+   ],
+   "delay": [
+    71449,
+    71081
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 123,
+   "replicate": "B",
+   "context_id": 30,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65575,
+   "donor_trial_id": 122,
+   "history": [
+    71096,
+    100,
+    65575,
+    71443
+   ],
+   "delay": [
+    71449,
+    71081
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 124,
+   "replicate": "B",
+   "context_id": 31,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 27,
+   "donor_trial_id": 125,
+   "history": [
+    71079,
+    100,
+    27,
+    71339
+   ],
+   "delay": [
+    71357,
+    71084
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 125,
+   "replicate": "B",
+   "context_id": 31,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 19,
+   "donor_trial_id": 124,
+   "history": [
+    71079,
+    100,
+    19,
+    71339
+   ],
+   "delay": [
+    71357,
+    71084
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 126,
+   "replicate": "B",
+   "context_id": 31,
+   "domain": "unseen",
+   "lane": 0,
+   "cue_id": 65595,
+   "donor_trial_id": 127,
+   "history": [
+    71079,
+    100,
+    65595,
+    71339
+   ],
+   "delay": [
+    71357,
+    71084
+   ],
+   "query": [
+    100
+   ]
+  },
+  {
+   "trial_id": 127,
+   "replicate": "B",
+   "context_id": 31,
+   "domain": "unseen",
+   "lane": 1,
+   "cue_id": 65587,
+   "donor_trial_id": 126,
+   "history": [
+    71079,
+    100,
+    65587,
+    71339
+   ],
+   "delay": [
+    71357,
+    71084
+   ],
+   "query": [
+    100
+   ]
+  }
+ ],
+ "references": [
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 0,
+   "history": [
+    70571,
+    100,
+    0,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 1,
+   "history": [
+    70571,
+    100,
+    1,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 2,
+   "history": [
+    70571,
+    100,
+    2,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 3,
+   "history": [
+    70571,
+    100,
+    3,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 4,
+   "history": [
+    70571,
+    100,
+    4,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 5,
+   "history": [
+    70571,
+    100,
+    5,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 6,
+   "history": [
+    70571,
+    100,
+    6,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 7,
+   "history": [
+    70571,
+    100,
+    7,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 8,
+   "history": [
+    70571,
+    100,
+    8,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 9,
+   "history": [
+    70571,
+    100,
+    9,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 10,
+   "history": [
+    70571,
+    100,
+    10,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 11,
+   "history": [
+    70571,
+    100,
+    11,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 12,
+   "history": [
+    70571,
+    100,
+    12,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 13,
+   "history": [
+    70571,
+    100,
+    13,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 14,
+   "history": [
+    70571,
+    100,
+    14,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 15,
+   "history": [
+    70571,
+    100,
+    15,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 16,
+   "history": [
+    70571,
+    100,
+    16,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 17,
+   "history": [
+    70571,
+    100,
+    17,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 18,
+   "history": [
+    70571,
+    100,
+    18,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 19,
+   "history": [
+    70571,
+    100,
+    19,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 20,
+   "history": [
+    70571,
+    100,
+    20,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 21,
+   "history": [
+    70571,
+    100,
+    21,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 22,
+   "history": [
+    70571,
+    100,
+    22,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 23,
+   "history": [
+    70571,
+    100,
+    23,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 24,
+   "history": [
+    70571,
+    100,
+    24,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 25,
+   "history": [
+    70571,
+    100,
+    25,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 26,
+   "history": [
+    70571,
+    100,
+    26,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 27,
+   "history": [
+    70571,
+    100,
+    27,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 28,
+   "history": [
+    70571,
+    100,
+    28,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 29,
+   "history": [
+    70571,
+    100,
+    29,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 30,
+   "history": [
+    70571,
+    100,
+    30,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 31,
+   "history": [
+    70571,
+    100,
+    31,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65536,
+   "history": [
+    70571,
+    100,
+    65536,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65537,
+   "history": [
+    70571,
+    100,
+    65537,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65538,
+   "history": [
+    70571,
+    100,
+    65538,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65539,
+   "history": [
+    70571,
+    100,
+    65539,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65540,
+   "history": [
+    70571,
+    100,
+    65540,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65541,
+   "history": [
+    70571,
+    100,
+    65541,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65542,
+   "history": [
+    70571,
+    100,
+    65542,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65543,
+   "history": [
+    70571,
+    100,
+    65543,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65544,
+   "history": [
+    70571,
+    100,
+    65544,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65545,
+   "history": [
+    70571,
+    100,
+    65545,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65546,
+   "history": [
+    70571,
+    100,
+    65546,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65547,
+   "history": [
+    70571,
+    100,
+    65547,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65548,
+   "history": [
+    70571,
+    100,
+    65548,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65549,
+   "history": [
+    70571,
+    100,
+    65549,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65550,
+   "history": [
+    70571,
+    100,
+    65550,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65551,
+   "history": [
+    70571,
+    100,
+    65551,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65552,
+   "history": [
+    70571,
+    100,
+    65552,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65553,
+   "history": [
+    70571,
+    100,
+    65553,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65554,
+   "history": [
+    70571,
+    100,
+    65554,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65555,
+   "history": [
+    70571,
+    100,
+    65555,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65556,
+   "history": [
+    70571,
+    100,
+    65556,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65557,
+   "history": [
+    70571,
+    100,
+    65557,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65558,
+   "history": [
+    70571,
+    100,
+    65558,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65559,
+   "history": [
+    70571,
+    100,
+    65559,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65560,
+   "history": [
+    70571,
+    100,
+    65560,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65561,
+   "history": [
+    70571,
+    100,
+    65561,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65562,
+   "history": [
+    70571,
+    100,
+    65562,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65563,
+   "history": [
+    70571,
+    100,
+    65563,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65564,
+   "history": [
+    70571,
+    100,
+    65564,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65565,
+   "history": [
+    70571,
+    100,
+    65565,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65566,
+   "history": [
+    70571,
+    100,
+    65566,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 0,
+   "role": "prototype",
+   "cue_id": 65567,
+   "history": [
+    70571,
+    100,
+    65567,
+    71019
+   ],
+   "delay": [
+    70692,
+    70960
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 0,
+   "history": [
+    70818,
+    100,
+    0,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 1,
+   "history": [
+    70818,
+    100,
+    1,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 2,
+   "history": [
+    70818,
+    100,
+    2,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 3,
+   "history": [
+    70818,
+    100,
+    3,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 4,
+   "history": [
+    70818,
+    100,
+    4,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 5,
+   "history": [
+    70818,
+    100,
+    5,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 6,
+   "history": [
+    70818,
+    100,
+    6,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 7,
+   "history": [
+    70818,
+    100,
+    7,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 8,
+   "history": [
+    70818,
+    100,
+    8,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 9,
+   "history": [
+    70818,
+    100,
+    9,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 10,
+   "history": [
+    70818,
+    100,
+    10,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 11,
+   "history": [
+    70818,
+    100,
+    11,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 12,
+   "history": [
+    70818,
+    100,
+    12,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 13,
+   "history": [
+    70818,
+    100,
+    13,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 14,
+   "history": [
+    70818,
+    100,
+    14,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 15,
+   "history": [
+    70818,
+    100,
+    15,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 16,
+   "history": [
+    70818,
+    100,
+    16,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 17,
+   "history": [
+    70818,
+    100,
+    17,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 18,
+   "history": [
+    70818,
+    100,
+    18,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 19,
+   "history": [
+    70818,
+    100,
+    19,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 20,
+   "history": [
+    70818,
+    100,
+    20,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 21,
+   "history": [
+    70818,
+    100,
+    21,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 22,
+   "history": [
+    70818,
+    100,
+    22,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 23,
+   "history": [
+    70818,
+    100,
+    23,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 24,
+   "history": [
+    70818,
+    100,
+    24,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 25,
+   "history": [
+    70818,
+    100,
+    25,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 26,
+   "history": [
+    70818,
+    100,
+    26,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 27,
+   "history": [
+    70818,
+    100,
+    27,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 28,
+   "history": [
+    70818,
+    100,
+    28,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 29,
+   "history": [
+    70818,
+    100,
+    29,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 30,
+   "history": [
+    70818,
+    100,
+    30,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 31,
+   "history": [
+    70818,
+    100,
+    31,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65536,
+   "history": [
+    70818,
+    100,
+    65536,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65537,
+   "history": [
+    70818,
+    100,
+    65537,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65538,
+   "history": [
+    70818,
+    100,
+    65538,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65539,
+   "history": [
+    70818,
+    100,
+    65539,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65540,
+   "history": [
+    70818,
+    100,
+    65540,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65541,
+   "history": [
+    70818,
+    100,
+    65541,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65542,
+   "history": [
+    70818,
+    100,
+    65542,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65543,
+   "history": [
+    70818,
+    100,
+    65543,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65544,
+   "history": [
+    70818,
+    100,
+    65544,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65545,
+   "history": [
+    70818,
+    100,
+    65545,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65546,
+   "history": [
+    70818,
+    100,
+    65546,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65547,
+   "history": [
+    70818,
+    100,
+    65547,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65548,
+   "history": [
+    70818,
+    100,
+    65548,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65549,
+   "history": [
+    70818,
+    100,
+    65549,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65550,
+   "history": [
+    70818,
+    100,
+    65550,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65551,
+   "history": [
+    70818,
+    100,
+    65551,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65552,
+   "history": [
+    70818,
+    100,
+    65552,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65553,
+   "history": [
+    70818,
+    100,
+    65553,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65554,
+   "history": [
+    70818,
+    100,
+    65554,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65555,
+   "history": [
+    70818,
+    100,
+    65555,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65556,
+   "history": [
+    70818,
+    100,
+    65556,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65557,
+   "history": [
+    70818,
+    100,
+    65557,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65558,
+   "history": [
+    70818,
+    100,
+    65558,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65559,
+   "history": [
+    70818,
+    100,
+    65559,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65560,
+   "history": [
+    70818,
+    100,
+    65560,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65561,
+   "history": [
+    70818,
+    100,
+    65561,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65562,
+   "history": [
+    70818,
+    100,
+    65562,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65563,
+   "history": [
+    70818,
+    100,
+    65563,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65564,
+   "history": [
+    70818,
+    100,
+    65564,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65565,
+   "history": [
+    70818,
+    100,
+    65565,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65566,
+   "history": [
+    70818,
+    100,
+    65566,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 1,
+   "role": "prototype",
+   "cue_id": 65567,
+   "history": [
+    70818,
+    100,
+    65567,
+    70967
+   ],
+   "delay": [
+    70860,
+    70597
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 0,
+   "history": [
+    70809,
+    100,
+    0,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 1,
+   "history": [
+    70809,
+    100,
+    1,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 2,
+   "history": [
+    70809,
+    100,
+    2,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 3,
+   "history": [
+    70809,
+    100,
+    3,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 4,
+   "history": [
+    70809,
+    100,
+    4,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 5,
+   "history": [
+    70809,
+    100,
+    5,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 6,
+   "history": [
+    70809,
+    100,
+    6,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 7,
+   "history": [
+    70809,
+    100,
+    7,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 8,
+   "history": [
+    70809,
+    100,
+    8,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 9,
+   "history": [
+    70809,
+    100,
+    9,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 10,
+   "history": [
+    70809,
+    100,
+    10,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 11,
+   "history": [
+    70809,
+    100,
+    11,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 12,
+   "history": [
+    70809,
+    100,
+    12,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 13,
+   "history": [
+    70809,
+    100,
+    13,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 14,
+   "history": [
+    70809,
+    100,
+    14,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 15,
+   "history": [
+    70809,
+    100,
+    15,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 16,
+   "history": [
+    70809,
+    100,
+    16,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 17,
+   "history": [
+    70809,
+    100,
+    17,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 18,
+   "history": [
+    70809,
+    100,
+    18,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 19,
+   "history": [
+    70809,
+    100,
+    19,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 20,
+   "history": [
+    70809,
+    100,
+    20,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 21,
+   "history": [
+    70809,
+    100,
+    21,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 22,
+   "history": [
+    70809,
+    100,
+    22,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 23,
+   "history": [
+    70809,
+    100,
+    23,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 24,
+   "history": [
+    70809,
+    100,
+    24,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 25,
+   "history": [
+    70809,
+    100,
+    25,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 26,
+   "history": [
+    70809,
+    100,
+    26,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 27,
+   "history": [
+    70809,
+    100,
+    27,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 28,
+   "history": [
+    70809,
+    100,
+    28,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 29,
+   "history": [
+    70809,
+    100,
+    29,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 30,
+   "history": [
+    70809,
+    100,
+    30,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "familiar",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 31,
+   "history": [
+    70809,
+    100,
+    31,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65536,
+   "history": [
+    70809,
+    100,
+    65536,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65537,
+   "history": [
+    70809,
+    100,
+    65537,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65538,
+   "history": [
+    70809,
+    100,
+    65538,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65539,
+   "history": [
+    70809,
+    100,
+    65539,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65540,
+   "history": [
+    70809,
+    100,
+    65540,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65541,
+   "history": [
+    70809,
+    100,
+    65541,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65542,
+   "history": [
+    70809,
+    100,
+    65542,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65543,
+   "history": [
+    70809,
+    100,
+    65543,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65544,
+   "history": [
+    70809,
+    100,
+    65544,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65545,
+   "history": [
+    70809,
+    100,
+    65545,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65546,
+   "history": [
+    70809,
+    100,
+    65546,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65547,
+   "history": [
+    70809,
+    100,
+    65547,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65548,
+   "history": [
+    70809,
+    100,
+    65548,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65549,
+   "history": [
+    70809,
+    100,
+    65549,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65550,
+   "history": [
+    70809,
+    100,
+    65550,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65551,
+   "history": [
+    70809,
+    100,
+    65551,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65552,
+   "history": [
+    70809,
+    100,
+    65552,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65553,
+   "history": [
+    70809,
+    100,
+    65553,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65554,
+   "history": [
+    70809,
+    100,
+    65554,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65555,
+   "history": [
+    70809,
+    100,
+    65555,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65556,
+   "history": [
+    70809,
+    100,
+    65556,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65557,
+   "history": [
+    70809,
+    100,
+    65557,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65558,
+   "history": [
+    70809,
+    100,
+    65558,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65559,
+   "history": [
+    70809,
+    100,
+    65559,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65560,
+   "history": [
+    70809,
+    100,
+    65560,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65561,
+   "history": [
+    70809,
+    100,
+    65561,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65562,
+   "history": [
+    70809,
+    100,
+    65562,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65563,
+   "history": [
+    70809,
+    100,
+    65563,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65564,
+   "history": [
+    70809,
+    100,
+    65564,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65565,
+   "history": [
+    70809,
+    100,
+    65565,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65566,
+   "history": [
+    70809,
+    100,
+    65566,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "A",
+   "domain": "unseen",
+   "ref_id": 2,
+   "role": "calibration",
+   "cue_id": 65567,
+   "history": [
+    70809,
+    100,
+    65567,
+    70892
+   ],
+   "delay": [
+    70984,
+    70887
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 0,
+   "history": [
+    71602,
+    100,
+    0,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 1,
+   "history": [
+    71602,
+    100,
+    1,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 2,
+   "history": [
+    71602,
+    100,
+    2,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 3,
+   "history": [
+    71602,
+    100,
+    3,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 4,
+   "history": [
+    71602,
+    100,
+    4,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 5,
+   "history": [
+    71602,
+    100,
+    5,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 6,
+   "history": [
+    71602,
+    100,
+    6,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 7,
+   "history": [
+    71602,
+    100,
+    7,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 8,
+   "history": [
+    71602,
+    100,
+    8,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 9,
+   "history": [
+    71602,
+    100,
+    9,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 10,
+   "history": [
+    71602,
+    100,
+    10,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 11,
+   "history": [
+    71602,
+    100,
+    11,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 12,
+   "history": [
+    71602,
+    100,
+    12,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 13,
+   "history": [
+    71602,
+    100,
+    13,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 14,
+   "history": [
+    71602,
+    100,
+    14,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 15,
+   "history": [
+    71602,
+    100,
+    15,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 16,
+   "history": [
+    71602,
+    100,
+    16,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 17,
+   "history": [
+    71602,
+    100,
+    17,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 18,
+   "history": [
+    71602,
+    100,
+    18,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 19,
+   "history": [
+    71602,
+    100,
+    19,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 20,
+   "history": [
+    71602,
+    100,
+    20,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 21,
+   "history": [
+    71602,
+    100,
+    21,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 22,
+   "history": [
+    71602,
+    100,
+    22,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 23,
+   "history": [
+    71602,
+    100,
+    23,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 24,
+   "history": [
+    71602,
+    100,
+    24,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 25,
+   "history": [
+    71602,
+    100,
+    25,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 26,
+   "history": [
+    71602,
+    100,
+    26,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 27,
+   "history": [
+    71602,
+    100,
+    27,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 28,
+   "history": [
+    71602,
+    100,
+    28,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 29,
+   "history": [
+    71602,
+    100,
+    29,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 30,
+   "history": [
+    71602,
+    100,
+    30,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 31,
+   "history": [
+    71602,
+    100,
+    31,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65568,
+   "history": [
+    71602,
+    100,
+    65568,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65569,
+   "history": [
+    71602,
+    100,
+    65569,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65570,
+   "history": [
+    71602,
+    100,
+    65570,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65571,
+   "history": [
+    71602,
+    100,
+    65571,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65572,
+   "history": [
+    71602,
+    100,
+    65572,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65573,
+   "history": [
+    71602,
+    100,
+    65573,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65574,
+   "history": [
+    71602,
+    100,
+    65574,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65575,
+   "history": [
+    71602,
+    100,
+    65575,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65576,
+   "history": [
+    71602,
+    100,
+    65576,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65577,
+   "history": [
+    71602,
+    100,
+    65577,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65578,
+   "history": [
+    71602,
+    100,
+    65578,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65579,
+   "history": [
+    71602,
+    100,
+    65579,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65580,
+   "history": [
+    71602,
+    100,
+    65580,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65581,
+   "history": [
+    71602,
+    100,
+    65581,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65582,
+   "history": [
+    71602,
+    100,
+    65582,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65583,
+   "history": [
+    71602,
+    100,
+    65583,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65584,
+   "history": [
+    71602,
+    100,
+    65584,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65585,
+   "history": [
+    71602,
+    100,
+    65585,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65586,
+   "history": [
+    71602,
+    100,
+    65586,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65587,
+   "history": [
+    71602,
+    100,
+    65587,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65588,
+   "history": [
+    71602,
+    100,
+    65588,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65589,
+   "history": [
+    71602,
+    100,
+    65589,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65590,
+   "history": [
+    71602,
+    100,
+    65590,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65591,
+   "history": [
+    71602,
+    100,
+    65591,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65592,
+   "history": [
+    71602,
+    100,
+    65592,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65593,
+   "history": [
+    71602,
+    100,
+    65593,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65594,
+   "history": [
+    71602,
+    100,
+    65594,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65595,
+   "history": [
+    71602,
+    100,
+    65595,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65596,
+   "history": [
+    71602,
+    100,
+    65596,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65597,
+   "history": [
+    71602,
+    100,
+    65597,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65598,
+   "history": [
+    71602,
+    100,
+    65598,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 3,
+   "role": "prototype",
+   "cue_id": 65599,
+   "history": [
+    71602,
+    100,
+    65599,
+    71564
+   ],
+   "delay": [
+    71639,
+    71551
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 0,
+   "history": [
+    71748,
+    100,
+    0,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 1,
+   "history": [
+    71748,
+    100,
+    1,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 2,
+   "history": [
+    71748,
+    100,
+    2,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 3,
+   "history": [
+    71748,
+    100,
+    3,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 4,
+   "history": [
+    71748,
+    100,
+    4,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 5,
+   "history": [
+    71748,
+    100,
+    5,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 6,
+   "history": [
+    71748,
+    100,
+    6,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 7,
+   "history": [
+    71748,
+    100,
+    7,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 8,
+   "history": [
+    71748,
+    100,
+    8,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 9,
+   "history": [
+    71748,
+    100,
+    9,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 10,
+   "history": [
+    71748,
+    100,
+    10,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 11,
+   "history": [
+    71748,
+    100,
+    11,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 12,
+   "history": [
+    71748,
+    100,
+    12,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 13,
+   "history": [
+    71748,
+    100,
+    13,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 14,
+   "history": [
+    71748,
+    100,
+    14,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 15,
+   "history": [
+    71748,
+    100,
+    15,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 16,
+   "history": [
+    71748,
+    100,
+    16,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 17,
+   "history": [
+    71748,
+    100,
+    17,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 18,
+   "history": [
+    71748,
+    100,
+    18,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 19,
+   "history": [
+    71748,
+    100,
+    19,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 20,
+   "history": [
+    71748,
+    100,
+    20,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 21,
+   "history": [
+    71748,
+    100,
+    21,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 22,
+   "history": [
+    71748,
+    100,
+    22,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 23,
+   "history": [
+    71748,
+    100,
+    23,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 24,
+   "history": [
+    71748,
+    100,
+    24,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 25,
+   "history": [
+    71748,
+    100,
+    25,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 26,
+   "history": [
+    71748,
+    100,
+    26,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 27,
+   "history": [
+    71748,
+    100,
+    27,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 28,
+   "history": [
+    71748,
+    100,
+    28,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 29,
+   "history": [
+    71748,
+    100,
+    29,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 30,
+   "history": [
+    71748,
+    100,
+    30,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 31,
+   "history": [
+    71748,
+    100,
+    31,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65568,
+   "history": [
+    71748,
+    100,
+    65568,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65569,
+   "history": [
+    71748,
+    100,
+    65569,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65570,
+   "history": [
+    71748,
+    100,
+    65570,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65571,
+   "history": [
+    71748,
+    100,
+    65571,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65572,
+   "history": [
+    71748,
+    100,
+    65572,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65573,
+   "history": [
+    71748,
+    100,
+    65573,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65574,
+   "history": [
+    71748,
+    100,
+    65574,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65575,
+   "history": [
+    71748,
+    100,
+    65575,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65576,
+   "history": [
+    71748,
+    100,
+    65576,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65577,
+   "history": [
+    71748,
+    100,
+    65577,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65578,
+   "history": [
+    71748,
+    100,
+    65578,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65579,
+   "history": [
+    71748,
+    100,
+    65579,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65580,
+   "history": [
+    71748,
+    100,
+    65580,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65581,
+   "history": [
+    71748,
+    100,
+    65581,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65582,
+   "history": [
+    71748,
+    100,
+    65582,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65583,
+   "history": [
+    71748,
+    100,
+    65583,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65584,
+   "history": [
+    71748,
+    100,
+    65584,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65585,
+   "history": [
+    71748,
+    100,
+    65585,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65586,
+   "history": [
+    71748,
+    100,
+    65586,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65587,
+   "history": [
+    71748,
+    100,
+    65587,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65588,
+   "history": [
+    71748,
+    100,
+    65588,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65589,
+   "history": [
+    71748,
+    100,
+    65589,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65590,
+   "history": [
+    71748,
+    100,
+    65590,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65591,
+   "history": [
+    71748,
+    100,
+    65591,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65592,
+   "history": [
+    71748,
+    100,
+    65592,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65593,
+   "history": [
+    71748,
+    100,
+    65593,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65594,
+   "history": [
+    71748,
+    100,
+    65594,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65595,
+   "history": [
+    71748,
+    100,
+    65595,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65596,
+   "history": [
+    71748,
+    100,
+    65596,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65597,
+   "history": [
+    71748,
+    100,
+    65597,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65598,
+   "history": [
+    71748,
+    100,
+    65598,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 4,
+   "role": "prototype",
+   "cue_id": 65599,
+   "history": [
+    71748,
+    100,
+    65599,
+    71763
+   ],
+   "delay": [
+    71782,
+    71984
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 0,
+   "history": [
+    71671,
+    100,
+    0,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 1,
+   "history": [
+    71671,
+    100,
+    1,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 2,
+   "history": [
+    71671,
+    100,
+    2,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 3,
+   "history": [
+    71671,
+    100,
+    3,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 4,
+   "history": [
+    71671,
+    100,
+    4,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 5,
+   "history": [
+    71671,
+    100,
+    5,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 6,
+   "history": [
+    71671,
+    100,
+    6,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 7,
+   "history": [
+    71671,
+    100,
+    7,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 8,
+   "history": [
+    71671,
+    100,
+    8,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 9,
+   "history": [
+    71671,
+    100,
+    9,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 10,
+   "history": [
+    71671,
+    100,
+    10,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 11,
+   "history": [
+    71671,
+    100,
+    11,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 12,
+   "history": [
+    71671,
+    100,
+    12,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 13,
+   "history": [
+    71671,
+    100,
+    13,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 14,
+   "history": [
+    71671,
+    100,
+    14,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 15,
+   "history": [
+    71671,
+    100,
+    15,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 16,
+   "history": [
+    71671,
+    100,
+    16,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 17,
+   "history": [
+    71671,
+    100,
+    17,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 18,
+   "history": [
+    71671,
+    100,
+    18,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 19,
+   "history": [
+    71671,
+    100,
+    19,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 20,
+   "history": [
+    71671,
+    100,
+    20,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 21,
+   "history": [
+    71671,
+    100,
+    21,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 22,
+   "history": [
+    71671,
+    100,
+    22,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 23,
+   "history": [
+    71671,
+    100,
+    23,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 24,
+   "history": [
+    71671,
+    100,
+    24,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 25,
+   "history": [
+    71671,
+    100,
+    25,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 26,
+   "history": [
+    71671,
+    100,
+    26,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 27,
+   "history": [
+    71671,
+    100,
+    27,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 28,
+   "history": [
+    71671,
+    100,
+    28,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 29,
+   "history": [
+    71671,
+    100,
+    29,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 30,
+   "history": [
+    71671,
+    100,
+    30,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "familiar",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 31,
+   "history": [
+    71671,
+    100,
+    31,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65568,
+   "history": [
+    71671,
+    100,
+    65568,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65569,
+   "history": [
+    71671,
+    100,
+    65569,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65570,
+   "history": [
+    71671,
+    100,
+    65570,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65571,
+   "history": [
+    71671,
+    100,
+    65571,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65572,
+   "history": [
+    71671,
+    100,
+    65572,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65573,
+   "history": [
+    71671,
+    100,
+    65573,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65574,
+   "history": [
+    71671,
+    100,
+    65574,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65575,
+   "history": [
+    71671,
+    100,
+    65575,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65576,
+   "history": [
+    71671,
+    100,
+    65576,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65577,
+   "history": [
+    71671,
+    100,
+    65577,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65578,
+   "history": [
+    71671,
+    100,
+    65578,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65579,
+   "history": [
+    71671,
+    100,
+    65579,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65580,
+   "history": [
+    71671,
+    100,
+    65580,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65581,
+   "history": [
+    71671,
+    100,
+    65581,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65582,
+   "history": [
+    71671,
+    100,
+    65582,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65583,
+   "history": [
+    71671,
+    100,
+    65583,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65584,
+   "history": [
+    71671,
+    100,
+    65584,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65585,
+   "history": [
+    71671,
+    100,
+    65585,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65586,
+   "history": [
+    71671,
+    100,
+    65586,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65587,
+   "history": [
+    71671,
+    100,
+    65587,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65588,
+   "history": [
+    71671,
+    100,
+    65588,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65589,
+   "history": [
+    71671,
+    100,
+    65589,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65590,
+   "history": [
+    71671,
+    100,
+    65590,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65591,
+   "history": [
+    71671,
+    100,
+    65591,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65592,
+   "history": [
+    71671,
+    100,
+    65592,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65593,
+   "history": [
+    71671,
+    100,
+    65593,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65594,
+   "history": [
+    71671,
+    100,
+    65594,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65595,
+   "history": [
+    71671,
+    100,
+    65595,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65596,
+   "history": [
+    71671,
+    100,
+    65596,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65597,
+   "history": [
+    71671,
+    100,
+    65597,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65598,
+   "history": [
+    71671,
+    100,
+    65598,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  },
+  {
+   "replicate": "B",
+   "domain": "unseen",
+   "ref_id": 5,
+   "role": "calibration",
+   "cue_id": 65599,
+   "history": [
+    71671,
+    100,
+    65599,
+    71567
+   ],
+   "delay": [
+    71832,
+    71640
+   ]
+  }
+ ],
+ "positive": [
+  {
+   "trial_id": 0,
+   "replicate": "A",
+   "context_id": 0,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 8,
+   "donor_trial_id": 1,
+   "history": [
+    8,
+    57,
+    41,
+    53
+   ],
+   "query": [
+    37
+   ]
+  },
+  {
+   "trial_id": 1,
+   "replicate": "A",
+   "context_id": 0,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 16,
+   "donor_trial_id": 0,
+   "history": [
+    16,
+    57,
+    41,
+    53
+   ],
+   "query": [
+    37
+   ]
+  },
+  {
+   "trial_id": 2,
+   "replicate": "A",
+   "context_id": 1,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 14,
+   "donor_trial_id": 3,
+   "history": [
+    14,
+    51,
+    41,
+    59
+   ],
+   "query": [
+    35
+   ]
+  },
+  {
+   "trial_id": 3,
+   "replicate": "A",
+   "context_id": 1,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 7,
+   "donor_trial_id": 2,
+   "history": [
+    7,
+    51,
+    41,
+    59
+   ],
+   "query": [
+    35
+   ]
+  },
+  {
+   "trial_id": 4,
+   "replicate": "A",
+   "context_id": 2,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 3,
+   "donor_trial_id": 5,
+   "history": [
+    3,
+    37,
+    51,
+    53
+   ],
+   "query": [
+    47
+   ]
+  },
+  {
+   "trial_id": 5,
+   "replicate": "A",
+   "context_id": 2,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 2,
+   "donor_trial_id": 4,
+   "history": [
+    2,
+    37,
+    51,
+    53
+   ],
+   "query": [
+    47
+   ]
+  },
+  {
+   "trial_id": 6,
+   "replicate": "A",
+   "context_id": 3,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 6,
+   "donor_trial_id": 7,
+   "history": [
+    6,
+    55,
+    35,
+    51
+   ],
+   "query": [
+    51
+   ]
+  },
+  {
+   "trial_id": 7,
+   "replicate": "A",
+   "context_id": 3,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 25,
+   "donor_trial_id": 6,
+   "history": [
+    25,
+    55,
+    35,
+    51
+   ],
+   "query": [
+    51
+   ]
+  },
+  {
+   "trial_id": 8,
+   "replicate": "A",
+   "context_id": 4,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 21,
+   "donor_trial_id": 9,
+   "history": [
+    21,
+    55,
+    53,
+    37
+   ],
+   "query": [
+    41
+   ]
+  },
+  {
+   "trial_id": 9,
+   "replicate": "A",
+   "context_id": 4,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 10,
+   "donor_trial_id": 8,
+   "history": [
+    10,
+    55,
+    53,
+    37
+   ],
+   "query": [
+    41
+   ]
+  },
+  {
+   "trial_id": 10,
+   "replicate": "A",
+   "context_id": 5,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 0,
+   "donor_trial_id": 11,
+   "history": [
+    0,
+    51,
+    63,
+    57
+   ],
+   "query": [
+    61
+   ]
+  },
+  {
+   "trial_id": 11,
+   "replicate": "A",
+   "context_id": 5,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 31,
+   "donor_trial_id": 10,
+   "history": [
+    31,
+    51,
+    63,
+    57
+   ],
+   "query": [
+    61
+   ]
+  },
+  {
+   "trial_id": 12,
+   "replicate": "A",
+   "context_id": 6,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 22,
+   "donor_trial_id": 13,
+   "history": [
+    22,
+    57,
+    47,
+    45
+   ],
+   "query": [
+    37
+   ]
+  },
+  {
+   "trial_id": 13,
+   "replicate": "A",
+   "context_id": 6,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 11,
+   "donor_trial_id": 12,
+   "history": [
+    11,
+    57,
+    47,
+    45
+   ],
+   "query": [
+    37
+   ]
+  },
+  {
+   "trial_id": 14,
+   "replicate": "A",
+   "context_id": 7,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 28,
+   "donor_trial_id": 15,
+   "history": [
+    28,
+    63,
+    55,
+    43
+   ],
+   "query": [
+    59
+   ]
+  },
+  {
+   "trial_id": 15,
+   "replicate": "A",
+   "context_id": 7,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 29,
+   "donor_trial_id": 14,
+   "history": [
+    29,
+    63,
+    55,
+    43
+   ],
+   "query": [
+    59
+   ]
+  },
+  {
+   "trial_id": 16,
+   "replicate": "A",
+   "context_id": 8,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 19,
+   "donor_trial_id": 17,
+   "history": [
+    19,
+    43,
+    61,
+    57
+   ],
+   "query": [
+    55
+   ]
+  },
+  {
+   "trial_id": 17,
+   "replicate": "A",
+   "context_id": 8,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 18,
+   "donor_trial_id": 16,
+   "history": [
+    18,
+    43,
+    61,
+    57
+   ],
+   "query": [
+    55
+   ]
+  },
+  {
+   "trial_id": 18,
+   "replicate": "A",
+   "context_id": 9,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 23,
+   "donor_trial_id": 19,
+   "history": [
+    23,
+    41,
+    47,
+    37
+   ],
+   "query": [
+    63
+   ]
+  },
+  {
+   "trial_id": 19,
+   "replicate": "A",
+   "context_id": 9,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 30,
+   "donor_trial_id": 18,
+   "history": [
+    30,
+    41,
+    47,
+    37
+   ],
+   "query": [
+    63
+   ]
+  },
+  {
+   "trial_id": 20,
+   "replicate": "A",
+   "context_id": 10,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 26,
+   "donor_trial_id": 21,
+   "history": [
+    26,
+    35,
+    55,
+    53
+   ],
+   "query": [
+    43
+   ]
+  },
+  {
+   "trial_id": 21,
+   "replicate": "A",
+   "context_id": 10,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 5,
+   "donor_trial_id": 20,
+   "history": [
+    5,
+    35,
+    55,
+    53
+   ],
+   "query": [
+    43
+   ]
+  },
+  {
+   "trial_id": 22,
+   "replicate": "A",
+   "context_id": 11,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 24,
+   "donor_trial_id": 23,
+   "history": [
+    24,
+    63,
+    49,
+    39
+   ],
+   "query": [
+    43
+   ]
+  },
+  {
+   "trial_id": 23,
+   "replicate": "A",
+   "context_id": 11,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 4,
+   "donor_trial_id": 22,
+   "history": [
+    4,
+    63,
+    49,
+    39
+   ],
+   "query": [
+    43
+   ]
+  },
+  {
+   "trial_id": 24,
+   "replicate": "A",
+   "context_id": 12,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 1,
+   "donor_trial_id": 25,
+   "history": [
+    1,
+    51,
+    55,
+    39
+   ],
+   "query": [
+    53
+   ]
+  },
+  {
+   "trial_id": 25,
+   "replicate": "A",
+   "context_id": 12,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 20,
+   "donor_trial_id": 24,
+   "history": [
+    20,
+    51,
+    55,
+    39
+   ],
+   "query": [
+    53
+   ]
+  },
+  {
+   "trial_id": 26,
+   "replicate": "A",
+   "context_id": 13,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 17,
+   "donor_trial_id": 27,
+   "history": [
+    17,
+    51,
+    49,
+    51
+   ],
+   "query": [
+    49
+   ]
+  },
+  {
+   "trial_id": 27,
+   "replicate": "A",
+   "context_id": 13,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 15,
+   "donor_trial_id": 26,
+   "history": [
+    15,
+    51,
+    49,
+    51
+   ],
+   "query": [
+    49
+   ]
+  },
+  {
+   "trial_id": 28,
+   "replicate": "A",
+   "context_id": 14,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 12,
+   "donor_trial_id": 29,
+   "history": [
+    12,
+    39,
+    49,
+    51
+   ],
+   "query": [
+    49
+   ]
+  },
+  {
+   "trial_id": 29,
+   "replicate": "A",
+   "context_id": 14,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 27,
+   "donor_trial_id": 28,
+   "history": [
+    27,
+    39,
+    49,
+    51
+   ],
+   "query": [
+    49
+   ]
+  },
+  {
+   "trial_id": 30,
+   "replicate": "A",
+   "context_id": 15,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 9,
+   "donor_trial_id": 31,
+   "history": [
+    9,
+    63,
+    49,
+    59
+   ],
+   "query": [
+    47
+   ]
+  },
+  {
+   "trial_id": 31,
+   "replicate": "A",
+   "context_id": 15,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 13,
+   "donor_trial_id": 30,
+   "history": [
+    13,
+    63,
+    49,
+    59
+   ],
+   "query": [
+    47
+   ]
+  },
+  {
+   "trial_id": 32,
+   "replicate": "B",
+   "context_id": 16,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 7,
+   "donor_trial_id": 33,
+   "history": [
+    7,
+    49,
+    39,
+    33
+   ],
+   "query": [
+    51
+   ]
+  },
+  {
+   "trial_id": 33,
+   "replicate": "B",
+   "context_id": 16,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 11,
+   "donor_trial_id": 32,
+   "history": [
+    11,
+    49,
+    39,
+    33
+   ],
+   "query": [
+    51
+   ]
+  },
+  {
+   "trial_id": 34,
+   "replicate": "B",
+   "context_id": 17,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 3,
+   "donor_trial_id": 35,
+   "history": [
+    3,
+    35,
+    57,
+    49
+   ],
+   "query": [
+    45
+   ]
+  },
+  {
+   "trial_id": 35,
+   "replicate": "B",
+   "context_id": 17,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 6,
+   "donor_trial_id": 34,
+   "history": [
+    6,
+    35,
+    57,
+    49
+   ],
+   "query": [
+    45
+   ]
+  },
+  {
+   "trial_id": 36,
+   "replicate": "B",
+   "context_id": 18,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 10,
+   "donor_trial_id": 37,
+   "history": [
+    10,
+    63,
+    45,
+    57
+   ],
+   "query": [
+    41
+   ]
+  },
+  {
+   "trial_id": 37,
+   "replicate": "B",
+   "context_id": 18,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 9,
+   "donor_trial_id": 36,
+   "history": [
+    9,
+    63,
+    45,
+    57
+   ],
+   "query": [
+    41
+   ]
+  },
+  {
+   "trial_id": 38,
+   "replicate": "B",
+   "context_id": 19,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 31,
+   "donor_trial_id": 39,
+   "history": [
+    31,
+    57,
+    43,
+    37
+   ],
+   "query": [
+    53
+   ]
+  },
+  {
+   "trial_id": 39,
+   "replicate": "B",
+   "context_id": 19,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 14,
+   "donor_trial_id": 38,
+   "history": [
+    14,
+    57,
+    43,
+    37
+   ],
+   "query": [
+    53
+   ]
+  },
+  {
+   "trial_id": 40,
+   "replicate": "B",
+   "context_id": 20,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 8,
+   "donor_trial_id": 41,
+   "history": [
+    8,
+    61,
+    63,
+    53
+   ],
+   "query": [
+    63
+   ]
+  },
+  {
+   "trial_id": 41,
+   "replicate": "B",
+   "context_id": 20,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 1,
+   "donor_trial_id": 40,
+   "history": [
+    1,
+    61,
+    63,
+    53
+   ],
+   "query": [
+    63
+   ]
+  },
+  {
+   "trial_id": 42,
+   "replicate": "B",
+   "context_id": 21,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 28,
+   "donor_trial_id": 43,
+   "history": [
+    28,
+    59,
+    51,
+    51
+   ],
+   "query": [
+    43
+   ]
+  },
+  {
+   "trial_id": 43,
+   "replicate": "B",
+   "context_id": 21,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 26,
+   "donor_trial_id": 42,
+   "history": [
+    26,
+    59,
+    51,
+    51
+   ],
+   "query": [
+    43
+   ]
+  },
+  {
+   "trial_id": 44,
+   "replicate": "B",
+   "context_id": 22,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 4,
+   "donor_trial_id": 45,
+   "history": [
+    4,
+    45,
+    41,
+    55
+   ],
+   "query": [
+    47
+   ]
+  },
+  {
+   "trial_id": 45,
+   "replicate": "B",
+   "context_id": 22,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 23,
+   "donor_trial_id": 44,
+   "history": [
+    23,
+    45,
+    41,
+    55
+   ],
+   "query": [
+    47
+   ]
+  },
+  {
+   "trial_id": 46,
+   "replicate": "B",
+   "context_id": 23,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 20,
+   "donor_trial_id": 47,
+   "history": [
+    20,
+    59,
+    61,
+    49
+   ],
+   "query": [
+    63
+   ]
+  },
+  {
+   "trial_id": 47,
+   "replicate": "B",
+   "context_id": 23,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 22,
+   "donor_trial_id": 46,
+   "history": [
+    22,
+    59,
+    61,
+    49
+   ],
+   "query": [
+    63
+   ]
+  },
+  {
+   "trial_id": 48,
+   "replicate": "B",
+   "context_id": 24,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 25,
+   "donor_trial_id": 49,
+   "history": [
+    25,
+    59,
+    57,
+    45
+   ],
+   "query": [
+    41
+   ]
+  },
+  {
+   "trial_id": 49,
+   "replicate": "B",
+   "context_id": 24,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 12,
+   "donor_trial_id": 48,
+   "history": [
+    12,
+    59,
+    57,
+    45
+   ],
+   "query": [
+    41
+   ]
+  },
+  {
+   "trial_id": 50,
+   "replicate": "B",
+   "context_id": 25,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 29,
+   "donor_trial_id": 51,
+   "history": [
+    29,
+    43,
+    53,
+    39
+   ],
+   "query": [
+    55
+   ]
+  },
+  {
+   "trial_id": 51,
+   "replicate": "B",
+   "context_id": 25,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 19,
+   "donor_trial_id": 50,
+   "history": [
+    19,
+    43,
+    53,
+    39
+   ],
+   "query": [
+    55
+   ]
+  },
+  {
+   "trial_id": 52,
+   "replicate": "B",
+   "context_id": 26,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 13,
+   "donor_trial_id": 53,
+   "history": [
+    13,
+    63,
+    41,
+    39
+   ],
+   "query": [
+    35
+   ]
+  },
+  {
+   "trial_id": 53,
+   "replicate": "B",
+   "context_id": 26,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 17,
+   "donor_trial_id": 52,
+   "history": [
+    17,
+    63,
+    41,
+    39
+   ],
+   "query": [
+    35
+   ]
+  },
+  {
+   "trial_id": 54,
+   "replicate": "B",
+   "context_id": 27,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 24,
+   "donor_trial_id": 55,
+   "history": [
+    24,
+    43,
+    55,
+    63
+   ],
+   "query": [
+    43
+   ]
+  },
+  {
+   "trial_id": 55,
+   "replicate": "B",
+   "context_id": 27,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 16,
+   "donor_trial_id": 54,
+   "history": [
+    16,
+    43,
+    55,
+    63
+   ],
+   "query": [
+    43
+   ]
+  },
+  {
+   "trial_id": 56,
+   "replicate": "B",
+   "context_id": 28,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 0,
+   "donor_trial_id": 57,
+   "history": [
+    0,
+    35,
+    47,
+    63
+   ],
+   "query": [
+    37
+   ]
+  },
+  {
+   "trial_id": 57,
+   "replicate": "B",
+   "context_id": 28,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 27,
+   "donor_trial_id": 56,
+   "history": [
+    27,
+    35,
+    47,
+    63
+   ],
+   "query": [
+    37
+   ]
+  },
+  {
+   "trial_id": 58,
+   "replicate": "B",
+   "context_id": 29,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 18,
+   "donor_trial_id": 59,
+   "history": [
+    18,
+    33,
+    37,
+    59
+   ],
+   "query": [
+    53
+   ]
+  },
+  {
+   "trial_id": 59,
+   "replicate": "B",
+   "context_id": 29,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 21,
+   "donor_trial_id": 58,
+   "history": [
+    21,
+    33,
+    37,
+    59
+   ],
+   "query": [
+    53
+   ]
+  },
+  {
+   "trial_id": 60,
+   "replicate": "B",
+   "context_id": 30,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 5,
+   "donor_trial_id": 61,
+   "history": [
+    5,
+    49,
+    47,
+    59
+   ],
+   "query": [
+    61
+   ]
+  },
+  {
+   "trial_id": 61,
+   "replicate": "B",
+   "context_id": 30,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 30,
+   "donor_trial_id": 60,
+   "history": [
+    30,
+    49,
+    47,
+    59
+   ],
+   "query": [
+    61
+   ]
+  },
+  {
+   "trial_id": 62,
+   "replicate": "B",
+   "context_id": 31,
+   "domain": "familiar",
+   "lane": 0,
+   "cue_id": 2,
+   "donor_trial_id": 63,
+   "history": [
+    2,
+    47,
+    33,
+    59
+   ],
+   "query": [
+    63
+   ]
+  },
+  {
+   "trial_id": 63,
+   "replicate": "B",
+   "context_id": 31,
+   "domain": "familiar",
+   "lane": 1,
+   "cue_id": 15,
+   "donor_trial_id": 62,
+   "history": [
+    15,
+    47,
+    33,
+    59
+   ],
+   "query": [
+    63
+   ]
+  }
+ ],
+ "metadata": {
+  "design": "v1.5.0",
+  "seeds": {
+   "A": 20270511,
+   "B": 20270512
+  },
+  "unseen_starts": {
+   "A": 65536,
+   "B": 65568
+  },
+  "historical_inputs": {
+   "panel_sha256": {
+    "first_writer_v1_3": "ff5849eafcf5fc701f0b86bc92540d7fa005b291eebd935b5acd1d72f9caa6c1",
+    "transport_v1_4": "a4831c3433b4048fa60daa37bd398a49b08e7e4bc726c5f5f460b04b62f95c99"
+   },
+   "earlier_input_sha256": {
+    "qualification_v1_2/panels.json": "2bb754d0ff75598fd9c5ce10319b4de52ac965e0afd644b58be2764eaed05cf8",
+    "unseen_v1/inputs.jsonl": "0b568e1746db3e27143ca55038a9e7e55551607de17bfe6aa8fbee42f04f694c",
+    "diagnostic_v1_1/inputs.jsonl": "de98c1821facb2e729f07d08673cb05cbb6f1e65c1c1ecb333728de1a4d1ce31",
+    "diagnostic_v1_1/references.jsonl": "f8bb519679f31e3ac17dae52206d8c577b162fc9f5bc6c9e1f147b365c9c4411",
+    "matched/inputs.jsonl": "2b1262c6d78a68579e0eb6369c0f70a3aeaa97cf8b6dd715475e4b8d9c4d6a6b"
+   },
+   "excluded_copy_triples": 250,
+   "archived_token_count": 1321
+  },
+  "query_position": 0,
+  "delay_chunks": [
+   0,
+   2
+  ],
+  "delay_tokens_per_chunk": 1,
+  "delay_state_arms": [
+   "frozen",
+   "ordinary"
+  ]
+ }
+}
