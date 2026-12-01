@@ -232,6 +232,16 @@ class TraceTests(unittest.TestCase):
         draw = trace.same_norm_random(delta, torch.Generator().manual_seed(4))
         self.assertAlmostEqual(float(draw.norm()), 5.0, places=5)
 
+    def test_negative_logit_index_keeps_the_last_position(self):
+        hidden = torch.arange(12, dtype=torch.float32).reshape(1, 4, 3)
+        last = trace.select_scored_hidden(hidden, -1)
+        self.assertEqual(tuple(last.shape), (1, 1, 3))
+        self.assertTrue(torch.equal(last, hidden[:, 3:4]))
+        self.assertTrue(torch.equal(trace.select_scored_hidden(hidden, None), hidden))
+        self.assertTrue(torch.equal(trace.select_scored_hidden(hidden, 1), hidden[:, 1:2]))
+        with self.assertRaises(IndexError):
+            trace.select_scored_hidden(hidden, -5)
+
 
 class _FakeLayer:
     is_delta = False

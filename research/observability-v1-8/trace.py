@@ -122,9 +122,26 @@ def forward_native(model, input_ids, patch=None, keep_positions=None, full_final
         sink["final_norm"] = take(hidden, keep_positions)
     if full_final:
         sink["final_norm.full"] = hidden.detach().to(dtype=torch.float32, device="cpu").clone()
-    scored = hidden if logit_index is None else hidden[:, logit_index:logit_index + 1]
+    scored = select_scored_hidden(hidden, logit_index)
     logits = logits_from_hidden(model, scored)
     return logits, sink
+
+
+def select_scored_hidden(hidden, logit_index):
+    """Keep one sequence position for the native head.
+
+    A negative index counts from the end. The slice `hidden[:, -1:0]` is empty,
+    so the last-token scoring path must resolve `-1` before slicing.
+    """
+    if logit_index is None:
+        return hidden
+    index = int(logit_index)
+    length = int(hidden.shape[1])
+    if index < 0:
+        index += length
+    if not 0 <= index < length:
+        raise IndexError(f"logit index {logit_index} is outside a sequence of length {length}")
+    return hidden[:, index:index + 1]
 
 
 def margin_matches_logits(h, u1, u2, logits, i, j, b1=0.0, b2=0.0):
