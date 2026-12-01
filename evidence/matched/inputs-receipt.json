@@ -1,0 +1,176 @@
+{
+  "seed": 20261213,
+  "generator": "CPython random.Random",
+  "pairs": 50,
+  "trials": 100,
+  "history_triples": 50,
+  "allowed_fillers": [
+    33,
+    35,
+    37,
+    39,
+    41,
+    43,
+    45,
+    47,
+    49,
+    51,
+    53,
+    55,
+    57,
+    59,
+    61,
+    63
+  ],
+  "cue_counts": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "inputs_sha256": "2b1262c6d78a68579e0eb6369c0f70a3aeaa97cf8b6dd715475e4b8d9c4d6a6b",
+  "stream_arguments": "steps, batch, length, gap, vocab, seed",
+  "streams": {
+    "smoke_train": [
+      3,
+      1,
+      8,
+      6,
+      64,
+      18
+    ],
+    "smoke_eval": [
+      2,
+      1,
+      8,
+      6,
+      64,
+      19
+    ],
+    "adapter_train": [
+      24,
+      4,
+      4,
+      5,
+      64,
+      18
+    ]
+  },
+  "prior_file_sha256": {
+    "surgery": "f7d106faf108452bfa85f99dea708baab9391e1154efb8c633b5a067eb0fb608",
+    "native_detached": "9c029a08ff16f48ef1b2ea74e0ca105fa73fadc815873e0c2a0cf67f88b14495",
+    "native_crossgrad": "d3c64981d8156b24685593c3a18aaa0854042ad9172159fe909c6dca736b456e",
+    "probe_manifest": "2b8b6f7158521233f37499d31aac8140e31a8ce27fa875c501ed35d30b72f73f"
+  },
+  "prior_counts": {
+    "smoke_train": {
+      "history_rows": 4,
+      "filler_triples": 10,
+      "cue_histories": 4,
+      "cue_history_queries": 3
+    },
+    "smoke_eval": {
+      "history_rows": 2,
+      "filler_triples": 6,
+      "cue_histories": 2,
+      "cue_history_queries": 2
+    },
+    "adapter_train": {
+      "history_rows": 64,
+      "filler_triples": 128,
+      "cue_histories": 64,
+      "cue_history_queries": 64
+    },
+    "native_detached": {
+      "history_rows": 100,
+      "filler_triples": 100,
+      "cue_histories": 100,
+      "cue_history_queries": 100
+    },
+    "native_crossgrad": {
+      "history_rows": 100,
+      "filler_triples": 100,
+      "cue_histories": 100,
+      "cue_history_queries": 100
+    },
+    "probe_train": {
+      "history_rows": 768,
+      "filler_triples": 24,
+      "cue_histories": 768,
+      "cue_history_queries": 0
+    },
+    "probe_test": {
+      "history_rows": 768,
+      "filler_triples": 24,
+      "cue_histories": 768,
+      "cue_history_queries": 0
+    }
+  },
+  "excluded_unique_triples": 288,
+  "excluded_odd_triples": 56,
+  "overlap": {
+    "smoke_train": {
+      "filler_triples": 0,
+      "cue_histories": 0,
+      "cue_history_queries": 0
+    },
+    "smoke_eval": {
+      "filler_triples": 0,
+      "cue_histories": 0,
+      "cue_history_queries": 0
+    },
+    "adapter_train": {
+      "filler_triples": 0,
+      "cue_histories": 0,
+      "cue_history_queries": 0
+    },
+    "native_detached": {
+      "filler_triples": 0,
+      "cue_histories": 0,
+      "cue_history_queries": 0
+    },
+    "native_crossgrad": {
+      "filler_triples": 0,
+      "cue_histories": 0,
+      "cue_history_queries": 0
+    },
+    "probe_train": {
+      "filler_triples": 0,
+      "cue_histories": 0,
+      "cue_history_queries": 0
+    },
+    "probe_test": {
+      "filler_triples": 0,
+      "cue_histories": 0,
+      "cue_history_queries": 0
+    }
+  }
+}
