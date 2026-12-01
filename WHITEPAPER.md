@@ -1,81 +1,101 @@
 # Interior Web Transformers: Sparse Packet Memory as a First-Class Substrate
 
-**James Jackson**  
-November 2026
+**James Jackson**
+
+November 2026 · Technical revision for human review
 
 ## Abstract
 
-We propose an architecture in which six boundary transformers share a persistent interior of sparse packet slots. The interior is not a routing graph and not an attention shortcut; it is learned content that persists across steps with exponential decay. Information deposited by any boundary remains available, attenuated, to all others. We derive the governing recurrence, state the three balance conditions required for stability, and outline a surgery protocol that grafts the web onto a frozen pretrained transformer (Qwen-style) by training only two small projections. An ablation against mean-pooling is the falsifier.
+Can a frozen decoder use a persistent bank of vectors to recall a cue after its ordinary context resets? On a local Qwen3.6-35B-A3B checkpoint, an external classifier identified the cue from the frozen bank on **558 of 768** held-out streams (72.66%, uniform chance 3.125%). The task reused 32 cue identities and varied three distractors. On a separate 100-cue panel, Qwen's own vocabulary head recovered **1/100** with the correct bank, **1/100** with a swapped bank, **1/100** with untouched Qwen and **0/100** with six-block mean pooling. The paired interval for the correct-bank likelihood advantage includes zero. The classifier establishes that cue information was accessible to a fitted readout under these conditions. How much of it Qwen can use remains unresolved.
 
-## 1. Geometry
+## 1. Two implementations
 
-Six independent transformer residual streams form the boundary. Between them sits a fixed set of packet vectors $p \in \mathbb{R}^{P \times D}$. Each boundary may write sparsely into the packets and read from them via attention. There is no central processor and no hard-coded adjacency. The only coupling is the shared state.
+A **packet** is one vector in a persistent bank. In the local graft, **block** means a contiguous group of frozen Qwen layers, and **packet** means state in the learned interior. Training adjusts how the graft writes and reads. The packet contents themselves evolve by recurrence.
 
-This differs from cube-adjacent neighbor gating (six-face-web-transformer) and from mixture-of-experts routing. In both of those systems interconnection is a control-flow decision. Here interconnection is content.
+| Property | Public PyTorch toy | Local Qwen graft used for the measurements |
+|---|---|---|
+| Structure | Six parallel attention/FFN branches receive the same embeddings. A learned output head consumes their concatenation. | One sequential, 40-layer hybrid decoder of width 2,048. Six blocks have 7, 7, 7, 7, 6 and 6 layers. Each hook acts on the residual stream after a whole block, preserving the order of attention, Gated DeltaNet and MoE operations. |
+| Write and read | Six branch summaries contribute to one update per forward pass. Defaults are 32 slots, top-4 and decay 0.95. Learned affine LayerNorm transforms deposits. | Five between-block splices. Each uses a causal prefix mean, sparse top-4 deposits into 64 slots, decay 0.9, and an attention read over all slots followed by a residual addition. Each deposited row is capped at unit Euclidean norm. |
+| State and gradients | A single near-zero packet parameter is shared across the batch. Summaries average across time and examples. A detached in-place copy commits the updated bank. The optimizer includes all model parameters. | Each lane starts with its own copy of near-zero state. Each prefix reads and writes its bank through five splices. Only the final prefix's bank carries into the next chunk. The only trained parameters are the splice projections. |
+| Interpretation | Self-attention is unmasked. Future tokens and other examples can influence a prediction through the branches and shared bank. The commit cuts the state gradient across calls. The toy's shifted-token loop cannot establish causal per-stream recall. | The local CPU implementation reads Q4_K_M GGUF weights and dequantizes them for PyTorch operations. Base weights and MoE routing parameters stay frozen. Residual additions can still change which experts a token activates. The ordinary attention cache and DeltaNet state reset between chunks in the recall test. |
 
-## 2. Recurrence
+The first local fit detached the committed bank during training. A second fit let **only the recall targets** also differentiate through the preceding chunk's packet writes, using the projection values that produced them. Credit stopped after that one chunk. Both fits used the same initialization, synthetic training stream, loss normalization and 24 AdamW updates. Sixteen updates carried delayed recall gradients and eight contained only distractor targets. The public toy source and training loop are available here. The local graft, fitted weights and bank arrays remain separate from this public score release. [Toy source](interior_web.py) · [Training loop](train.py) · [Numerical evidence](evidence/README.md)
 
-Let $d_t$ be the sparse deposit produced by the six boundaries at step $t$. The packet state evolves as
+## 2. What the recurrence proves
 
-$$p_t = \lambda p_{t-1} + (1-\lambda) \, \mathrm{norm}(d_t)$$
+Take one packet row. Let $d_t$ denote its deposit **after** any capping, assume $\lVert d_t\rVert\le M$, and let $0\le\lambda<1$. Then
 
-with $\lambda \approx 0.9$. This is a leaky integrator. After $n$ steps a deposit retains energy $\lambda^n$:
+$$
+p_t=\lambda p_{t-1}+(1-\lambda)d_t
+=\lambda^t p_0+(1-\lambda)\sum_{i=1}^{t}\lambda^{t-i}d_i .
+$$
 
-| steps | remaining |
-|-------|-----------|
-| 7     | 47.8%     |
-| 10    | 34.9%     |
-| 15    | 20.6%     |
+The triangle inequality and the finite geometric sum give
 
-A deposit from ten steps earlier still holds more than one-third of its energy and can outvote a single fresh write. The past has a seat at the table.
+$$
+\lVert p_t\rVert
+\le \lambda^t\lVert p_0\rVert+(1-\lambda^t)M
+\le \max(\lVert p_0\rVert,M).
+$$
 
-## 3. Balance Conditions
+This bound holds even when deposits depend on the state, provided the deposit bound holds at each step. The local row cap supplies $M=1$. For a bank of $P$ rows, the deposit matrix has Frobenius norm at most $\sqrt{P}M$, so the same argument bounds the whole bank in that norm. The toy's learned affine LayerNorm has a scale and bias, and its optimizer also includes the bank. Applying the local unit bound to the toy's training trajectory would require additional assumptions.
 
-Three conditions must hold or the system fails.
+An isolated write contributes $(1-\lambda)d_i$ when it arrives. **Holding future deposits fixed**, its vector contribution after $n$ more updates is $(1-\lambda)\lambda^n d_i$. Its norm retains a fraction $\lambda^n$ of its initial norm. Its squared norm retains $\lambda^{2n}$. The squared norm of the *whole* bank also contains cross terms between contributions.
 
-**Rank.** The write projects $D$-dimensional boundary summaries into $P$ packets. If the useful signal has rank $R$, then $P \ge R$ or information is discarded before the read. At Qwen scale ($D=3584$) a packet count in the low hundreds remains cheap; packet operations are linear in $P$, not quadratic.
+| Subsequent updates at $\lambda=0.9$ | Isolated amplitude remaining | Isolated squared norm remaining |
+|---:|---:|---:|
+| 1 | 90.00% | 81.00% |
+| 5 | 59.05% | 34.87% |
+| 10 | 34.87% | 12.16% |
+| 15 | 20.59% | 4.24% |
 
-**Norm.** Without a bound, deposits accumulate when their mean exceeds $1-\lambda$. Cap each deposit by its norm (or apply LayerNorm) before the residual update.
+Five subsequent splice updates span one further complete Qwen chunk along a committed prefix path. A splice update and an input token are different units. Positive scalar decay preserves the direction of an isolated contribution. The numerical table can be regenerated directly. [Decay calculation](simulate_decay.py)
 
-**Gradient.** Top-$k$ selection is non-differentiable. A straight-through estimator (soft scores in the backward pass, hard mask in the forward) is required. Temperature near 5 keeps sparsity without starving dead packets of gradient.
+**Boundedness alone cannot establish correct recall.** From zero, the admissible deposits $(v,-\lambda v)$ leave the same final packet as $(0,0)$ for any nonzero $v$ of norm at most $M$. A decoder observing only that final packet cannot distinguish the histories. Nor does the recurrence prove contraction between two closed-loop trajectories. Their difference includes $(1-\lambda)(d_t-d'_t)$, because intervening reads can change subsequent writes. For example, a state-dependent deposit with Lipschitz constant $L$ under identical inputs gives the sufficient factor $\lambda+(1-\lambda)L$, strictly below one when $L<1$. Such a constant was not established for this graft.
 
-## 4. Compute
+Slot count, sparsity and gradient choice are design parameters. A rank-$R$ linear representation restricted to the span of the slot vectors needs at least $R$ spanning vectors. That observation supplies no general cue-count or recall guarantee. The local straight-through softmax estimator (temperature 5) trains a hard top-k writer. The boundedness argument requires neither that estimator nor a particular temperature.
 
-At each of five splice points between six blocks the web performs one write and one read, each $O(n P D)$. Against full transformer blocks this is negligible. With $n=2048$, $D=3584$, $P=64$ the web adds roughly one million operations per token — noise next to quadratic attention. The web is free at the sizes that matter. It only ceases to be free if layers are removed rather than bridged.
+## 3. Native Qwen recall
 
-## 5. Surgery Protocol (Qwen)
+Each of 50 pairs used two different cues and identical distractors within the pair. The first chunk contained the cue and three distractors. After the ordinary context reset, a fourth distractor served as the query for the next cue token. Each condition scored the same target using the frozen full-vocabulary head. The swapped condition exchanged the two stored banks within that pair. Untouched Qwen received the same query and reset. Mean pooling averaged the six unmodified block endpoint tensors position by position before the frozen final normalization and head. The reset matters when comparing these scores to ordinary full-context inference.
 
-1. Load a frozen Qwen (or any decoder-only stack).
-2. Partition the layers into six contiguous blocks (e.g., 32 layers → six blocks of ~5).
-3. At each of the five boundaries between blocks, insert:
-   - a write projection (boundary summary → packet deposit)
-   - a read projection (packets → residual addition)
-4. Train only those projections. All original weights remain frozen.
-5. Initialize packets near zero. Let the run fill them.
+| Inference condition | Detached fit, hits / 100 | Detached cue NLL | Prior-write gradient fit, hits / 100 | Prior-write gradient cue NLL |
+|---|---:|---:|---:|---:|
+| Correct bank | 1 | 7.0020 | 1 | 6.9180 |
+| Swapped bank | 1 | 6.9946 | 1 | 6.9411 |
+| Untouched Qwen | 1 | 8.5411 | 1 | 8.5411 |
+| Six-block mean pooling | 0 | 16.6360 | 0 | 16.6360 |
 
-The method applies to any plain residual transformer. It does not map to non-transformer backbones (Mamba, RWKV, diffusion).
+NLL is negative log-likelihood in nats per target cue. Smaller is better. The paired contrast is **swapped minus correct**, so a positive value favors the cue's own bank. It was **−0.00734** before the gradient change (95% interval −0.01991 to +0.00417) and **+0.02307** afterwards (−0.00442 to +0.05845). The change in the contrast was +0.03041 (−0.00073 to +0.07036). These percentile intervals resample whole pairs, keeping both cues together. Both web conditions had lower mean cue NLL after retraining. The data leave the cue-specific advantage inconclusive. The three conditions with one exact hit recovered the same cue. Both fits used this same panel, so they do not constitute independent replications. [Trial scores, fit settings and replay](evidence/README.md)
 
-## 6. Ablation and Falsification
+## 4. Decoding the frozen bank
 
-Replace the learned interior with mean-pooling of the six boundary states. Same blocks, same data, same number of steps. Measure:
+A separate experiment froze the second fit, reset the bank per stream, and recorded its $64\times2048$ values after one cue and **three distractors**, before any recall query. An affine ridge classifier was fitted to flattened banks. Centering and regularization used the training data. Each of 24 training distractor triples occurred with all 32 cue classes, as did each of 24 held-out triples. Training distractor IDs were even and held-out IDs odd in the range 32–63. The same cue IDs 0–31 appeared in both splits. The extractor excluded triples used in earlier web training and recall evaluation.
 
-- packet-norm trajectory (does the web accumulate structure?)
-- task performance on any long-horizon probe
-- whether read attention collapses to a single packet
+| Classifier readout | Correct | Accuracy |
+|---|---:|---:|
+| Training banks | 687 / 768 | 89.45% |
+| Held-out banks | 558 / 768 | 72.66% |
+| Uniform 32-way chance | 24 / 768 expected | 3.125% |
 
-If the web version does not outperform the mean baseline, the interconnection-as-content claim is false for that task. Publish the null.
+The context-clustered 95% interval was **67.84% to 76.82%**, resampling the 24 held-out triples and keeping each triple's 32 predictions together. In **20,000 within-context label shuffles**, none reached 558 hits. The largest count was 45 (one-sided plus-one estimate $1/20001$). This supports decodability across the sampled distractors for these familiar cue classes. An untrained writer, a probe on frozen residual features, new cue identities, longer streams and natural text were outside this comparison. The probe and native head had different output spaces and different test streams. Their two accuracy percentages cannot locate a failure in a particular read projection or establish a gain caused by training the writer. [Frozen-bank predictions and controls](evidence/README.md)
 
-## 7. What This Is Not
+## 5. Compute and relation to existing methods
 
-It is not an organism. It has no metabolism, growth, or repair. It is a fortress of six towers whose interior roads are a learned, decaying field. The only biological echo worth retaining is the IIR spiral of the decay term.
+Each local splice has an address map $D\to P$, a write-value map $D\to D$, a read-query map $D\to D$ and a read-output map $D\to D$. Five splices at $D=2048$, $P=64$ have $5(3D^2+DP)=63{,}569{,}920$ trainable weights. For batch size $B$ and chunk length $T$, dense projection and packet work scales as $O(BT(D^2+PD))$ per splice. This implementation materializes prefix banks of shape $B\times T\times P\times D$. Top-k limits the destinations of a write. Scoring and reads still span the slots. A matched time, memory and throughput benchmark is needed to estimate deployment overhead.
 
-It is not a claim of greater intelligence. It is a claim that a persistent, inspectable, low-cost coupling between frozen blocks can be measured. The measurement decides.
+| Prior work | Mechanism and point of comparison |
+|---|---|
+| Recurrent Memory Transformer | Carries designated memory-token activations between segments. The local Qwen graft places its bank outside the token sequence and reads it at residual boundaries. [Bulatov et al.](https://arxiv.org/abs/2207.06881) |
+| Compressive Transformer | Keeps recent activations and compresses older ones into a secondary memory for attention. The graft updates the same fixed slots at each splice. [Rae et al.](https://arxiv.org/abs/1911.05507) |
+| Infini-attention | Combines masked local attention with long-term linear attention to a compressive memory within an attention block. The graft leaves the backbone attention modules intact and adds separate reads and writes. [Munkhdalai et al.](https://arxiv.org/abs/2404.07143) |
+| Neural Turing Machines | Address an external matrix with learned read and erase/add write heads. The local bank uses global decay and sparse additive deposits. [Graves et al.](https://arxiv.org/abs/1410.5401) |
+| Memorizing Transformers | Retrieve stored key/value pairs by approximate nearest-neighbor lookup. Here top-k selects write destinations, and the query reads across all slots. [Wu et al.](https://arxiv.org/abs/2203.08913) |
 
-## Appendix A — Origin (Open)
+These comparisons describe design choices. No head-to-head evaluation of these methods was conducted. The evidence supports neither a priority claim nor a capability improvement.
 
-The six-boundary geometry was first noticed in a remote-viewing session. That session is recorded here as history, not as evidence. The architecture stands or falls on the ablation.
+## Study status and provenance
 
-## References
+This revision audits archived synthetic predictions. No model was trained or newly evaluated for it. The short streams, single fitted adapter per training rule and shared cue vocabulary limit the conclusions. A human review checkpoint precedes any further cycle. [Review protocol](STUDY_REVIEW.md) · [Evidence replay and scope](evidence/README.md)
 
-- jacksonjp0311-gif/six-face-web-transformer (lateral cube gating)
-- This repository (interior as content)
+The original paper records James Jackson's account that a remote-viewing session inspired the six-boundary geometry. That account documents the author's design history. The measurements above come from the synthetic experiments. This technical revision and evidence audit were prepared with AI assistance. [Original paper](https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/c98192c45fce11d4e1b6ab2a745c402e52a9e389/WHITEPAPER.md)

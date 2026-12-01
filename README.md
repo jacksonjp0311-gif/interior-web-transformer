@@ -1,62 +1,25 @@
 # Interior Web Transformer
 
-Six boundary transformers.  
-A persistent interior of sparse packet slots that is itself learned content.
+This repository contains a parallel PyTorch toy and a review of a separate experiment that added persistent packet memory to a frozen local Qwen decoder. The toy and the local graft use different computation graphs. The paper describes both and identifies which one produced each result. [White paper](WHITEPAPER.md)
 
-**White paper:** [WHITEPAPER.md](WHITEPAPER.md)
+| Archived local Qwen test | Result |
+|---|---|
+| External linear classifier on frozen banks | 558/768 cues recovered (72.66%, context-clustered 95% interval 67.84–76.82%). Chance was 3.125%. The test reused 32 cue identities and held out distractors. |
+| Qwen's full-vocabulary head on the same 100 cues across four conditions | Correct bank 1/100, swapped bank 1/100, untouched Qwen 1/100, six-block mean 0/100. All arms used the same context reset. |
+| Effect of bank identity after prior-write gradient training | Swapped minus correct cue NLL was +0.0231 nats per cue, with a paired 95% interval of −0.0044 to +0.0585. A cue-specific benefit remains unresolved. |
 
-## What this is
+Under bounded deposits, the packet recurrence bounds the state norm. Holding later deposits fixed at decay 0.9, ten more updates leave **34.87% of an isolated write's amplitude** and **12.16% of its squared norm**. The proof and a two-write example that erases the signal are in the paper. [Derivation and limitations](WHITEPAPER.md#2-what-the-recurrence-proves)
 
-A fortress of six towers (boundary transformers) whose interior roads are a learned, decaying field of packet vectors. The packets persist across steps. Information deposited by any tower remains available, attenuated, to the others. Interconnection is content, not routing.
+## Verify the published numbers
 
-This is deliberately different from [six-face-web-transformer](https://github.com/jacksonjp0311-gif/six-face-web-transformer), which uses cube-adjacent lateral gating.
+Run these commands from the repository root. The first two use the Python standard library. The third also needs NumPy. They operate on arithmetic and archived scores, without loading a model.
 
-## Architecture (one sentence)
-
-**Block** = a contiguous slice of frozen pretrained weights (Qwen-style).  
-**Packet** = one of the sixteen (or more) learned vectors living in the interior.
-
-The only new trainable parameters are the write and read projections. Everything else stays frozen.
-
-## Governing recurrence
-
-$$p_t = \lambda p_{t-1} + (1-\lambda)\,\mathrm{norm}(d_t)$$
-
-With $\lambda=0.9$ a deposit from ten steps earlier still holds ~35% of its energy.
-
-```bash
+```sh
 python simulate_decay.py
+python evidence/verify.py
+python evidence/verify.py --intervals
 ```
 
-## Files
+The evidence includes synthetic trial rows for both native fits, held-out classifier predictions, configuration and artifact digests. The local Qwen checkpoint, graft and fitted classifier are outside this review package. The public toy uses unmasked attention, a batch-shared bank and a detached state commit. Its training loop serves as a design illustration. [Evidence and replay scope](evidence/README.md) · [Toy](interior_web.py) · [Toy trainer](train.py)
 
-| File | Role |
-|------|------|
-| `WHITEPAPER.md` | The paper: recurrence, balance conditions, surgery protocol, ablation |
-| `interior_web.py` | Working model: six boundaries + persistent InteriorWeb |
-| `train.py` | Minimal training loop (face divergence + packet norm) |
-| `simulate_decay.py` | Pure-Python decay numbers for the paper |
-| `requirements.txt` | torch |
-
-## Run the toy
-
-```bash
-pip install -r requirements.txt
-python interior_web.py          # smoke test
-python train.py --steps 200    # watch packet norm
-python simulate_decay.py       # paper numbers
-```
-
-## Surgery (the actual experiment)
-
-1. Load frozen Qwen (or any decoder-only stack).
-2. Slice layers into six blocks.
-3. Graft write + read projections at the five boundaries.
-4. Train only the projections.
-5. Ablate against mean-pooling. Publish whatever the numbers say.
-
-Full protocol is in the white paper.
-
-## License
-
-MIT
+The audit cycle used archived outputs. Further evaluation requires human review of a single bounded protocol before it starts. [Study review](STUDY_REVIEW.md) · [License](LICENSE)

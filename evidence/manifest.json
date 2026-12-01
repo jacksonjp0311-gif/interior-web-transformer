@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "row_file_sha256": {
+    "decoder.jsonl": "b88d6880d2ca514c92ae98e7da2ea197d3ce50859397167040fdd3e54a7f6cd3",
+    "recall-detached.jsonl": "9c029a08ff16f48ef1b2ea74e0ca105fa73fadc815873e0c2a0cf67f88b14495",
+    "recall-crossgrad.jsonl": "d3c64981d8156b24685593c3a18aaa0854042ad9172159fe909c6dca736b456e"
+  },
+  "local_run_provenance": {
+    "checkpoint": "Qwen3.6-35B-A3B Q4_K_M GGUF",
+    "checkpoint_sha256": "671e47e0ec53c665d048b98c3ecbfd5236b5ca9c3e02ed19fc8f81f7b85140c7",
+    "detached_adapter_sha256": "620853bb284e3c0c8573599c043aac79715727cb8bb7f2a6fd9eaac96d28333f",
+    "crossgrad_adapter_sha256": "c63c3d5aa72f6f6dc964585b8876d6024cab8b4c44eb1cb045f8b40477378cc9",
+    "ridge_decoder_sha256": "f04fd76bf335d734678a3a17c621665acd47a34b37dd3c87947a507b8343cf25",
+    "training_seed": 17,
+    "training_stream_seed": 18,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "updates": 24,
+    "lanes": 4,
+    "chunk_tokens": 4,
+    "gap_tokens": 5,
+    "native_evaluation_seed": 20261130,
+    "ridge_train_context_seed": 20261201,
+    "ridge_test_context_seed": 20261202,
+    "ridge_penalty": 0.08136312638087019,
+    "archived_report_sha256": {
+      "detached_recall": "6338752cb55b9dea3fb5966d8f5f43b8f0c3c52df4de80cda7c068ecb6b65ec3",
+      "crossgrad_recall": "3df5cf25fe7df8b85b2168a09c865b1a820cfd742f3a35815cee5761f7bda113",
+      "paired_crossrun_comparison": "6cb02f2f8741133c588cbfcfba11ccb8630269da7a634fd162f284d81c9c37a3",
+      "decoder_audit": "c053de348ac3230037f3eda4b39dade42899e9605b3041095ebc9426f1a9c6da"
+    }
+  },
+  "native_arm_metrics": {
+    "detached": {
+      "correct": {
+        "hits": 1,
+        "mean_nll": 7.001971772441383
+      },
+      "swapped": {
+        "hits": 1,
+        "mean_nll": 6.994630403764461
+      },
+      "untouched": {
+        "hits": 1,
+        "mean_nll": 8.541090160965787
+      },
+      "mean": {
+        "hits": 0,
+        "mean_nll": 16.635970966169918
+      }
+    },
+    "crossgrad": {
+      "correct": {
+        "hits": 1,
+        "mean_nll": 6.9180320048250765
+      },
+      "swapped": {
+        "hits": 1,
+        "mean_nll": 6.941098607973005
+      },
+      "untouched": {
+        "hits": 1,
+        "mean_nll": 8.541090160965787
+      },
+      "mean": {
+        "hits": 0,
+        "mean_nll": 16.635970966169918
+      }
+    }
+  },
+  "swapped_minus_correct": {
+    "detached": {
+      "mean": -0.007341368676922409,
+      "ci95": [
+        -0.019907383564385303,
+        0.00416817465700886
+      ]
+    },
+    "crossgrad": {
+      "mean": 0.023066603147930236,
+      "ci95": [
+        -0.004416577939423181,
+        0.05845041061481454
+      ]
+    },
+    "change": {
+      "mean": 0.030407971824852647,
+      "ci95": [
+        -0.0007318234970044021,
+        0.07035868728403523
+      ]
+    }
+  },
+  "decoder": {
+    "hits": 558,
+    "trials": 768,
+    "classes": 32,
+    "contexts": 24,
+    "expected_chance_hits": 24.0,
+    "mean_accuracy": 0.7265625,
+    "ci95": [
+      0.6783854166666666,
+      0.7682291666666666
+    ],
+    "permutation_null": {
+      "draws": 20000,
+      "seed": 1706,
+      "unit": "shuffle cue labels within each context",
+      "mean_hits": 23.9126,
+      "max_hits": 45,
+      "simulated_at_least_observed": 0,
+      "p_one_sided_plus_one": 4.999750012499375e-05
+    }
+  },
+  "bootstrap": {
+    "draws": 100000,
+    "seed": 1705,
+    "level": 0.95,
+    "method": "percentile",
+    "native_unit": "whole twin pair",
+    "probe_unit": "whole distractor triple"
+  }
+}
