@@ -1,0 +1,65 @@
+{
+  "training_sha256": "1cd1c38b42c2f0bd09c8049c8a0a774c055f989b6412a08a2622bf4884d3c132",
+  "selection_rows_sha256": "a1e5d576cddac8d68bdfa0d6843f77bf8fedd3fbcf93a63a748ade21f1bf276b",
+  "language_sha256": "5dc9f244b1e23e0393dfdcfbaf237f938abe3b9933161f2736870b1e931d35d3",
+  "initial_sha256": {
+    "identity": "9ecb9897e39b2479ea2f86534126b646ff44a1cfc6aa4114373d75e4322304e9",
+    "regularized": "55c177867c06754c80b9db35b796a94064c9e172dbf2e29b93b57ba397cd858b"
+  },
+  "trained_sha256": {
+    "identity": "71313bff1b2ef5e77eaae121b38ba327df722384d9d60e0fb4e6687eb68df42b",
+    "regularized": "37a4873a9a2d10652b87e0576417b21ef9803b6175b2c5c0edea25dd97d6e97f"
+  },
+  "training_lanes": 16,
+  "selection_lanes": 16,
+  "steps_per_variant": 4,
+  "rank_limit": 4,
+  "coefficient_count": 16,
+  "basis": {
+    "input": {
+      "singular_values": [
+        0.001449540247328644,
+        0.0013629798231102367,
+        0.001330405747572339,
+        0.0012093738669385868,
+        0.001187052886908922,
+        0.0011301342329696337,
+        0.0010468611935248154,
+        0.0010291465377084137
+      ],
+      "active_rank": 4
+    },
+    "output": {
+      "singular_values": [
+        1.6261112493024281,
+        1.4874229995729327,
+        1.263236770907629,
+        1.2174242347283895,
+        1.1946215451872593,
+        1.170379012946104,
+        1.01764730369064,
+        0.9978087755289242
+      ],
+      "active_rank": 4
+    }
+  },
+  "seed": 160611,
+  "learning_rate": 0.15,
+  "perturbation": 0.125,
+  "frobenius_limit": 2.0,
+  "dev_full_vocab_ce": {
+    "original": 15.437930865813607,
+    "regularized": 15.438479796771487,
+    "identity": 15.22750004345124
+  },
+  "selected": "identity",
+  "selected_sha256": "71313bff1b2ef5e77eaae121b38ba327df722384d9d60e0fb4e6687eb68df42b",
+  "tie_order": [
+    "original",
+    "regularized",
+    "identity"
+  ],
+  "seconds": 143.40599999995902,
+  "original_seed_unchanged": true,
+  "gradients_in_original_parameters": 0
+}
