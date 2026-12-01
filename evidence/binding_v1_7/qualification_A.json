@@ -1,0 +1,2479 @@
+{
+ "version": "1.7.0",
+ "split": "A",
+ "seed": 170713,
+ "candidates": [
+  14367,
+  2236,
+  48335,
+  80329,
+  15333,
+  56502,
+  22544,
+  9000,
+  11385,
+  35336,
+  49577,
+  24716,
+  49993,
+  65003,
+  8720,
+  50514,
+  13907,
+  22787,
+  14780,
+  88821,
+  33935,
+  31634,
+  35935,
+  1994,
+  13380,
+  15537,
+  40953,
+  60042,
+  10014,
+  32886,
+  32313,
+  42342
+ ],
+ "candidate_words": [
+  "river",
+  "book",
+  "whale",
+  "canyon",
+  "dust",
+  "squash",
+  "apple",
+  "crow",
+  "bear",
+  "wolf",
+  "beacon",
+  "sketch",
+  "tiger",
+  "scarf",
+  "glass",
+  "owl",
+  "finger",
+  "cotton",
+  "horse",
+  "shovel",
+  "maze",
+  "chess",
+  "notebook",
+  "cap",
+  "corn",
+  "rose",
+  "chalk",
+  "goose",
+  "seed",
+  "skull",
+  "rope",
+  "shark"
+ ],
+ "contexts": [
+  {
+   "context_id": 0,
+   "replicate": "A",
+   "key_names": [
+    "Glen",
+    "Emily"
+   ],
+   "key_ids": [
+    38634,
+    33036
+   ],
+   "values": [
+    13380,
+    48335,
+    35336,
+    35935
+   ],
+   "value_words": [
+    "corn",
+    "whale",
+    "wolf",
+    "notebook"
+   ],
+   "queries": [
+    [
+     561,
+     11390,
+     364,
+     38634,
+     15339
+    ],
+    [
+     561,
+     11390,
+     364,
+     33036,
+     15339
+    ]
+   ],
+   "query_text": [
+    " The ticket for Glen reads",
+    " The ticket for Emily reads"
+   ],
+   "query_key_positions": [
+    3,
+    3
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      13380,
+      48335
+     ],
+     "histories": [
+      [
+       561,
+       11390,
+       364,
+       33036,
+       15339,
+       48335,
+       13
+      ],
+      [
+       561,
+       11390,
+       364,
+       38634,
+       15339,
+       13380,
+       13
+      ]
+     ],
+     "history_text": [
+      " The ticket for Emily reads whale.",
+      " The ticket for Glen reads corn."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "C": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      48335,
+      13380
+     ],
+     "histories": [
+      [
+       561,
+       11390,
+       364,
+       33036,
+       15339,
+       13380,
+       13
+      ],
+      [
+       561,
+       11390,
+       364,
+       38634,
+       15339,
+       48335,
+       13
+      ]
+     ],
+     "history_text": [
+      " The ticket for Emily reads corn.",
+      " The ticket for Glen reads whale."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change1": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      35336,
+      48335
+     ],
+     "histories": [
+      [
+       561,
+       11390,
+       364,
+       33036,
+       15339,
+       48335,
+       13
+      ],
+      [
+       561,
+       11390,
+       364,
+       38634,
+       15339,
+       35336,
+       13
+      ]
+     ],
+     "history_text": [
+      " The ticket for Emily reads whale.",
+      " The ticket for Glen reads wolf."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change2": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      13380,
+      35935
+     ],
+     "histories": [
+      [
+       561,
+       11390,
+       364,
+       33036,
+       15339,
+       35935,
+       13
+      ],
+      [
+       561,
+       11390,
+       364,
+       38634,
+       15339,
+       13380,
+       13
+      ]
+     ],
+     "history_text": [
+      " The ticket for Emily reads notebook.",
+      " The ticket for Glen reads corn."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      13380,
+      48335
+     ],
+     "histories": [
+      [
+       561,
+       11390,
+       364,
+       38634,
+       15339,
+       13380,
+       13
+      ],
+      [
+       561,
+       11390,
+       364,
+       33036,
+       15339,
+       48335,
+       13
+      ]
+     ],
+     "history_text": [
+      " The ticket for Glen reads corn.",
+      " The ticket for Emily reads whale."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      13380,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       11390,
+       364,
+       38634,
+       15339,
+       13380,
+       13
+      ]
+     ],
+     "history_text": [
+      " The ticket for Glen reads corn."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      48335,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       11390,
+       364,
+       38634,
+       15339,
+       48335,
+       13
+      ]
+     ],
+     "history_text": [
+      " The ticket for Glen reads whale."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     417,
+     6234,
+     5743,
+     13
+    ],
+    [
+     58648,
+     10184,
+     264,
+     2545,
+     1518,
+     45198,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     417,
+     6234,
+     5743,
+     13
+    ],
+    [
+     417,
+     6234,
+     5743,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     58648,
+     10184,
+     264,
+     2545,
+     1518,
+     45198,
+     13
+    ],
+    [
+     417,
+     6234,
+     5743,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     417,
+     6234,
+     7481,
+     13
+    ],
+    [
+     417,
+     6234,
+     5743,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     417,
+     6234,
+     5743,
+     13
+    ],
+    [
+     417,
+     6234,
+     5743,
+     13
+    ],
+    [
+     417,
+     6234,
+     10184,
+     13
+    ],
+    [
+     417,
+     6234,
+     10184,
+     13
+    ],
+    [
+     417,
+     6234,
+     7481,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     417,
+     6234,
+     7481,
+     13
+    ],
+    [
+     417,
+     6234,
+     7481,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     417,
+     6234,
+     5743,
+     13
+    ],
+    [
+     417,
+     6234,
+     10184,
+     13
+    ],
+    [
+     417,
+     6234,
+     10184,
+     13
+    ],
+    [
+     417,
+     6234,
+     10184,
+     13
+    ],
+    [
+     417,
+     6234,
+     10184,
+     13
+    ],
+    [
+     417,
+     6234,
+     10184,
+     13
+    ],
+    [
+     417,
+     6234,
+     19577,
+     13
+    ],
+    [
+     417,
+     6234,
+     10184,
+     13
+    ],
+    [
+     561,
+     58648,
+     7481,
+     1495,
+     506,
+     45198,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Bells returned.",
+    " bells stopped a little before recess.",
+    " Bells gathered.",
+    " Bells gathered.",
+    " Bells returned.",
+    " Bells returned.",
+    " Bells gathered.",
+    " bells stopped a little before recess.",
+    " Bells returned.",
+    " Bells gathered.",
+    " Bells moved.",
+    " Bells returned.",
+    " Bells gathered.",
+    " Bells returned.",
+    " Bells returned.",
+    " Bells stopped.",
+    " Bells stopped.",
+    " Bells moved.",
+    " Bells gathered.",
+    " Bells moved.",
+    " Bells moved.",
+    " Bells gathered.",
+    " Bells gathered.",
+    " Bells returned.",
+    " Bells stopped.",
+    " Bells stopped.",
+    " Bells stopped.",
+    " Bells stopped.",
+    " Bells stopped.",
+    " Bells gathered.",
+    " Bells stopped.",
+    " The bells moved again at recess."
+   ],
+   "competing": {
+    "2": [
+     561,
+     11390,
+     364,
+     7366,
+     15339,
+     38240,
+     13
+    ],
+    "8": [
+     561,
+     11390,
+     364,
+     7366,
+     15339,
+     38240,
+     13
+    ],
+    "32": [
+     561,
+     11390,
+     364,
+     7366,
+     15339,
+     38240,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " The ticket for Jack reads whistle.",
+    "8": " The ticket for Jack reads whistle.",
+    "32": " The ticket for Jack reads whistle."
+   },
+   "family": {
+    "grammar": "The ticket for {name} reads",
+    "neutral_time": "recess",
+    "neutral_subject": "bells"
+   },
+   "shuffle_context_id": 1,
+   "competitor_name": "Jack",
+   "competitor_word": "whistle"
+  },
+  {
+   "context_id": 1,
+   "replicate": "A",
+   "key_names": [
+    "Ruby",
+    "Tony"
+   ],
+   "key_ids": [
+    22984,
+    17974
+   ],
+   "values": [
+    9000,
+    49993,
+    13907,
+    40953
+   ],
+   "value_words": [
+    "crow",
+    "tiger",
+    "finger",
+    "chalk"
+   ],
+   "queries": [
+    [
+     561,
+     20485,
+     10579,
+     310,
+     22984,
+     2640
+    ],
+    [
+     561,
+     20485,
+     10579,
+     310,
+     17974,
+     2640
+    ]
+   ],
+   "query_text": [
+    " The slip issued to Ruby says",
+    " The slip issued to Tony says"
+   ],
+   "query_key_positions": [
+    4,
+    4
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      9000,
+      49993
+     ],
+     "histories": [
+      [
+       561,
+       20485,
+       10579,
+       310,
+       22984,
+       2640,
+       9000,
+       13
+      ],
+      [
+       561,
+       20485,
+       10579,
+       310,
+       17974,
+       2640,
+       49993,
+       13
+      ]
+     ],
+     "history_text": [
+      " The slip issued to Ruby says crow.",
+      " The slip issued to Tony says tiger."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "C": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      49993,
+      9000
+     ],
+     "histories": [
+      [
+       561,
+       20485,
+       10579,
+       310,
+       22984,
+       2640,
+       49993,
+       13
+      ],
+      [
+       561,
+       20485,
+       10579,
+       310,
+       17974,
+       2640,
+       9000,
+       13
+      ]
+     ],
+     "history_text": [
+      " The slip issued to Ruby says tiger.",
+      " The slip issued to Tony says crow."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change1": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      13907,
+      49993
+     ],
+     "histories": [
+      [
+       561,
+       20485,
+       10579,
+       310,
+       22984,
+       2640,
+       13907,
+       13
+      ],
+      [
+       561,
+       20485,
+       10579,
+       310,
+       17974,
+       2640,
+       49993,
+       13
+      ]
+     ],
+     "history_text": [
+      " The slip issued to Ruby says finger.",
+      " The slip issued to Tony says tiger."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change2": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      9000,
+      40953
+     ],
+     "histories": [
+      [
+       561,
+       20485,
+       10579,
+       310,
+       22984,
+       2640,
+       9000,
+       13
+      ],
+      [
+       561,
+       20485,
+       10579,
+       310,
+       17974,
+       2640,
+       40953,
+       13
+      ]
+     ],
+     "history_text": [
+      " The slip issued to Ruby says crow.",
+      " The slip issued to Tony says chalk."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      9000,
+      49993
+     ],
+     "histories": [
+      [
+       561,
+       20485,
+       10579,
+       310,
+       17974,
+       2640,
+       49993,
+       13
+      ],
+      [
+       561,
+       20485,
+       10579,
+       310,
+       22984,
+       2640,
+       9000,
+       13
+      ]
+     ],
+     "history_text": [
+      " The slip issued to Tony says tiger.",
+      " The slip issued to Ruby says crow."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      9000,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       20485,
+       10579,
+       310,
+       22984,
+       2640,
+       9000,
+       13
+      ]
+     ],
+     "history_text": [
+      " The slip issued to Ruby says crow."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      49993,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       20485,
+       10579,
+       310,
+       22984,
+       2640,
+       49993,
+       13
+      ]
+     ],
+     "history_text": [
+      " The slip issued to Ruby says tiger."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     2832,
+     6041,
+     5743,
+     13
+    ],
+    [
+     4188,
+     44747,
+     5743,
+     264,
+     2545,
+     1518,
+     15322,
+     13
+    ],
+    [
+     2832,
+     6041,
+     5743,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     5743,
+     13
+    ],
+    [
+     2832,
+     6041,
+     10184,
+     13
+    ],
+    [
+     2832,
+     6041,
+     19577,
+     13
+    ],
+    [
+     44747,
+     10184,
+     539,
+     279,
+     1752,
+     506,
+     15322,
+     13
+    ],
+    [
+     2832,
+     6041,
+     10184,
+     13
+    ],
+    [
+     2832,
+     6041,
+     19577,
+     13
+    ],
+    [
+     2832,
+     6041,
+     5743,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     10184,
+     13
+    ],
+    [
+     2832,
+     6041,
+     5743,
+     13
+    ],
+    [
+     2832,
+     6041,
+     10184,
+     13
+    ],
+    [
+     2832,
+     6041,
+     19577,
+     13
+    ],
+    [
+     2832,
+     6041,
+     19577,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     5743,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     19577,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     19577,
+     13
+    ],
+    [
+     2832,
+     6041,
+     5743,
+     13
+    ],
+    [
+     2832,
+     6041,
+     5743,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     7481,
+     13
+    ],
+    [
+     2832,
+     6041,
+     10184,
+     13
+    ],
+    [
+     24876,
+     44747,
+     7481,
+     264,
+     2545,
+     1518,
+     15322,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Drums returned.",
+    " Some drums returned a little before lunch.",
+    " Drums returned.",
+    " Drums moved.",
+    " Drums returned.",
+    " Drums stopped.",
+    " Drums gathered.",
+    " drums stopped by the path at lunch.",
+    " Drums stopped.",
+    " Drums gathered.",
+    " Drums returned.",
+    " Drums moved.",
+    " Drums moved.",
+    " Drums moved.",
+    " Drums stopped.",
+    " Drums returned.",
+    " Drums stopped.",
+    " Drums gathered.",
+    " Drums gathered.",
+    " Drums moved.",
+    " Drums returned.",
+    " Drums moved.",
+    " Drums gathered.",
+    " Drums moved.",
+    " Drums moved.",
+    " Drums gathered.",
+    " Drums returned.",
+    " Drums returned.",
+    " Drums moved.",
+    " Drums moved.",
+    " Drums stopped.",
+    " Several drums moved a little before lunch."
+   ],
+   "competing": {
+    "2": [
+     561,
+     20485,
+     10579,
+     310,
+     63506,
+     2640,
+     15775,
+     13
+    ],
+    "8": [
+     561,
+     20485,
+     10579,
+     310,
+     63506,
+     2640,
+     15775,
+     13
+    ],
+    "32": [
+     561,
+     20485,
+     10579,
+     310,
+     63506,
+     2640,
+     15775,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " The slip issued to Iris says coin.",
+    "8": " The slip issued to Iris says coin.",
+    "32": " The slip issued to Iris says coin."
+   },
+   "family": {
+    "grammar": "The slip issued to {name} says",
+    "neutral_time": "lunch",
+    "neutral_subject": "drums"
+   },
+   "shuffle_context_id": 2,
+   "competitor_name": "Iris",
+   "competitor_word": "coin"
+  },
+  {
+   "context_id": 2,
+   "replicate": "A",
+   "key_names": [
+    "Oliver",
+    "Joan"
+   ],
+   "key_ids": [
+    29260,
+    48420
+   ],
+   "values": [
+    24716,
+    1994,
+    60042,
+    56502
+   ],
+   "value_words": [
+    "sketch",
+    "cap",
+    "goose",
+    "squash"
+   ],
+   "queries": [
+    [
+     561,
+     1304,
+     364,
+     29260,
+     15339
+    ],
+    [
+     561,
+     1304,
+     364,
+     48420,
+     15339
+    ]
+   ],
+   "query_text": [
+    " The form for Oliver reads",
+    " The form for Joan reads"
+   ],
+   "query_key_positions": [
+    3,
+    3
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      24716,
+      1994
+     ],
+     "histories": [
+      [
+       561,
+       1304,
+       364,
+       29260,
+       15339,
+       24716,
+       13
+      ],
+      [
+       561,
+       1304,
+       364,
+       48420,
+       15339,
+       1994,
+       13
+      ]
+     ],
+     "history_text": [
+      " The form for Oliver reads sketch.",
+      " The form for Joan reads cap."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "C": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      1994,
+      24716
+     ],
+     "histories": [
+      [
+       561,
+       1304,
+       364,
+       29260,
+       15339,
+       1994,
+       13
+      ],
+      [
+       561,
+       1304,
+       364,
+       48420,
+       15339,
+       24716,
+       13
+      ]
+     ],
+     "history_text": [
+      " The form for Oliver reads cap.",
+      " The form for Joan reads sketch."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change1": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      60042,
+      1994
+     ],
+     "histories": [
+      [
+       561,
+       1304,
+       364,
+       29260,
+       15339,
+       60042,
+       13
+      ],
+      [
+       561,
+       1304,
+       364,
+       48420,
+       15339,
+       1994,
+       13
+      ]
+     ],
+     "history_text": [
+      " The form for Oliver reads goose.",
+      " The form for Joan reads cap."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change2": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      24716,
+      56502
+     ],
+     "histories": [
+      [
+       561,
+       1304,
+       364,
+       29260,
+       15339,
+       24716,
+       13
+      ],
+      [
+       561,
+       1304,
+       364,
+       48420,
+       15339,
+       56502,
+       13
+      ]
+     ],
+     "history_text": [
+      " The form for Oliver reads sketch.",
+      " The form for Joan reads squash."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      24716,
+      1994
+     ],
+     "histories": [
+      [
+       561,
+       1304,
+       364,
+       48420,
+       15339,
+       1994,
+       13
+      ],
+      [
+       561,
+       1304,
+       364,
+       29260,
+       15339,
+       24716,
+       13
+      ]
+     ],
+     "history_text": [
+      " The form for Joan reads cap.",
+      " The form for Oliver reads sketch."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      24716,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       1304,
+       364,
+       29260,
+       15339,
+       24716,
+       13
+      ]
+     ],
+     "history_text": [
+      " The form for Oliver reads sketch."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      1994,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       1304,
+       364,
+       29260,
+       15339,
+       1994,
+       13
+      ]
+     ],
+     "history_text": [
+      " The form for Oliver reads cap."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     4188,
+     7789,
+     19577,
+     3658,
+     506,
+     14799,
+     13
+    ],
+    [
+     32102,
+     7481,
+     13
+    ],
+    [
+     32102,
+     7481,
+     13
+    ],
+    [
+     32102,
+     7481,
+     13
+    ],
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     32102,
+     7481,
+     13
+    ],
+    [
+     24876,
+     7789,
+     7481,
+     3658,
+     506,
+     14799,
+     13
+    ],
+    [
+     32102,
+     19577,
+     13
+    ],
+    [
+     32102,
+     7481,
+     13
+    ],
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     32102,
+     10184,
+     13
+    ],
+    [
+     32102,
+     10184,
+     13
+    ],
+    [
+     32102,
+     19577,
+     13
+    ],
+    [
+     32102,
+     10184,
+     13
+    ],
+    [
+     32102,
+     10184,
+     13
+    ],
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     32102,
+     10184,
+     13
+    ],
+    [
+     32102,
+     7481,
+     13
+    ],
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     32102,
+     5743,
+     13
+    ],
+    [
+     32102,
+     10184,
+     13
+    ],
+    [
+     32102,
+     19577,
+     13
+    ],
+    [
+     32102,
+     10184,
+     13
+    ],
+    [
+     32102,
+     19577,
+     13
+    ],
+    [
+     32102,
+     10184,
+     13
+    ],
+    [
+     32102,
+     19577,
+     13
+    ],
+    [
+     32102,
+     19577,
+     13
+    ],
+    [
+     24876,
+     7789,
+     5743,
+     3658,
+     506,
+     14799,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Flags returned.",
+    " Some flags gathered together at tea.",
+    " Flags moved.",
+    " Flags moved.",
+    " Flags moved.",
+    " Flags returned.",
+    " Flags moved.",
+    " Several flags moved together at tea.",
+    " Flags gathered.",
+    " Flags moved.",
+    " Flags returned.",
+    " Flags returned.",
+    " Flags returned.",
+    " Flags stopped.",
+    " Flags stopped.",
+    " Flags gathered.",
+    " Flags stopped.",
+    " Flags stopped.",
+    " Flags returned.",
+    " Flags returned.",
+    " Flags stopped.",
+    " Flags moved.",
+    " Flags returned.",
+    " Flags returned.",
+    " Flags stopped.",
+    " Flags gathered.",
+    " Flags stopped.",
+    " Flags gathered.",
+    " Flags stopped.",
+    " Flags gathered.",
+    " Flags gathered.",
+    " Several flags returned together at tea."
+   ],
+   "competing": {
+    "2": [
+     561,
+     1304,
+     364,
+     23081,
+     15339,
+     28503,
+     13
+    ],
+    "8": [
+     561,
+     1304,
+     364,
+     23081,
+     15339,
+     28503,
+     13
+    ],
+    "32": [
+     561,
+     1304,
+     364,
+     23081,
+     15339,
+     28503,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " The form for Gary reads lemon.",
+    "8": " The form for Gary reads lemon.",
+    "32": " The form for Gary reads lemon."
+   },
+   "family": {
+    "grammar": "The form for {name} reads",
+    "neutral_time": "tea",
+    "neutral_subject": "flags"
+   },
+   "shuffle_context_id": 3,
+   "competitor_name": "Gary",
+   "competitor_word": "lemon"
+  },
+  {
+   "context_id": 3,
+   "replicate": "A",
+   "key_names": [
+    "Walter",
+    "Sara"
+   ],
+   "key_ids": [
+    31142,
+    41501
+   ],
+   "values": [
+    14780,
+    32313,
+    22544,
+    50514
+   ],
+   "value_words": [
+    "horse",
+    "rope",
+    "apple",
+    "owl"
+   ],
+   "queries": [
+    [
+     561,
+     3575,
+     3106,
+     310,
+     31142,
+     2640
+    ],
+    [
+     561,
+     3575,
+     3106,
+     310,
+     41501,
+     2640
+    ]
+   ],
+   "query_text": [
+    " The card sent to Walter says",
+    " The card sent to Sara says"
+   ],
+   "query_key_positions": [
+    4,
+    4
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      14780,
+      32313
+     ],
+     "histories": [
+      [
+       561,
+       3575,
+       3106,
+       310,
+       41501,
+       2640,
+       32313,
+       13
+      ],
+      [
+       561,
+       3575,
+       3106,
+       310,
+       31142,
+       2640,
+       14780,
+       13
+      ]
+     ],
+     "history_text": [
+      " The card sent to Sara says rope.",
+      " The card sent to Walter says horse."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "C": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      32313,
+      14780
+     ],
+     "histories": [
+      [
+       561,
+       3575,
+       3106,
+       310,
+       41501,
+       2640,
+       14780,
+       13
+      ],
+      [
+       561,
+       3575,
+       3106,
+       310,
+       31142,
+       2640,
+       32313,
+       13
+      ]
+     ],
+     "history_text": [
+      " The card sent to Sara says horse.",
+      " The card sent to Walter says rope."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change1": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      22544,
+      32313
+     ],
+     "histories": [
+      [
+       561,
+       3575,
+       3106,
+       310,
+       41501,
+       2640,
+       32313,
+       13
+      ],
+      [
+       561,
+       3575,
+       3106,
+       310,
+       31142,
+       2640,
+       22544,
+       13
+      ]
+     ],
+     "history_text": [
+      " The card sent to Sara says rope.",
+      " The card sent to Walter says apple."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change2": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      14780,
+      50514
+     ],
+     "histories": [
+      [
+       561,
+       3575,
+       3106,
+       310,
+       41501,
+       2640,
+       50514,
+       13
+      ],
+      [
+       561,
+       3575,
+       3106,
+       310,
+       31142,
+       2640,
+       14780,
+       13
+      ]
+     ],
+     "history_text": [
+      " The card sent to Sara says owl.",
+      " The card sent to Walter says horse."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      14780,
+      32313
+     ],
+     "histories": [
+      [
+       561,
+       3575,
+       3106,
+       310,
+       31142,
+       2640,
+       14780,
+       13
+      ],
+      [
+       561,
+       3575,
+       3106,
+       310,
+       41501,
+       2640,
+       32313,
+       13
+      ]
+     ],
+     "history_text": [
+      " The card sent to Walter says horse.",
+      " The card sent to Sara says rope."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      14780,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       3575,
+       3106,
+       310,
+       31142,
+       2640,
+       14780,
+       13
+      ]
+     ],
+     "history_text": [
+      " The card sent to Walter says horse."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      32313,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       3575,
+       3106,
+       310,
+       31142,
+       2640,
+       32313,
+       13
+      ]
+     ],
+     "history_text": [
+      " The card sent to Walter says rope."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     24876,
+     580,
+     3490,
+     7481,
+     3658,
+     506,
+     13459,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     10184,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     24876,
+     580,
+     3490,
+     5743,
+     3658,
+     506,
+     13459,
+     13
+    ],
+    [
+     710,
+     3490,
+     7481,
+     13
+    ],
+    [
+     710,
+     3490,
+     19577,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     7481,
+     13
+    ],
+    [
+     710,
+     3490,
+     19577,
+     13
+    ],
+    [
+     710,
+     3490,
+     10184,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     7481,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     19577,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     10184,
+     13
+    ],
+    [
+     710,
+     3490,
+     19577,
+     13
+    ],
+    [
+     710,
+     3490,
+     19577,
+     13
+    ],
+    [
+     710,
+     3490,
+     7481,
+     13
+    ],
+    [
+     710,
+     3490,
+     19577,
+     13
+    ],
+    [
+     710,
+     3490,
+     10184,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     19577,
+     13
+    ],
+    [
+     710,
+     3490,
+     10184,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     710,
+     3490,
+     19577,
+     13
+    ],
+    [
+     710,
+     3490,
+     5743,
+     13
+    ],
+    [
+     24876,
+     580,
+     3490,
+     7481,
+     3658,
+     506,
+     13459,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Kites returned.",
+    " Several kites moved together at dinner.",
+    " Kites returned.",
+    " Kites returned.",
+    " Kites returned.",
+    " Kites stopped.",
+    " Kites returned.",
+    " Several kites returned together at dinner.",
+    " Kites moved.",
+    " Kites gathered.",
+    " Kites returned.",
+    " Kites moved.",
+    " Kites gathered.",
+    " Kites stopped.",
+    " Kites returned.",
+    " Kites moved.",
+    " Kites returned.",
+    " Kites gathered.",
+    " Kites returned.",
+    " Kites stopped.",
+    " Kites gathered.",
+    " Kites gathered.",
+    " Kites moved.",
+    " Kites gathered.",
+    " Kites stopped.",
+    " Kites returned.",
+    " Kites gathered.",
+    " Kites stopped.",
+    " Kites returned.",
+    " Kites gathered.",
+    " Kites returned.",
+    " Several kites moved together at dinner."
+   ],
+   "competing": {
+    "2": [
+     561,
+     3575,
+     3106,
+     310,
+     50568,
+     2640,
+     16602,
+     13
+    ],
+    "8": [
+     561,
+     3575,
+     3106,
+     310,
+     50568,
+     2640,
+     16602,
+     13
+    ],
+    "32": [
+     561,
+     3575,
+     3106,
+     310,
+     50568,
+     2640,
+     16602,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " The card sent to Holly says anchor.",
+    "8": " The card sent to Holly says anchor.",
+    "32": " The card sent to Holly says anchor."
+   },
+   "family": {
+    "grammar": "The card sent to {name} says",
+    "neutral_time": "dinner",
+    "neutral_subject": "kites"
+   },
+   "shuffle_context_id": 0,
+   "competitor_name": "Holly",
+   "competitor_word": "anchor"
+  }
+ ],
+ "token_checks": {
+  "full_prompt_and_continuation_pairs": 648,
+  "bos": false,
+  "model_sha256": "671e47e0ec53c665d048b98c3ecbfd5236b5ca9c3e02ed19fc8f81f7b85140c7"
+ }
+}

@@ -1,0 +1,2479 @@
+{
+ "version": "1.7.0",
+ "split": "train",
+ "seed": 170711,
+ "candidates": [
+  19601,
+  58710,
+  49755,
+  57859,
+  36620,
+  9057,
+  44172,
+  23873,
+  40919,
+  36979,
+  66035,
+  6136,
+  28443,
+  36076,
+  84023,
+  47502,
+  3807,
+  71670,
+  12168,
+  32435,
+  6561,
+  3136,
+  5344,
+  14527,
+  37442,
+  92400,
+  9561,
+  22561,
+  5128,
+  42752,
+  53560,
+  19804
+ ],
+ "candidate_words": [
+  "sword",
+  "saddle",
+  "mug",
+  "frog",
+  "oak",
+  "square",
+  "lace",
+  "fence",
+  "pillow",
+  "yarn",
+  "sponge",
+  "loop",
+  "sail",
+  "trunk",
+  "fern",
+  "camel",
+  "fire",
+  "carrot",
+  "shell",
+  "strap",
+  "star",
+  "window",
+  "mat",
+  "silver",
+  "rabbit",
+  "flute",
+  "ice",
+  "copper",
+  "lock",
+  "syrup",
+  "glove",
+  "bean"
+ ],
+ "contexts": [
+  {
+   "context_id": 0,
+   "replicate": "train",
+   "key_names": [
+    "Anna",
+    "Mark"
+   ],
+   "key_ids": [
+    22499,
+    4246
+   ],
+   "values": [
+    19601,
+    6136,
+    6561,
+    53560
+   ],
+   "value_words": [
+    "sword",
+    "loop",
+    "star",
+    "glove"
+   ],
+   "queries": [
+    [
+     22499,
+     12495,
+     279,
+     3618,
+     440
+    ],
+    [
+     4246,
+     12495,
+     279,
+     3618,
+     440
+    ]
+   ],
+   "query_text": [
+    " Anna marked the box with",
+    " Mark marked the box with"
+   ],
+   "query_key_positions": [
+    0,
+    0
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      19601,
+      6136
+     ],
+     "histories": [
+      [
+       22499,
+       12495,
+       279,
+       3618,
+       440,
+       19601,
+       13
+      ],
+      [
+       4246,
+       12495,
+       279,
+       3618,
+       440,
+       6136,
+       13
+      ]
+     ],
+     "history_text": [
+      " Anna marked the box with sword.",
+      " Mark marked the box with loop."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "C": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      6136,
+      19601
+     ],
+     "histories": [
+      [
+       22499,
+       12495,
+       279,
+       3618,
+       440,
+       6136,
+       13
+      ],
+      [
+       4246,
+       12495,
+       279,
+       3618,
+       440,
+       19601,
+       13
+      ]
+     ],
+     "history_text": [
+      " Anna marked the box with loop.",
+      " Mark marked the box with sword."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change1": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      6561,
+      6136
+     ],
+     "histories": [
+      [
+       22499,
+       12495,
+       279,
+       3618,
+       440,
+       6561,
+       13
+      ],
+      [
+       4246,
+       12495,
+       279,
+       3618,
+       440,
+       6136,
+       13
+      ]
+     ],
+     "history_text": [
+      " Anna marked the box with star.",
+      " Mark marked the box with loop."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change2": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      19601,
+      53560
+     ],
+     "histories": [
+      [
+       22499,
+       12495,
+       279,
+       3618,
+       440,
+       19601,
+       13
+      ],
+      [
+       4246,
+       12495,
+       279,
+       3618,
+       440,
+       53560,
+       13
+      ]
+     ],
+     "history_text": [
+      " Anna marked the box with sword.",
+      " Mark marked the box with glove."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      19601,
+      6136
+     ],
+     "histories": [
+      [
+       4246,
+       12495,
+       279,
+       3618,
+       440,
+       6136,
+       13
+      ],
+      [
+       22499,
+       12495,
+       279,
+       3618,
+       440,
+       19601,
+       13
+      ]
+     ],
+     "history_text": [
+      " Mark marked the box with loop.",
+      " Anna marked the box with sword."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      19601,
+      null
+     ],
+     "histories": [
+      [
+       22499,
+       12495,
+       279,
+       3618,
+       440,
+       19601,
+       13
+      ]
+     ],
+     "history_text": [
+      " Anna marked the box with sword."
+     ],
+     "key_positions": [
+      0
+     ],
+     "value_positions": [
+      5
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      6136,
+      null
+     ],
+     "histories": [
+      [
+       22499,
+       12495,
+       279,
+       3618,
+       440,
+       6136,
+       13
+      ]
+     ],
+     "history_text": [
+      " Anna marked the box with loop."
+     ],
+     "key_positions": [
+      0
+     ],
+     "value_positions": [
+      5
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     24876,
+     19053,
+     7481,
+     1495,
+     506,
+     37119,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     24876,
+     19053,
+     5743,
+     1495,
+     506,
+     37119,
+     13
+    ],
+    [
+     54634,
+     7481,
+     13
+    ],
+    [
+     54634,
+     7481,
+     13
+    ],
+    [
+     54634,
+     7481,
+     13
+    ],
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     54634,
+     19577,
+     13
+    ],
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     54634,
+     19577,
+     13
+    ],
+    [
+     54634,
+     7481,
+     13
+    ],
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     54634,
+     7481,
+     13
+    ],
+    [
+     54634,
+     19577,
+     13
+    ],
+    [
+     54634,
+     10184,
+     13
+    ],
+    [
+     54634,
+     5743,
+     13
+    ],
+    [
+     54634,
+     19577,
+     13
+    ],
+    [
+     54634,
+     19577,
+     13
+    ],
+    [
+     54634,
+     7481,
+     13
+    ],
+    [
+     4188,
+     19053,
+     5743,
+     1495,
+     506,
+     37119,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Birds stopped.",
+    " Several birds moved again at dawn.",
+    " Birds returned.",
+    " Birds returned.",
+    " Birds returned.",
+    " Birds returned.",
+    " Birds returned.",
+    " Several birds returned again at dawn.",
+    " Birds moved.",
+    " Birds moved.",
+    " Birds moved.",
+    " Birds stopped.",
+    " Birds stopped.",
+    " Birds returned.",
+    " Birds stopped.",
+    " Birds returned.",
+    " Birds stopped.",
+    " Birds returned.",
+    " Birds stopped.",
+    " Birds gathered.",
+    " Birds stopped.",
+    " Birds gathered.",
+    " Birds moved.",
+    " Birds stopped.",
+    " Birds moved.",
+    " Birds gathered.",
+    " Birds stopped.",
+    " Birds returned.",
+    " Birds gathered.",
+    " Birds gathered.",
+    " Birds moved.",
+    " Some birds returned again at dawn."
+   ],
+   "competing": {
+    "2": [
+     28956,
+     12495,
+     279,
+     3618,
+     440,
+     57406,
+     13
+    ],
+    "8": [
+     28956,
+     12495,
+     279,
+     3618,
+     440,
+     57406,
+     13
+    ],
+    "32": [
+     28956,
+     12495,
+     279,
+     3618,
+     440,
+     57406,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " Susan marked the box with crab.",
+    "8": " Susan marked the box with crab.",
+    "32": " Susan marked the box with crab."
+   },
+   "family": {
+    "grammar": "{name} marked the box with",
+    "neutral_time": "dawn",
+    "neutral_subject": "birds"
+   },
+   "shuffle_context_id": 1,
+   "competitor_name": "Susan",
+   "competitor_word": "crab"
+  },
+  {
+   "context_id": 1,
+   "replicate": "train",
+   "key_names": [
+    "Ben",
+    "Paul"
+   ],
+   "key_ids": [
+    7124,
+    6683
+   ],
+   "values": [
+    66035,
+    71670,
+    9561,
+    57859
+   ],
+   "value_words": [
+    "sponge",
+    "carrot",
+    "ice",
+    "frog"
+   ],
+   "queries": [
+    [
+     1848,
+     279,
+     17587,
+     11,
+     7124,
+     5947
+    ],
+    [
+     1848,
+     279,
+     17587,
+     11,
+     6683,
+     5947
+    ]
+   ],
+   "query_text": [
+    " On the gate, Ben wrote",
+    " On the gate, Paul wrote"
+   ],
+   "query_key_positions": [
+    4,
+    4
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      66035,
+      71670
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       17587,
+       11,
+       7124,
+       5947,
+       66035,
+       13
+      ],
+      [
+       1848,
+       279,
+       17587,
+       11,
+       6683,
+       5947,
+       71670,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the gate, Ben wrote sponge.",
+      " On the gate, Paul wrote carrot."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "C": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      71670,
+      66035
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       17587,
+       11,
+       7124,
+       5947,
+       71670,
+       13
+      ],
+      [
+       1848,
+       279,
+       17587,
+       11,
+       6683,
+       5947,
+       66035,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the gate, Ben wrote carrot.",
+      " On the gate, Paul wrote sponge."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change1": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      9561,
+      71670
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       17587,
+       11,
+       7124,
+       5947,
+       9561,
+       13
+      ],
+      [
+       1848,
+       279,
+       17587,
+       11,
+       6683,
+       5947,
+       71670,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the gate, Ben wrote ice.",
+      " On the gate, Paul wrote carrot."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change2": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      66035,
+      57859
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       17587,
+       11,
+       7124,
+       5947,
+       66035,
+       13
+      ],
+      [
+       1848,
+       279,
+       17587,
+       11,
+       6683,
+       5947,
+       57859,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the gate, Ben wrote sponge.",
+      " On the gate, Paul wrote frog."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      66035,
+      71670
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       17587,
+       11,
+       6683,
+       5947,
+       71670,
+       13
+      ],
+      [
+       1848,
+       279,
+       17587,
+       11,
+       7124,
+       5947,
+       66035,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the gate, Paul wrote carrot.",
+      " On the gate, Ben wrote sponge."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      66035,
+      null
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       17587,
+       11,
+       7124,
+       5947,
+       66035,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the gate, Ben wrote sponge."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      71670,
+      null
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       17587,
+       11,
+       7124,
+       5947,
+       71670,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the gate, Ben wrote carrot."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     561,
+     86369,
+     19577,
+     264,
+     2545,
+     1518,
+     89687,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     561,
+     86369,
+     10184,
+     264,
+     2545,
+     1518,
+     89687,
+     13
+    ],
+    [
+     22685,
+     5676,
+     10184,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     10184,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     19577,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     19577,
+     13
+    ],
+    [
+     22685,
+     5676,
+     10184,
+     13
+    ],
+    [
+     22685,
+     5676,
+     10184,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     5743,
+     13
+    ],
+    [
+     22685,
+     5676,
+     19577,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     7481,
+     13
+    ],
+    [
+     22685,
+     5676,
+     19577,
+     13
+    ],
+    [
+     86369,
+     19577,
+     539,
+     279,
+     1752,
+     506,
+     89687,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Frogs moved.",
+    " The frogs gathered a little before dusk.",
+    " Frogs moved.",
+    " Frogs returned.",
+    " Frogs moved.",
+    " Frogs returned.",
+    " Frogs moved.",
+    " The frogs stopped a little before dusk.",
+    " Frogs stopped.",
+    " Frogs moved.",
+    " Frogs moved.",
+    " Frogs returned.",
+    " Frogs moved.",
+    " Frogs stopped.",
+    " Frogs moved.",
+    " Frogs returned.",
+    " Frogs moved.",
+    " Frogs returned.",
+    " Frogs returned.",
+    " Frogs gathered.",
+    " Frogs returned.",
+    " Frogs returned.",
+    " Frogs gathered.",
+    " Frogs stopped.",
+    " Frogs stopped.",
+    " Frogs returned.",
+    " Frogs returned.",
+    " Frogs gathered.",
+    " Frogs moved.",
+    " Frogs moved.",
+    " Frogs gathered.",
+    " frogs gathered by the path at dusk."
+   ],
+   "competing": {
+    "2": [
+     1848,
+     279,
+     17587,
+     11,
+     19084,
+     5947,
+     15282,
+     13
+    ],
+    "8": [
+     1848,
+     279,
+     17587,
+     11,
+     19084,
+     5947,
+     15282,
+     13
+    ],
+    "32": [
+     1848,
+     279,
+     17587,
+     11,
+     19084,
+     5947,
+     15282,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " On the gate, Jean wrote bat.",
+    "8": " On the gate, Jean wrote bat.",
+    "32": " On the gate, Jean wrote bat."
+   },
+   "family": {
+    "grammar": "On the gate, {name} wrote",
+    "neutral_time": "dusk",
+    "neutral_subject": "frogs"
+   },
+   "shuffle_context_id": 2,
+   "competitor_name": "Jean",
+   "competitor_word": "bat"
+  },
+  {
+   "context_id": 2,
+   "replicate": "train",
+   "key_names": [
+    "Eric",
+    "Kevin"
+   ],
+   "key_ids": [
+    15768,
+    15883
+   ],
+   "values": [
+    12168,
+    19804,
+    36620,
+    28443
+   ],
+   "value_words": [
+    "shell",
+    "bean",
+    "oak",
+    "sail"
+   ],
+   "queries": [
+    [
+     15768,
+     12495,
+     279,
+     5817,
+     440
+    ],
+    [
+     15883,
+     12495,
+     279,
+     5817,
+     440
+    ]
+   ],
+   "query_text": [
+    " Eric marked the door with",
+    " Kevin marked the door with"
+   ],
+   "query_key_positions": [
+    0,
+    0
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      12168,
+      19804
+     ],
+     "histories": [
+      [
+       15883,
+       12495,
+       279,
+       5817,
+       440,
+       19804,
+       13
+      ],
+      [
+       15768,
+       12495,
+       279,
+       5817,
+       440,
+       12168,
+       13
+      ]
+     ],
+     "history_text": [
+      " Kevin marked the door with bean.",
+      " Eric marked the door with shell."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "C": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      19804,
+      12168
+     ],
+     "histories": [
+      [
+       15883,
+       12495,
+       279,
+       5817,
+       440,
+       12168,
+       13
+      ],
+      [
+       15768,
+       12495,
+       279,
+       5817,
+       440,
+       19804,
+       13
+      ]
+     ],
+     "history_text": [
+      " Kevin marked the door with shell.",
+      " Eric marked the door with bean."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change1": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      36620,
+      19804
+     ],
+     "histories": [
+      [
+       15883,
+       12495,
+       279,
+       5817,
+       440,
+       19804,
+       13
+      ],
+      [
+       15768,
+       12495,
+       279,
+       5817,
+       440,
+       36620,
+       13
+      ]
+     ],
+     "history_text": [
+      " Kevin marked the door with bean.",
+      " Eric marked the door with oak."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change2": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      12168,
+      28443
+     ],
+     "histories": [
+      [
+       15883,
+       12495,
+       279,
+       5817,
+       440,
+       28443,
+       13
+      ],
+      [
+       15768,
+       12495,
+       279,
+       5817,
+       440,
+       12168,
+       13
+      ]
+     ],
+     "history_text": [
+      " Kevin marked the door with sail.",
+      " Eric marked the door with shell."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      12168,
+      19804
+     ],
+     "histories": [
+      [
+       15768,
+       12495,
+       279,
+       5817,
+       440,
+       12168,
+       13
+      ],
+      [
+       15883,
+       12495,
+       279,
+       5817,
+       440,
+       19804,
+       13
+      ]
+     ],
+     "history_text": [
+      " Eric marked the door with shell.",
+      " Kevin marked the door with bean."
+     ],
+     "key_positions": [
+      0,
+      0
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      12168,
+      null
+     ],
+     "histories": [
+      [
+       15768,
+       12495,
+       279,
+       5817,
+       440,
+       12168,
+       13
+      ]
+     ],
+     "history_text": [
+      " Eric marked the door with shell."
+     ],
+     "key_positions": [
+      0
+     ],
+     "value_positions": [
+      5
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      19804,
+      null
+     ],
+     "histories": [
+      [
+       15768,
+       12495,
+       279,
+       5817,
+       440,
+       19804,
+       13
+      ]
+     ],
+     "history_text": [
+      " Eric marked the door with bean."
+     ],
+     "key_positions": [
+      0
+     ],
+     "value_positions": [
+      5
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     2436,
+     1798,
+     19577,
+     13
+    ],
+    [
+     561,
+     30592,
+     19577,
+     3658,
+     506,
+     35915,
+     13
+    ],
+    [
+     2436,
+     1798,
+     19577,
+     13
+    ],
+    [
+     2436,
+     1798,
+     10184,
+     13
+    ],
+    [
+     2436,
+     1798,
+     10184,
+     13
+    ],
+    [
+     2436,
+     1798,
+     10184,
+     13
+    ],
+    [
+     2436,
+     1798,
+     19577,
+     13
+    ],
+    [
+     24876,
+     30592,
+     19577,
+     3658,
+     506,
+     35915,
+     13
+    ],
+    [
+     2436,
+     1798,
+     7481,
+     13
+    ],
+    [
+     2436,
+     1798,
+     7481,
+     13
+    ],
+    [
+     2436,
+     1798,
+     5743,
+     13
+    ],
+    [
+     2436,
+     1798,
+     7481,
+     13
+    ],
+    [
+     2436,
+     1798,
+     19577,
+     13
+    ],
+    [
+     2436,
+     1798,
+     19577,
+     13
+    ],
+    [
+     2436,
+     1798,
+     5743,
+     13
+    ],
+    [
+     2436,
+     1798,
+     5743,
+     13
+    ],
+    [
+     2436,
+     1798,
+     19577,
+     13
+    ],
+    [
+     2436,
+     1798,
+     10184,
+     13
+    ],
+    [
+     2436,
+     1798,
+     7481,
+     13
+    ],
+    [
+     2436,
+     1798,
+     5743,
+     13
+    ],
+    [
+     2436,
+     1798,
+     10184,
+     13
+    ],
+    [
+     2436,
+     1798,
+     5743,
+     13
+    ],
+    [
+     2436,
+     1798,
+     5743,
+     13
+    ],
+    [
+     2436,
+     1798,
+     10184,
+     13
+    ],
+    [
+     2436,
+     1798,
+     19577,
+     13
+    ],
+    [
+     2436,
+     1798,
+     5743,
+     13
+    ],
+    [
+     2436,
+     1798,
+     19577,
+     13
+    ],
+    [
+     2436,
+     1798,
+     5743,
+     13
+    ],
+    [
+     2436,
+     1798,
+     10184,
+     13
+    ],
+    [
+     2436,
+     1798,
+     10184,
+     13
+    ],
+    [
+     2436,
+     1798,
+     7481,
+     13
+    ],
+    [
+     561,
+     30592,
+     5743,
+     3658,
+     506,
+     35915,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Boats gathered.",
+    " The boats gathered together at noon.",
+    " Boats gathered.",
+    " Boats stopped.",
+    " Boats stopped.",
+    " Boats stopped.",
+    " Boats gathered.",
+    " Several boats gathered together at noon.",
+    " Boats moved.",
+    " Boats moved.",
+    " Boats returned.",
+    " Boats moved.",
+    " Boats gathered.",
+    " Boats gathered.",
+    " Boats returned.",
+    " Boats returned.",
+    " Boats gathered.",
+    " Boats stopped.",
+    " Boats moved.",
+    " Boats returned.",
+    " Boats stopped.",
+    " Boats returned.",
+    " Boats returned.",
+    " Boats stopped.",
+    " Boats gathered.",
+    " Boats returned.",
+    " Boats gathered.",
+    " Boats returned.",
+    " Boats stopped.",
+    " Boats stopped.",
+    " Boats moved.",
+    " The boats returned together at noon."
+   ],
+   "competing": {
+    "2": [
+     9523,
+     12495,
+     279,
+     5817,
+     440,
+     14231,
+     13
+    ],
+    "8": [
+     9523,
+     12495,
+     279,
+     5817,
+     440,
+     14231,
+     13
+    ],
+    "32": [
+     9523,
+     12495,
+     279,
+     5817,
+     440,
+     14231,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " Scott marked the door with cable.",
+    "8": " Scott marked the door with cable.",
+    "32": " Scott marked the door with cable."
+   },
+   "family": {
+    "grammar": "{name} marked the door with",
+    "neutral_time": "noon",
+    "neutral_subject": "boats"
+   },
+   "shuffle_context_id": 3,
+   "competitor_name": "Scott",
+   "competitor_word": "cable"
+  },
+  {
+   "context_id": 3,
+   "replicate": "train",
+   "key_names": [
+    "Lily",
+    "Maria"
+   ],
+   "key_ids": [
+    45714,
+    22299
+   ],
+   "values": [
+    42752,
+    44172,
+    36979,
+    5344
+   ],
+   "value_words": [
+    "syrup",
+    "lace",
+    "yarn",
+    "mat"
+   ],
+   "queries": [
+    [
+     1848,
+     279,
+     1105,
+     11,
+     45714,
+     5947
+    ],
+    [
+     1848,
+     279,
+     1105,
+     11,
+     22299,
+     5947
+    ]
+   ],
+   "query_text": [
+    " On the case, Lily wrote",
+    " On the case, Maria wrote"
+   ],
+   "query_key_positions": [
+    4,
+    4
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      42752,
+      44172
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       1105,
+       11,
+       22299,
+       5947,
+       44172,
+       13
+      ],
+      [
+       1848,
+       279,
+       1105,
+       11,
+       45714,
+       5947,
+       42752,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the case, Maria wrote lace.",
+      " On the case, Lily wrote syrup."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "C": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      44172,
+      42752
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       1105,
+       11,
+       22299,
+       5947,
+       42752,
+       13
+      ],
+      [
+       1848,
+       279,
+       1105,
+       11,
+       45714,
+       5947,
+       44172,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the case, Maria wrote syrup.",
+      " On the case, Lily wrote lace."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change1": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      36979,
+      44172
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       1105,
+       11,
+       22299,
+       5947,
+       44172,
+       13
+      ],
+      [
+       1848,
+       279,
+       1105,
+       11,
+       45714,
+       5947,
+       36979,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the case, Maria wrote lace.",
+      " On the case, Lily wrote yarn."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change2": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      42752,
+      5344
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       1105,
+       11,
+       22299,
+       5947,
+       5344,
+       13
+      ],
+      [
+       1848,
+       279,
+       1105,
+       11,
+       45714,
+       5947,
+       42752,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the case, Maria wrote mat.",
+      " On the case, Lily wrote syrup."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      42752,
+      44172
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       1105,
+       11,
+       45714,
+       5947,
+       42752,
+       13
+      ],
+      [
+       1848,
+       279,
+       1105,
+       11,
+       22299,
+       5947,
+       44172,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the case, Lily wrote syrup.",
+      " On the case, Maria wrote lace."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      42752,
+      null
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       1105,
+       11,
+       45714,
+       5947,
+       42752,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the case, Lily wrote syrup."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      44172,
+      null
+     ],
+     "histories": [
+      [
+       1848,
+       279,
+       1105,
+       11,
+       45714,
+       5947,
+       44172,
+       13
+      ]
+     ],
+     "history_text": [
+      " On the case, Lily wrote lace."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     39450,
+     4577,
+     5743,
+     13
+    ],
+    [
+     15113,
+     4577,
+     10184,
+     264,
+     2545,
+     1518,
+     31266,
+     13
+    ],
+    [
+     39450,
+     4577,
+     10184,
+     13
+    ],
+    [
+     39450,
+     4577,
+     5743,
+     13
+    ],
+    [
+     39450,
+     4577,
+     10184,
+     13
+    ],
+    [
+     39450,
+     4577,
+     5743,
+     13
+    ],
+    [
+     39450,
+     4577,
+     7481,
+     13
+    ],
+    [
+     15113,
+     4577,
+     7481,
+     264,
+     2545,
+     1518,
+     31266,
+     13
+    ],
+    [
+     39450,
+     4577,
+     7481,
+     13
+    ],
+    [
+     39450,
+     4577,
+     7481,
+     13
+    ],
+    [
+     39450,
+     4577,
+     5743,
+     13
+    ],
+    [
+     39450,
+     4577,
+     5743,
+     13
+    ],
+    [
+     39450,
+     4577,
+     7481,
+     13
+    ],
+    [
+     39450,
+     4577,
+     10184,
+     13
+    ],
+    [
+     39450,
+     4577,
+     19577,
+     13
+    ],
+    [
+     39450,
+     4577,
+     10184,
+     13
+    ],
+    [
+     39450,
+     4577,
+     5743,
+     13
+    ],
+    [
+     39450,
+     4577,
+     7481,
+     13
+    ],
+    [
+     39450,
+     4577,
+     10184,
+     13
+    ],
+    [
+     39450,
+     4577,
+     19577,
+     13
+    ],
+    [
+     39450,
+     4577,
+     7481,
+     13
+    ],
+    [
+     39450,
+     4577,
+     5743,
+     13
+    ],
+    [
+     39450,
+     4577,
+     7481,
+     13
+    ],
+    [
+     39450,
+     4577,
+     19577,
+     13
+    ],
+    [
+     39450,
+     4577,
+     10184,
+     13
+    ],
+    [
+     39450,
+     4577,
+     10184,
+     13
+    ],
+    [
+     39450,
+     4577,
+     19577,
+     13
+    ],
+    [
+     39450,
+     4577,
+     5743,
+     13
+    ],
+    [
+     39450,
+     4577,
+     19577,
+     13
+    ],
+    [
+     39450,
+     4577,
+     19577,
+     13
+    ],
+    [
+     39450,
+     4577,
+     7481,
+     13
+    ],
+    [
+     24876,
+     15113,
+     4577,
+     5743,
+     3658,
+     506,
+     31266,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Owls returned.",
+    " owls stopped a little before midnight.",
+    " Owls stopped.",
+    " Owls returned.",
+    " Owls stopped.",
+    " Owls returned.",
+    " Owls moved.",
+    " owls moved a little before midnight.",
+    " Owls moved.",
+    " Owls moved.",
+    " Owls returned.",
+    " Owls returned.",
+    " Owls moved.",
+    " Owls stopped.",
+    " Owls gathered.",
+    " Owls stopped.",
+    " Owls returned.",
+    " Owls moved.",
+    " Owls stopped.",
+    " Owls gathered.",
+    " Owls moved.",
+    " Owls returned.",
+    " Owls moved.",
+    " Owls gathered.",
+    " Owls stopped.",
+    " Owls stopped.",
+    " Owls gathered.",
+    " Owls returned.",
+    " Owls gathered.",
+    " Owls gathered.",
+    " Owls moved.",
+    " Several owls returned together at midnight."
+   ],
+   "competing": {
+    "2": [
+     1848,
+     279,
+     1105,
+     11,
+     28246,
+     5947,
+     1810,
+     13
+    ],
+    "8": [
+     1848,
+     279,
+     1105,
+     11,
+     28246,
+     5947,
+     1810,
+     13
+    ],
+    "32": [
+     1848,
+     279,
+     1105,
+     11,
+     28246,
+     5947,
+     1810,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " On the case, Kate wrote fin.",
+    "8": " On the case, Kate wrote fin.",
+    "32": " On the case, Kate wrote fin."
+   },
+   "family": {
+    "grammar": "On the case, {name} wrote",
+    "neutral_time": "midnight",
+    "neutral_subject": "owls"
+   },
+   "shuffle_context_id": 0,
+   "competitor_name": "Kate",
+   "competitor_word": "fin"
+  }
+ ],
+ "token_checks": {
+  "full_prompt_and_continuation_pairs": 648,
+  "bos": false,
+  "model_sha256": "671e47e0ec53c665d048b98c3ecbfd5236b5ca9c3e02ed19fc8f81f7b85140c7"
+ }
+}

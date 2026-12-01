@@ -1,0 +1,2519 @@
+{
+ "version": "1.7.0",
+ "split": "B",
+ "seed": 170714,
+ "candidates": [
+  45646,
+  31253,
+  23083,
+  5984,
+  8505,
+  3037,
+  40341,
+  22472,
+  25439,
+  91536,
+  37452,
+  6696,
+  40348,
+  73237,
+  7853,
+  25685,
+  12781,
+  27415,
+  19052,
+  25929,
+  67615,
+  13621,
+  50255,
+  57867,
+  22081,
+  5281,
+  31958,
+  49431,
+  25570,
+  31508,
+  41908,
+  85985
+ ],
+ "candidate_words": [
+  "dove",
+  "barn",
+  "ash",
+  "paint",
+  "baby",
+  "button",
+  "lime",
+  "drum",
+  "piano",
+  "lizard",
+  "potato",
+  "mask",
+  "prince",
+  "baker",
+  "brain",
+  "crown",
+  "sugar",
+  "mint",
+  "rice",
+  "soap",
+  "comet",
+  "basket",
+  "coral",
+  "eagle",
+  "nest",
+  "scale",
+  "wheat",
+  "grape",
+  "ink",
+  "castle",
+  "palace",
+  "chimney"
+ ],
+ "contexts": [
+  {
+   "context_id": 0,
+   "replicate": "B",
+   "key_names": [
+    "Owen",
+    "Victor"
+   ],
+   "key_ids": [
+    45147,
+    31247
+   ],
+   "values": [
+    31253,
+    19052,
+    25439,
+    31508
+   ],
+   "value_words": [
+    "barn",
+    "rice",
+    "piano",
+    "castle"
+   ],
+   "queries": [
+    [
+     357,
+     1876,
+     494,
+     45147,
+     2640
+    ],
+    [
+     357,
+     1876,
+     494,
+     31247,
+     2640
+    ]
+   ],
+   "query_text": [
+    " A message from Owen says",
+    " A message from Victor says"
+   ],
+   "query_key_positions": [
+    3,
+    3
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      31253,
+      19052
+     ],
+     "histories": [
+      [
+       357,
+       1876,
+       494,
+       31247,
+       2640,
+       19052,
+       13
+      ],
+      [
+       357,
+       1876,
+       494,
+       45147,
+       2640,
+       31253,
+       13
+      ]
+     ],
+     "history_text": [
+      " A message from Victor says rice.",
+      " A message from Owen says barn."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "C": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      19052,
+      31253
+     ],
+     "histories": [
+      [
+       357,
+       1876,
+       494,
+       31247,
+       2640,
+       31253,
+       13
+      ],
+      [
+       357,
+       1876,
+       494,
+       45147,
+       2640,
+       19052,
+       13
+      ]
+     ],
+     "history_text": [
+      " A message from Victor says barn.",
+      " A message from Owen says rice."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change1": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      25439,
+      19052
+     ],
+     "histories": [
+      [
+       357,
+       1876,
+       494,
+       31247,
+       2640,
+       19052,
+       13
+      ],
+      [
+       357,
+       1876,
+       494,
+       45147,
+       2640,
+       25439,
+       13
+      ]
+     ],
+     "history_text": [
+      " A message from Victor says rice.",
+      " A message from Owen says piano."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change2": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      31253,
+      31508
+     ],
+     "histories": [
+      [
+       357,
+       1876,
+       494,
+       31247,
+       2640,
+       31508,
+       13
+      ],
+      [
+       357,
+       1876,
+       494,
+       45147,
+       2640,
+       31253,
+       13
+      ]
+     ],
+     "history_text": [
+      " A message from Victor says castle.",
+      " A message from Owen says barn."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      31253,
+      19052
+     ],
+     "histories": [
+      [
+       357,
+       1876,
+       494,
+       45147,
+       2640,
+       31253,
+       13
+      ],
+      [
+       357,
+       1876,
+       494,
+       31247,
+       2640,
+       19052,
+       13
+      ]
+     ],
+     "history_text": [
+      " A message from Owen says barn.",
+      " A message from Victor says rice."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      31253,
+      null
+     ],
+     "histories": [
+      [
+       357,
+       1876,
+       494,
+       45147,
+       2640,
+       31253,
+       13
+      ]
+     ],
+     "history_text": [
+      " A message from Owen says barn."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      19052,
+      null
+     ],
+     "histories": [
+      [
+       357,
+       1876,
+       494,
+       45147,
+       2640,
+       19052,
+       13
+      ]
+     ],
+     "history_text": [
+      " A message from Owen says rice."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     561,
+     75119,
+     5743,
+     3658,
+     506,
+     10151,
+     13
+    ],
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     65497,
+     19577,
+     13
+    ],
+    [
+     65497,
+     19577,
+     13
+    ],
+    [
+     65497,
+     10184,
+     13
+    ],
+    [
+     65497,
+     7481,
+     13
+    ],
+    [
+     561,
+     75119,
+     5743,
+     3658,
+     506,
+     10151,
+     13
+    ],
+    [
+     65497,
+     10184,
+     13
+    ],
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     65497,
+     7481,
+     13
+    ],
+    [
+     65497,
+     19577,
+     13
+    ],
+    [
+     65497,
+     10184,
+     13
+    ],
+    [
+     65497,
+     10184,
+     13
+    ],
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     65497,
+     7481,
+     13
+    ],
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     65497,
+     7481,
+     13
+    ],
+    [
+     65497,
+     19577,
+     13
+    ],
+    [
+     65497,
+     19577,
+     13
+    ],
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     65497,
+     19577,
+     13
+    ],
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     65497,
+     10184,
+     13
+    ],
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     65497,
+     7481,
+     13
+    ],
+    [
+     65497,
+     19577,
+     13
+    ],
+    [
+     65497,
+     7481,
+     13
+    ],
+    [
+     65497,
+     5743,
+     13
+    ],
+    [
+     65497,
+     19577,
+     13
+    ],
+    [
+     65497,
+     7481,
+     13
+    ],
+    [
+     4188,
+     75119,
+     7481,
+     1495,
+     506,
+     10151,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Ducks returned.",
+    " The ducks returned together at spring.",
+    " Ducks returned.",
+    " Ducks gathered.",
+    " Ducks gathered.",
+    " Ducks stopped.",
+    " Ducks moved.",
+    " The ducks returned together at spring.",
+    " Ducks stopped.",
+    " Ducks returned.",
+    " Ducks moved.",
+    " Ducks gathered.",
+    " Ducks stopped.",
+    " Ducks stopped.",
+    " Ducks returned.",
+    " Ducks moved.",
+    " Ducks returned.",
+    " Ducks moved.",
+    " Ducks gathered.",
+    " Ducks gathered.",
+    " Ducks returned.",
+    " Ducks gathered.",
+    " Ducks returned.",
+    " Ducks stopped.",
+    " Ducks returned.",
+    " Ducks moved.",
+    " Ducks gathered.",
+    " Ducks moved.",
+    " Ducks returned.",
+    " Ducks gathered.",
+    " Ducks moved.",
+    " Some ducks moved again at spring."
+   ],
+   "competing": {
+    "2": [
+     357,
+     1876,
+     494,
+     29881,
+     2640,
+     45192,
+     13
+    ],
+    "8": [
+     357,
+     1876,
+     494,
+     29881,
+     2640,
+     45192,
+     13
+    ],
+    "32": [
+     357,
+     1876,
+     494,
+     29881,
+     2640,
+     45192,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " A message from Blake says balloon.",
+    "8": " A message from Blake says balloon.",
+    "32": " A message from Blake says balloon."
+   },
+   "family": {
+    "grammar": "A message from {name} says",
+    "neutral_time": "spring",
+    "neutral_subject": "ducks"
+   },
+   "shuffle_context_id": 1,
+   "competitor_name": "Blake",
+   "competitor_word": "balloon"
+  },
+  {
+   "context_id": 1,
+   "replicate": "B",
+   "key_names": [
+    "Rachel",
+    "Rose"
+   ],
+   "key_ids": [
+    30398,
+    15492
+   ],
+   "values": [
+    6696,
+    85985,
+    50255,
+    40341
+   ],
+   "value_words": [
+    "mask",
+    "chimney",
+    "coral",
+    "lime"
+   ],
+   "queries": [
+    [
+     10235,
+     310,
+     279,
+     6321,
+     11,
+     30398,
+     12405
+    ],
+    [
+     10235,
+     310,
+     279,
+     6321,
+     11,
+     15492,
+     12405
+    ]
+   ],
+   "query_text": [
+    " According to the letter, Rachel picked",
+    " According to the letter, Rose picked"
+   ],
+   "query_key_positions": [
+    5,
+    5
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      6696,
+      85985
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       15492,
+       12405,
+       85985,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       30398,
+       12405,
+       6696,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the letter, Rose picked chimney.",
+      " According to the letter, Rachel picked mask."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "C": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      85985,
+      6696
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       15492,
+       12405,
+       6696,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       30398,
+       12405,
+       85985,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the letter, Rose picked mask.",
+      " According to the letter, Rachel picked chimney."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "change1": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      50255,
+      85985
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       15492,
+       12405,
+       85985,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       30398,
+       12405,
+       50255,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the letter, Rose picked chimney.",
+      " According to the letter, Rachel picked coral."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "change2": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      6696,
+      40341
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       15492,
+       12405,
+       40341,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       30398,
+       12405,
+       6696,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the letter, Rose picked lime.",
+      " According to the letter, Rachel picked mask."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      6696,
+      85985
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       30398,
+       12405,
+       6696,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       15492,
+       12405,
+       85985,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the letter, Rachel picked mask.",
+      " According to the letter, Rose picked chimney."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      6696,
+      null
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       30398,
+       12405,
+       6696,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the letter, Rachel picked mask."
+     ],
+     "key_positions": [
+      5
+     ],
+     "value_positions": [
+      7
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      85985,
+      null
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       6321,
+       11,
+       30398,
+       12405,
+       85985,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the letter, Rachel picked chimney."
+     ],
+     "key_positions": [
+      5
+     ],
+     "value_positions": [
+      7
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     2732,
+     287,
+     19577,
+     13
+    ],
+    [
+     24876,
+     38152,
+     10184,
+     539,
+     279,
+     1752,
+     506,
+     7094,
+     13
+    ],
+    [
+     2732,
+     287,
+     5743,
+     13
+    ],
+    [
+     2732,
+     287,
+     5743,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     7481,
+     13
+    ],
+    [
+     24876,
+     38152,
+     19577,
+     539,
+     279,
+     1752,
+     506,
+     7094,
+     13
+    ],
+    [
+     2732,
+     287,
+     19577,
+     13
+    ],
+    [
+     2732,
+     287,
+     7481,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     5743,
+     13
+    ],
+    [
+     2732,
+     287,
+     5743,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     5743,
+     13
+    ],
+    [
+     2732,
+     287,
+     7481,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     19577,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     5743,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     7481,
+     13
+    ],
+    [
+     2732,
+     287,
+     5743,
+     13
+    ],
+    [
+     2732,
+     287,
+     19577,
+     13
+    ],
+    [
+     2732,
+     287,
+     7481,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     10184,
+     13
+    ],
+    [
+     2732,
+     287,
+     7481,
+     13
+    ],
+    [
+     2732,
+     287,
+     19577,
+     13
+    ],
+    [
+     24876,
+     38152,
+     10184,
+     539,
+     279,
+     1752,
+     506,
+     7094,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Bees gathered.",
+    " Several bees stopped by the path at summer.",
+    " Bees returned.",
+    " Bees returned.",
+    " Bees stopped.",
+    " Bees stopped.",
+    " Bees moved.",
+    " Several bees gathered by the path at summer.",
+    " Bees gathered.",
+    " Bees moved.",
+    " Bees stopped.",
+    " Bees stopped.",
+    " Bees returned.",
+    " Bees returned.",
+    " Bees stopped.",
+    " Bees stopped.",
+    " Bees returned.",
+    " Bees moved.",
+    " Bees stopped.",
+    " Bees gathered.",
+    " Bees stopped.",
+    " Bees returned.",
+    " Bees stopped.",
+    " Bees moved.",
+    " Bees returned.",
+    " Bees gathered.",
+    " Bees moved.",
+    " Bees stopped.",
+    " Bees stopped.",
+    " Bees moved.",
+    " Bees gathered.",
+    " Several bees stopped by the path at summer."
+   ],
+   "competing": {
+    "2": [
+     10235,
+     310,
+     279,
+     6321,
+     11,
+     14677,
+     12405,
+     34580,
+     13
+    ],
+    "8": [
+     10235,
+     310,
+     279,
+     6321,
+     11,
+     14677,
+     12405,
+     34580,
+     13
+    ],
+    "32": [
+     10235,
+     310,
+     279,
+     6321,
+     11,
+     14677,
+     12405,
+     34580,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " According to the letter, Daniel picked ladder.",
+    "8": " According to the letter, Daniel picked ladder.",
+    "32": " According to the letter, Daniel picked ladder."
+   },
+   "family": {
+    "grammar": "According to the letter, {name} picked",
+    "neutral_time": "summer",
+    "neutral_subject": "bees"
+   },
+   "shuffle_context_id": 2,
+   "competitor_name": "Daniel",
+   "competitor_word": "ladder"
+  },
+  {
+   "context_id": 2,
+   "replicate": "B",
+   "key_names": [
+    "Sean",
+    "Grace"
+   ],
+   "key_ids": [
+    24203,
+    30053
+   ],
+   "values": [
+    57867,
+    45646,
+    22081,
+    40348
+   ],
+   "value_words": [
+    "eagle",
+    "dove",
+    "nest",
+    "prince"
+   ],
+   "queries": [
+    [
+     357,
+     20781,
+     494,
+     24203,
+     2640
+    ],
+    [
+     357,
+     20781,
+     494,
+     30053,
+     2640
+    ]
+   ],
+   "query_text": [
+    " A memo from Sean says",
+    " A memo from Grace says"
+   ],
+   "query_key_positions": [
+    3,
+    3
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      57867,
+      45646
+     ],
+     "histories": [
+      [
+       357,
+       20781,
+       494,
+       24203,
+       2640,
+       57867,
+       13
+      ],
+      [
+       357,
+       20781,
+       494,
+       30053,
+       2640,
+       45646,
+       13
+      ]
+     ],
+     "history_text": [
+      " A memo from Sean says eagle.",
+      " A memo from Grace says dove."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "C": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      45646,
+      57867
+     ],
+     "histories": [
+      [
+       357,
+       20781,
+       494,
+       24203,
+       2640,
+       45646,
+       13
+      ],
+      [
+       357,
+       20781,
+       494,
+       30053,
+       2640,
+       57867,
+       13
+      ]
+     ],
+     "history_text": [
+      " A memo from Sean says dove.",
+      " A memo from Grace says eagle."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change1": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      22081,
+      45646
+     ],
+     "histories": [
+      [
+       357,
+       20781,
+       494,
+       24203,
+       2640,
+       22081,
+       13
+      ],
+      [
+       357,
+       20781,
+       494,
+       30053,
+       2640,
+       45646,
+       13
+      ]
+     ],
+     "history_text": [
+      " A memo from Sean says nest.",
+      " A memo from Grace says dove."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change2": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      57867,
+      40348
+     ],
+     "histories": [
+      [
+       357,
+       20781,
+       494,
+       24203,
+       2640,
+       57867,
+       13
+      ],
+      [
+       357,
+       20781,
+       494,
+       30053,
+       2640,
+       40348,
+       13
+      ]
+     ],
+     "history_text": [
+      " A memo from Sean says eagle.",
+      " A memo from Grace says prince."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      57867,
+      45646
+     ],
+     "histories": [
+      [
+       357,
+       20781,
+       494,
+       30053,
+       2640,
+       45646,
+       13
+      ],
+      [
+       357,
+       20781,
+       494,
+       24203,
+       2640,
+       57867,
+       13
+      ]
+     ],
+     "history_text": [
+      " A memo from Grace says dove.",
+      " A memo from Sean says eagle."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      57867,
+      null
+     ],
+     "histories": [
+      [
+       357,
+       20781,
+       494,
+       24203,
+       2640,
+       57867,
+       13
+      ]
+     ],
+     "history_text": [
+      " A memo from Sean says eagle."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      45646,
+      null
+     ],
+     "histories": [
+      [
+       357,
+       20781,
+       494,
+       24203,
+       2640,
+       45646,
+       13
+      ]
+     ],
+     "history_text": [
+      " A memo from Sean says dove."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     351,
+     1748,
+     7481,
+     13
+    ],
+    [
+     272,
+     1748,
+     19577,
+     1495,
+     506,
+     40297,
+     13
+    ],
+    [
+     351,
+     1748,
+     10184,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     351,
+     1748,
+     5743,
+     13
+    ],
+    [
+     351,
+     1748,
+     5743,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     561,
+     272,
+     1748,
+     7481,
+     506,
+     40297,
+     13
+    ],
+    [
+     351,
+     1748,
+     5743,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     351,
+     1748,
+     7481,
+     13
+    ],
+    [
+     351,
+     1748,
+     10184,
+     13
+    ],
+    [
+     351,
+     1748,
+     7481,
+     13
+    ],
+    [
+     351,
+     1748,
+     5743,
+     13
+    ],
+    [
+     351,
+     1748,
+     10184,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     351,
+     1748,
+     10184,
+     13
+    ],
+    [
+     351,
+     1748,
+     5743,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     351,
+     1748,
+     7481,
+     13
+    ],
+    [
+     351,
+     1748,
+     7481,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     351,
+     1748,
+     10184,
+     13
+    ],
+    [
+     351,
+     1748,
+     10184,
+     13
+    ],
+    [
+     351,
+     1748,
+     19577,
+     13
+    ],
+    [
+     351,
+     1748,
+     10184,
+     13
+    ],
+    [
+     351,
+     1748,
+     5743,
+     13
+    ],
+    [
+     351,
+     1748,
+     5743,
+     13
+    ],
+    [
+     351,
+     1748,
+     5743,
+     13
+    ],
+    [
+     272,
+     1748,
+     7481,
+     3658,
+     506,
+     40297,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Crows moved.",
+    " crows gathered again at autumn.",
+    " Crows stopped.",
+    " Crows gathered.",
+    " Crows returned.",
+    " Crows returned.",
+    " Crows gathered.",
+    " The crows moved at autumn.",
+    " Crows returned.",
+    " Crows gathered.",
+    " Crows moved.",
+    " Crows stopped.",
+    " Crows moved.",
+    " Crows returned.",
+    " Crows stopped.",
+    " Crows gathered.",
+    " Crows gathered.",
+    " Crows gathered.",
+    " Crows stopped.",
+    " Crows returned.",
+    " Crows gathered.",
+    " Crows moved.",
+    " Crows moved.",
+    " Crows gathered.",
+    " Crows stopped.",
+    " Crows stopped.",
+    " Crows gathered.",
+    " Crows stopped.",
+    " Crows returned.",
+    " Crows returned.",
+    " Crows returned.",
+    " crows moved together at autumn."
+   ],
+   "competing": {
+    "2": [
+     357,
+     20781,
+     494,
+     23678,
+     2640,
+     69638,
+     13
+    ],
+    "8": [
+     357,
+     20781,
+     494,
+     23678,
+     2640,
+     69638,
+     13
+    ],
+    "32": [
+     357,
+     20781,
+     494,
+     23678,
+     2640,
+     69638,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " A memo from Luke says peach.",
+    "8": " A memo from Luke says peach.",
+    "32": " A memo from Luke says peach."
+   },
+   "family": {
+    "grammar": "A memo from {name} says",
+    "neutral_time": "autumn",
+    "neutral_subject": "crows"
+   },
+   "shuffle_context_id": 3,
+   "competitor_name": "Luke",
+   "competitor_word": "peach"
+  },
+  {
+   "context_id": 3,
+   "replicate": "B",
+   "key_names": [
+    "Lisa",
+    "James"
+   ],
+   "key_ids": [
+    27624,
+    7555
+   ],
+   "values": [
+    41908,
+    91536,
+    22472,
+    12781
+   ],
+   "value_words": [
+    "palace",
+    "lizard",
+    "drum",
+    "sugar"
+   ],
+   "queries": [
+    [
+     10235,
+     310,
+     279,
+     5020,
+     11,
+     27624,
+     12405
+    ],
+    [
+     10235,
+     310,
+     279,
+     5020,
+     11,
+     7555,
+     12405
+    ]
+   ],
+   "query_text": [
+    " According to the note, Lisa picked",
+    " According to the note, James picked"
+   ],
+   "query_key_positions": [
+    5,
+    5
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      41908,
+      91536
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       27624,
+       12405,
+       41908,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       7555,
+       12405,
+       91536,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the note, Lisa picked palace.",
+      " According to the note, James picked lizard."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "C": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      91536,
+      41908
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       27624,
+       12405,
+       91536,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       7555,
+       12405,
+       41908,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the note, Lisa picked lizard.",
+      " According to the note, James picked palace."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "change1": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      22472,
+      91536
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       27624,
+       12405,
+       22472,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       7555,
+       12405,
+       91536,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the note, Lisa picked drum.",
+      " According to the note, James picked lizard."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "change2": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      41908,
+      12781
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       27624,
+       12405,
+       41908,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       7555,
+       12405,
+       12781,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the note, Lisa picked palace.",
+      " According to the note, James picked sugar."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      41908,
+      91536
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       7555,
+       12405,
+       91536,
+       13
+      ],
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       27624,
+       12405,
+       41908,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the note, James picked lizard.",
+      " According to the note, Lisa picked palace."
+     ],
+     "key_positions": [
+      5,
+      5
+     ],
+     "value_positions": [
+      7,
+      7
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      41908,
+      null
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       27624,
+       12405,
+       41908,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the note, Lisa picked palace."
+     ],
+     "key_positions": [
+      5
+     ],
+     "value_positions": [
+      7
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      91536,
+      null
+     ],
+     "histories": [
+      [
+       10235,
+       310,
+       279,
+       5020,
+       11,
+       27624,
+       12405,
+       91536,
+       13
+      ]
+     ],
+     "history_text": [
+      " According to the note, Lisa picked lizard."
+     ],
+     "key_positions": [
+      5
+     ],
+     "value_positions": [
+      7
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     4090,
+     2290,
+     5743,
+     13
+    ],
+    [
+     561,
+     3762,
+     2290,
+     7481,
+     264,
+     2545,
+     1518,
+     12050,
+     13
+    ],
+    [
+     4090,
+     2290,
+     19577,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     4090,
+     2290,
+     19577,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     3762,
+     2290,
+     7481,
+     539,
+     279,
+     1752,
+     506,
+     12050,
+     13
+    ],
+    [
+     4090,
+     2290,
+     10184,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     4090,
+     2290,
+     5743,
+     13
+    ],
+    [
+     4090,
+     2290,
+     19577,
+     13
+    ],
+    [
+     4090,
+     2290,
+     10184,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     4090,
+     2290,
+     5743,
+     13
+    ],
+    [
+     4090,
+     2290,
+     19577,
+     13
+    ],
+    [
+     4090,
+     2290,
+     10184,
+     13
+    ],
+    [
+     4090,
+     2290,
+     5743,
+     13
+    ],
+    [
+     4090,
+     2290,
+     5743,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     4090,
+     2290,
+     19577,
+     13
+    ],
+    [
+     4090,
+     2290,
+     10184,
+     13
+    ],
+    [
+     4090,
+     2290,
+     19577,
+     13
+    ],
+    [
+     4090,
+     2290,
+     7481,
+     13
+    ],
+    [
+     4090,
+     2290,
+     5743,
+     13
+    ],
+    [
+     4090,
+     2290,
+     5743,
+     13
+    ],
+    [
+     4090,
+     2290,
+     19577,
+     13
+    ],
+    [
+     4090,
+     2290,
+     19577,
+     13
+    ],
+    [
+     4090,
+     2290,
+     5743,
+     13
+    ],
+    [
+     561,
+     3762,
+     2290,
+     7481,
+     264,
+     2545,
+     1518,
+     12050,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Geese returned.",
+    " The geese moved a little before winter.",
+    " Geese gathered.",
+    " Geese moved.",
+    " Geese moved.",
+    " Geese gathered.",
+    " Geese moved.",
+    " geese moved by the path at winter.",
+    " Geese stopped.",
+    " Geese moved.",
+    " Geese returned.",
+    " Geese gathered.",
+    " Geese stopped.",
+    " Geese moved.",
+    " Geese returned.",
+    " Geese gathered.",
+    " Geese stopped.",
+    " Geese returned.",
+    " Geese returned.",
+    " Geese moved.",
+    " Geese moved.",
+    " Geese moved.",
+    " Geese gathered.",
+    " Geese stopped.",
+    " Geese gathered.",
+    " Geese moved.",
+    " Geese returned.",
+    " Geese returned.",
+    " Geese gathered.",
+    " Geese gathered.",
+    " Geese returned.",
+    " The geese moved a little before winter."
+   ],
+   "competing": {
+    "2": [
+     10235,
+     310,
+     279,
+     5020,
+     11,
+     3629,
+     12405,
+     11247,
+     13
+    ],
+    "8": [
+     10235,
+     310,
+     279,
+     5020,
+     11,
+     3629,
+     12405,
+     11247,
+     13
+    ],
+    "32": [
+     10235,
+     310,
+     279,
+     5020,
+     11,
+     3629,
+     12405,
+     11247,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " According to the note, John picked planet.",
+    "8": " According to the note, John picked planet.",
+    "32": " According to the note, John picked planet."
+   },
+   "family": {
+    "grammar": "According to the note, {name} picked",
+    "neutral_time": "winter",
+    "neutral_subject": "geese"
+   },
+   "shuffle_context_id": 0,
+   "competitor_name": "John",
+   "competitor_word": "planet"
+  }
+ ],
+ "token_checks": {
+  "full_prompt_and_continuation_pairs": 648,
+  "bos": false,
+  "model_sha256": "671e47e0ec53c665d048b98c3ecbfd5236b5ca9c3e02ed19fc8f81f7b85140c7"
+ }
+}

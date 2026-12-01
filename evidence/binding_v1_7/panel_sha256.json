@@ -1,0 +1,6 @@
+{
+ "train.json": "90744d3fecad6d320136524dd33c6c6b0a7f5acfb6775494308e0e45e9d410ec",
+ "dev.json": "610dc446dd9e1f1aeca254ccf2e80e0114b8348c1b867d3b3e88cd5fb087469b",
+ "qualification_A.json": "76d16c4a876531fd5c2ea770ce4a6b5ac5a540d450ea8ad2cc7862ab9cccf9da",
+ "qualification_B.json": "cdf05cf3f4e54b40467c7c5deabf772f4abb108f1d2886ad70c26874a86dcff6"
+}

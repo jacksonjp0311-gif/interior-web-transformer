@@ -1,0 +1,2508 @@
+{
+ "version": "1.7.0",
+ "split": "dev",
+ "seed": 170712,
+ "candidates": [
+  89435,
+  19403,
+  58094,
+  6655,
+  24261,
+  39531,
+  67264,
+  48102,
+  89192,
+  18016,
+  12552,
+  27056,
+  13759,
+  34393,
+  24051,
+  52263,
+  22725,
+  68905,
+  39514,
+  13245,
+  23585,
+  23170,
+  31054,
+  43089,
+  16002,
+  60640,
+  17385,
+  53979,
+  26950,
+  69862,
+  6414,
+  36781
+ ],
+ "candidate_words": [
+  "walnut",
+  "wing",
+  "sweater",
+  "hair",
+  "crystal",
+  "cherry",
+  "pearl",
+  "feather",
+  "vase",
+  "orange",
+  "island",
+  "lamp",
+  "bridge",
+  "pond",
+  "brick",
+  "curry",
+  "hammer",
+  "velvet",
+  "spear",
+  "forest",
+  "pepper",
+  "globe",
+  "olive",
+  "ribbon",
+  "bottle",
+  "monarch",
+  "arrow",
+  "pouch",
+  "carpet",
+  "kettle",
+  "gold",
+  "blanket"
+ ],
+ "contexts": [
+  {
+   "context_id": 0,
+   "replicate": "dev",
+   "key_names": [
+    "Max",
+    "Thomas"
+   ],
+   "key_ids": [
+    7252,
+    10785
+   ],
+   "values": [
+    19403,
+    24051,
+    68905,
+    60640
+   ],
+   "value_words": [
+    "wing",
+    "brick",
+    "velvet",
+    "monarch"
+   ],
+   "queries": [
+    [
+     733,
+     279,
+     45366,
+     11,
+     7252,
+     14135
+    ],
+    [
+     733,
+     279,
+     45366,
+     11,
+     10785,
+     14135
+    ]
+   ],
+   "query_text": [
+    " In the ledger, Max chose",
+    " In the ledger, Thomas chose"
+   ],
+   "query_key_positions": [
+    4,
+    4
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      19403,
+      24051
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       45366,
+       11,
+       10785,
+       14135,
+       24051,
+       13
+      ],
+      [
+       733,
+       279,
+       45366,
+       11,
+       7252,
+       14135,
+       19403,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the ledger, Thomas chose brick.",
+      " In the ledger, Max chose wing."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "C": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      24051,
+      19403
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       45366,
+       11,
+       10785,
+       14135,
+       19403,
+       13
+      ],
+      [
+       733,
+       279,
+       45366,
+       11,
+       7252,
+       14135,
+       24051,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the ledger, Thomas chose wing.",
+      " In the ledger, Max chose brick."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change1": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      68905,
+      24051
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       45366,
+       11,
+       10785,
+       14135,
+       24051,
+       13
+      ],
+      [
+       733,
+       279,
+       45366,
+       11,
+       7252,
+       14135,
+       68905,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the ledger, Thomas chose brick.",
+      " In the ledger, Max chose velvet."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change2": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      19403,
+      60640
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       45366,
+       11,
+       10785,
+       14135,
+       60640,
+       13
+      ],
+      [
+       733,
+       279,
+       45366,
+       11,
+       7252,
+       14135,
+       19403,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the ledger, Thomas chose monarch.",
+      " In the ledger, Max chose wing."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      19403,
+      24051
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       45366,
+       11,
+       7252,
+       14135,
+       19403,
+       13
+      ],
+      [
+       733,
+       279,
+       45366,
+       11,
+       10785,
+       14135,
+       24051,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the ledger, Max chose wing.",
+      " In the ledger, Thomas chose brick."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      19403,
+      null
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       45366,
+       11,
+       7252,
+       14135,
+       19403,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the ledger, Max chose wing."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      24051,
+      null
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       45366,
+       11,
+       7252,
+       14135,
+       24051,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the ledger, Max chose brick."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     351,
+     6819,
+     10184,
+     13
+    ],
+    [
+     561,
+     63197,
+     19577,
+     264,
+     2545,
+     1518,
+     16976,
+     13
+    ],
+    [
+     351,
+     6819,
+     19577,
+     13
+    ],
+    [
+     351,
+     6819,
+     19577,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     351,
+     6819,
+     10184,
+     13
+    ],
+    [
+     561,
+     63197,
+     7481,
+     264,
+     2545,
+     1518,
+     16976,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     351,
+     6819,
+     5743,
+     13
+    ],
+    [
+     351,
+     6819,
+     10184,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     351,
+     6819,
+     5743,
+     13
+    ],
+    [
+     351,
+     6819,
+     5743,
+     13
+    ],
+    [
+     351,
+     6819,
+     19577,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     351,
+     6819,
+     19577,
+     13
+    ],
+    [
+     351,
+     6819,
+     5743,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     351,
+     6819,
+     10184,
+     13
+    ],
+    [
+     351,
+     6819,
+     19577,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     351,
+     6819,
+     5743,
+     13
+    ],
+    [
+     351,
+     6819,
+     19577,
+     13
+    ],
+    [
+     351,
+     6819,
+     10184,
+     13
+    ],
+    [
+     351,
+     6819,
+     10184,
+     13
+    ],
+    [
+     351,
+     6819,
+     10184,
+     13
+    ],
+    [
+     351,
+     6819,
+     5743,
+     13
+    ],
+    [
+     351,
+     6819,
+     19577,
+     13
+    ],
+    [
+     351,
+     6819,
+     7481,
+     13
+    ],
+    [
+     24876,
+     63197,
+     7481,
+     264,
+     2545,
+     1518,
+     16976,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Carts stopped.",
+    " The carts gathered a little before breakfast.",
+    " Carts gathered.",
+    " Carts gathered.",
+    " Carts moved.",
+    " Carts moved.",
+    " Carts stopped.",
+    " The carts moved a little before breakfast.",
+    " Carts moved.",
+    " Carts returned.",
+    " Carts stopped.",
+    " Carts moved.",
+    " Carts moved.",
+    " Carts returned.",
+    " Carts returned.",
+    " Carts gathered.",
+    " Carts moved.",
+    " Carts gathered.",
+    " Carts returned.",
+    " Carts moved.",
+    " Carts stopped.",
+    " Carts gathered.",
+    " Carts moved.",
+    " Carts returned.",
+    " Carts gathered.",
+    " Carts stopped.",
+    " Carts stopped.",
+    " Carts stopped.",
+    " Carts returned.",
+    " Carts gathered.",
+    " Carts moved.",
+    " Several carts moved a little before breakfast."
+   ],
+   "competing": {
+    "2": [
+     733,
+     279,
+     45366,
+     11,
+     33499,
+     14135,
+     24924,
+     13
+    ],
+    "8": [
+     733,
+     279,
+     45366,
+     11,
+     33499,
+     14135,
+     24924,
+     13
+    ],
+    "32": [
+     733,
+     279,
+     45366,
+     11,
+     33499,
+     14135,
+     24924,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " In the ledger, Karen chose honey.",
+    "8": " In the ledger, Karen chose honey.",
+    "32": " In the ledger, Karen chose honey."
+   },
+   "family": {
+    "grammar": "In the ledger, {name} chose",
+    "neutral_time": "breakfast",
+    "neutral_subject": "carts"
+   },
+   "shuffle_context_id": 1,
+   "competitor_name": "Karen",
+   "competitor_word": "honey"
+  },
+  {
+   "context_id": 1,
+   "replicate": "dev",
+   "key_names": [
+    "Jim",
+    "Tim"
+   ],
+   "key_ids": [
+    11059,
+    9076
+   ],
+   "values": [
+    52263,
+    39514,
+    36781,
+    39531
+   ],
+   "value_words": [
+    "curry",
+    "spear",
+    "blanket",
+    "cherry"
+   ],
+   "queries": [
+    [
+     561,
+     1433,
+     11140,
+     11059,
+     1172
+    ],
+    [
+     561,
+     1433,
+     11140,
+     9076,
+     1172
+    ]
+   ],
+   "query_text": [
+    " The log lists Jim under",
+    " The log lists Tim under"
+   ],
+   "query_key_positions": [
+    3,
+    3
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      52263,
+      39514
+     ],
+     "histories": [
+      [
+       561,
+       1433,
+       11140,
+       9076,
+       1172,
+       39514,
+       13
+      ],
+      [
+       561,
+       1433,
+       11140,
+       11059,
+       1172,
+       52263,
+       13
+      ]
+     ],
+     "history_text": [
+      " The log lists Tim under spear.",
+      " The log lists Jim under curry."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "C": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      39514,
+      52263
+     ],
+     "histories": [
+      [
+       561,
+       1433,
+       11140,
+       9076,
+       1172,
+       52263,
+       13
+      ],
+      [
+       561,
+       1433,
+       11140,
+       11059,
+       1172,
+       39514,
+       13
+      ]
+     ],
+     "history_text": [
+      " The log lists Tim under curry.",
+      " The log lists Jim under spear."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change1": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      36781,
+      39514
+     ],
+     "histories": [
+      [
+       561,
+       1433,
+       11140,
+       9076,
+       1172,
+       39514,
+       13
+      ],
+      [
+       561,
+       1433,
+       11140,
+       11059,
+       1172,
+       36781,
+       13
+      ]
+     ],
+     "history_text": [
+      " The log lists Tim under spear.",
+      " The log lists Jim under blanket."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change2": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      52263,
+      39531
+     ],
+     "histories": [
+      [
+       561,
+       1433,
+       11140,
+       9076,
+       1172,
+       39531,
+       13
+      ],
+      [
+       561,
+       1433,
+       11140,
+       11059,
+       1172,
+       52263,
+       13
+      ]
+     ],
+     "history_text": [
+      " The log lists Tim under cherry.",
+      " The log lists Jim under curry."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      52263,
+      39514
+     ],
+     "histories": [
+      [
+       561,
+       1433,
+       11140,
+       11059,
+       1172,
+       52263,
+       13
+      ],
+      [
+       561,
+       1433,
+       11140,
+       9076,
+       1172,
+       39514,
+       13
+      ]
+     ],
+     "history_text": [
+      " The log lists Jim under curry.",
+      " The log lists Tim under spear."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      52263,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       1433,
+       11140,
+       11059,
+       1172,
+       52263,
+       13
+      ]
+     ],
+     "history_text": [
+      " The log lists Jim under curry."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      39514,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       1433,
+       11140,
+       11059,
+       1172,
+       39514,
+       13
+      ]
+     ],
+     "history_text": [
+      " The log lists Jim under spear."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     14388,
+     82,
+     5743,
+     13
+    ],
+    [
+     28552,
+     7481,
+     264,
+     2545,
+     1518,
+     11129,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     5743,
+     13
+    ],
+    [
+     14388,
+     82,
+     19577,
+     13
+    ],
+    [
+     4188,
+     28552,
+     10184,
+     1495,
+     506,
+     11129,
+     13
+    ],
+    [
+     14388,
+     82,
+     19577,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     14388,
+     82,
+     19577,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     19577,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     14388,
+     82,
+     5743,
+     13
+    ],
+    [
+     14388,
+     82,
+     5743,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     5743,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     19577,
+     13
+    ],
+    [
+     14388,
+     82,
+     5743,
+     13
+    ],
+    [
+     14388,
+     82,
+     7481,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     14388,
+     82,
+     10184,
+     13
+    ],
+    [
+     4188,
+     28552,
+     7481,
+     3658,
+     506,
+     11129,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Clouds returned.",
+    " clouds moved a little before evening.",
+    " Clouds moved.",
+    " Clouds moved.",
+    " Clouds moved.",
+    " Clouds returned.",
+    " Clouds gathered.",
+    " Some clouds stopped again at evening.",
+    " Clouds gathered.",
+    " Clouds moved.",
+    " Clouds stopped.",
+    " Clouds gathered.",
+    " Clouds stopped.",
+    " Clouds stopped.",
+    " Clouds stopped.",
+    " Clouds moved.",
+    " Clouds gathered.",
+    " Clouds stopped.",
+    " Clouds stopped.",
+    " Clouds returned.",
+    " Clouds returned.",
+    " Clouds moved.",
+    " Clouds returned.",
+    " Clouds moved.",
+    " Clouds stopped.",
+    " Clouds moved.",
+    " Clouds gathered.",
+    " Clouds returned.",
+    " Clouds moved.",
+    " Clouds stopped.",
+    " Clouds stopped.",
+    " Some clouds moved together at evening."
+   ],
+   "competing": {
+    "2": [
+     561,
+     1433,
+     11140,
+     52567,
+     1172,
+     80611,
+     13
+    ],
+    "8": [
+     561,
+     1433,
+     11140,
+     52567,
+     1172,
+     80611,
+     13
+    ],
+    "32": [
+     561,
+     1433,
+     11140,
+     52567,
+     1172,
+     80611,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " The log lists Eva under canoe.",
+    "8": " The log lists Eva under canoe.",
+    "32": " The log lists Eva under canoe."
+   },
+   "family": {
+    "grammar": "The log lists {name} under",
+    "neutral_time": "evening",
+    "neutral_subject": "clouds"
+   },
+   "shuffle_context_id": 2,
+   "competitor_name": "Eva",
+   "competitor_word": "canoe"
+  },
+  {
+   "context_id": 2,
+   "replicate": "dev",
+   "key_names": [
+    "Oscar",
+    "George"
+   ],
+   "key_ids": [
+    29695,
+    9565
+   ],
+   "values": [
+    31054,
+    6414,
+    67264,
+    34393
+   ],
+   "value_words": [
+    "olive",
+    "gold",
+    "pearl",
+    "pond"
+   ],
+   "queries": [
+    [
+     733,
+     279,
+     8064,
+     11,
+     29695,
+     14135
+    ],
+    [
+     733,
+     279,
+     8064,
+     11,
+     9565,
+     14135
+    ]
+   ],
+   "query_text": [
+    " In the journal, Oscar chose",
+    " In the journal, George chose"
+   ],
+   "query_key_positions": [
+    4,
+    4
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      31054,
+      6414
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       8064,
+       11,
+       29695,
+       14135,
+       31054,
+       13
+      ],
+      [
+       733,
+       279,
+       8064,
+       11,
+       9565,
+       14135,
+       6414,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the journal, Oscar chose olive.",
+      " In the journal, George chose gold."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "C": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      6414,
+      31054
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       8064,
+       11,
+       29695,
+       14135,
+       6414,
+       13
+      ],
+      [
+       733,
+       279,
+       8064,
+       11,
+       9565,
+       14135,
+       31054,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the journal, Oscar chose gold.",
+      " In the journal, George chose olive."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change1": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      67264,
+      6414
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       8064,
+       11,
+       29695,
+       14135,
+       67264,
+       13
+      ],
+      [
+       733,
+       279,
+       8064,
+       11,
+       9565,
+       14135,
+       6414,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the journal, Oscar chose pearl.",
+      " In the journal, George chose gold."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "change2": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      31054,
+      34393
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       8064,
+       11,
+       29695,
+       14135,
+       31054,
+       13
+      ],
+      [
+       733,
+       279,
+       8064,
+       11,
+       9565,
+       14135,
+       34393,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the journal, Oscar chose olive.",
+      " In the journal, George chose pond."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      31054,
+      6414
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       8064,
+       11,
+       9565,
+       14135,
+       6414,
+       13
+      ],
+      [
+       733,
+       279,
+       8064,
+       11,
+       29695,
+       14135,
+       31054,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the journal, George chose gold.",
+      " In the journal, Oscar chose olive."
+     ],
+     "key_positions": [
+      4,
+      4
+     ],
+     "value_positions": [
+      6,
+      6
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      31054,
+      null
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       8064,
+       11,
+       29695,
+       14135,
+       31054,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the journal, Oscar chose olive."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      6414,
+      null
+     ],
+     "histories": [
+      [
+       733,
+       279,
+       8064,
+       11,
+       29695,
+       14135,
+       6414,
+       13
+      ]
+     ],
+     "history_text": [
+      " In the journal, Oscar chose gold."
+     ],
+     "key_positions": [
+      4
+     ],
+     "value_positions": [
+      6
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     1124,
+     1674,
+     19577,
+     13
+    ],
+    [
+     561,
+     26791,
+     19577,
+     264,
+     2545,
+     1518,
+     61665,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     7481,
+     13
+    ],
+    [
+     1124,
+     1674,
+     19577,
+     13
+    ],
+    [
+     1124,
+     1674,
+     19577,
+     13
+    ],
+    [
+     1124,
+     1674,
+     7481,
+     13
+    ],
+    [
+     24876,
+     26791,
+     10184,
+     264,
+     2545,
+     1518,
+     61665,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     19577,
+     13
+    ],
+    [
+     1124,
+     1674,
+     7481,
+     13
+    ],
+    [
+     1124,
+     1674,
+     19577,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     19577,
+     13
+    ],
+    [
+     1124,
+     1674,
+     7481,
+     13
+    ],
+    [
+     1124,
+     1674,
+     10184,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     10184,
+     13
+    ],
+    [
+     1124,
+     1674,
+     10184,
+     13
+    ],
+    [
+     1124,
+     1674,
+     7481,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     1124,
+     1674,
+     19577,
+     13
+    ],
+    [
+     1124,
+     1674,
+     7481,
+     13
+    ],
+    [
+     1124,
+     1674,
+     7481,
+     13
+    ],
+    [
+     1124,
+     1674,
+     10184,
+     13
+    ],
+    [
+     1124,
+     1674,
+     5743,
+     13
+    ],
+    [
+     561,
+     26791,
+     7481,
+     264,
+     2545,
+     1518,
+     61665,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Trains gathered.",
+    " The trains gathered a little before sunrise.",
+    " Trains returned.",
+    " Trains moved.",
+    " Trains gathered.",
+    " Trains gathered.",
+    " Trains moved.",
+    " Several trains stopped a little before sunrise.",
+    " Trains returned.",
+    " Trains returned.",
+    " Trains gathered.",
+    " Trains moved.",
+    " Trains gathered.",
+    " Trains returned.",
+    " Trains returned.",
+    " Trains returned.",
+    " Trains gathered.",
+    " Trains moved.",
+    " Trains stopped.",
+    " Trains returned.",
+    " Trains returned.",
+    " Trains returned.",
+    " Trains stopped.",
+    " Trains stopped.",
+    " Trains moved.",
+    " Trains returned.",
+    " Trains gathered.",
+    " Trains moved.",
+    " Trains moved.",
+    " Trains stopped.",
+    " Trains returned.",
+    " The trains moved a little before sunrise."
+   ],
+   "competing": {
+    "2": [
+     733,
+     279,
+     8064,
+     11,
+     42933,
+     14135,
+     7397,
+     13
+    ],
+    "8": [
+     733,
+     279,
+     8064,
+     11,
+     42933,
+     14135,
+     7397,
+     13
+    ],
+    "32": [
+     733,
+     279,
+     8064,
+     11,
+     42933,
+     14135,
+     7397,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " In the journal, Diana chose fish.",
+    "8": " In the journal, Diana chose fish.",
+    "32": " In the journal, Diana chose fish."
+   },
+   "family": {
+    "grammar": "In the journal, {name} chose",
+    "neutral_time": "sunrise",
+    "neutral_subject": "trains"
+   },
+   "shuffle_context_id": 3,
+   "competitor_name": "Diana",
+   "competitor_word": "fish"
+  },
+  {
+   "context_id": 3,
+   "replicate": "dev",
+   "key_names": [
+    "Clara",
+    "Sam"
+   ],
+   "key_ids": [
+    48854,
+    7967
+   ],
+   "values": [
+    69862,
+    6655,
+    12552,
+    22725
+   ],
+   "value_words": [
+    "kettle",
+    "hair",
+    "island",
+    "hammer"
+   ],
+   "queries": [
+    [
+     561,
+     1103,
+     9240,
+     48854,
+     1172
+    ],
+    [
+     561,
+     1103,
+     9240,
+     7967,
+     1172
+    ]
+   ],
+   "query_text": [
+    " The list puts Clara under",
+    " The list puts Sam under"
+   ],
+   "query_key_positions": [
+    3,
+    3
+   ],
+   "form": {
+    "A": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      69862,
+      6655
+     ],
+     "histories": [
+      [
+       561,
+       1103,
+       9240,
+       48854,
+       1172,
+       69862,
+       13
+      ],
+      [
+       561,
+       1103,
+       9240,
+       7967,
+       1172,
+       6655,
+       13
+      ]
+     ],
+     "history_text": [
+      " The list puts Clara under kettle.",
+      " The list puts Sam under hair."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "C": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      6655,
+      69862
+     ],
+     "histories": [
+      [
+       561,
+       1103,
+       9240,
+       48854,
+       1172,
+       6655,
+       13
+      ],
+      [
+       561,
+       1103,
+       9240,
+       7967,
+       1172,
+       69862,
+       13
+      ]
+     ],
+     "history_text": [
+      " The list puts Clara under hair.",
+      " The list puts Sam under kettle."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change1": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      12552,
+      6655
+     ],
+     "histories": [
+      [
+       561,
+       1103,
+       9240,
+       48854,
+       1172,
+       12552,
+       13
+      ],
+      [
+       561,
+       1103,
+       9240,
+       7967,
+       1172,
+       6655,
+       13
+      ]
+     ],
+     "history_text": [
+      " The list puts Clara under island.",
+      " The list puts Sam under hair."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "change2": {
+     "key_order": [
+      0,
+      1
+     ],
+     "answers": [
+      69862,
+      22725
+     ],
+     "histories": [
+      [
+       561,
+       1103,
+       9240,
+       48854,
+       1172,
+       69862,
+       13
+      ],
+      [
+       561,
+       1103,
+       9240,
+       7967,
+       1172,
+       22725,
+       13
+      ]
+     ],
+     "history_text": [
+      " The list puts Clara under kettle.",
+      " The list puts Sam under hammer."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "reverse": {
+     "key_order": [
+      1,
+      0
+     ],
+     "answers": [
+      69862,
+      6655
+     ],
+     "histories": [
+      [
+       561,
+       1103,
+       9240,
+       7967,
+       1172,
+       6655,
+       13
+      ],
+      [
+       561,
+       1103,
+       9240,
+       48854,
+       1172,
+       69862,
+       13
+      ]
+     ],
+     "history_text": [
+      " The list puts Sam under hair.",
+      " The list puts Clara under kettle."
+     ],
+     "key_positions": [
+      3,
+      3
+     ],
+     "value_positions": [
+      5,
+      5
+     ]
+    },
+    "single": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      69862,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       1103,
+       9240,
+       48854,
+       1172,
+       69862,
+       13
+      ]
+     ],
+     "history_text": [
+      " The list puts Clara under kettle."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    },
+    "single_donor": {
+     "key_order": [
+      0
+     ],
+     "answers": [
+      6655,
+      null
+     ],
+     "histories": [
+      [
+       561,
+       1103,
+       9240,
+       48854,
+       1172,
+       6655,
+       13
+      ]
+     ],
+     "history_text": [
+      " The list puts Clara under hair."
+     ],
+     "key_positions": [
+      3
+     ],
+     "value_positions": [
+      5
+     ]
+    }
+   },
+   "unrelated": [
+    [
+     436,
+     14226,
+     10184,
+     13
+    ],
+    [
+     561,
+     47788,
+     10184,
+     1495,
+     506,
+     41564,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     47788,
+     7481,
+     264,
+     2545,
+     1518,
+     41564,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     436,
+     14226,
+     7481,
+     13
+    ],
+    [
+     436,
+     14226,
+     7481,
+     13
+    ],
+    [
+     436,
+     14226,
+     7481,
+     13
+    ],
+    [
+     436,
+     14226,
+     7481,
+     13
+    ],
+    [
+     436,
+     14226,
+     10184,
+     13
+    ],
+    [
+     436,
+     14226,
+     10184,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     7481,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     436,
+     14226,
+     10184,
+     13
+    ],
+    [
+     436,
+     14226,
+     10184,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     436,
+     14226,
+     7481,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     5743,
+     13
+    ],
+    [
+     436,
+     14226,
+     19577,
+     13
+    ],
+    [
+     4188,
+     47788,
+     7481,
+     3658,
+     506,
+     41564,
+     13
+    ]
+   ],
+   "unrelated_text": [
+    " Lamps stopped.",
+    " The lamps stopped again at sunset.",
+    " Lamps returned.",
+    " Lamps returned.",
+    " Lamps gathered.",
+    " Lamps returned.",
+    " Lamps gathered.",
+    " lamps moved a little before sunset.",
+    " Lamps gathered.",
+    " Lamps gathered.",
+    " Lamps moved.",
+    " Lamps moved.",
+    " Lamps moved.",
+    " Lamps moved.",
+    " Lamps stopped.",
+    " Lamps stopped.",
+    " Lamps returned.",
+    " Lamps gathered.",
+    " Lamps returned.",
+    " Lamps moved.",
+    " Lamps gathered.",
+    " Lamps returned.",
+    " Lamps gathered.",
+    " Lamps stopped.",
+    " Lamps stopped.",
+    " Lamps returned.",
+    " Lamps gathered.",
+    " Lamps moved.",
+    " Lamps returned.",
+    " Lamps returned.",
+    " Lamps gathered.",
+    " Some lamps moved together at sunset."
+   ],
+   "competing": {
+    "2": [
+     561,
+     1103,
+     9240,
+     54048,
+     1172,
+     20618,
+     13
+    ],
+    "8": [
+     561,
+     1103,
+     9240,
+     54048,
+     1172,
+     20618,
+     13
+    ],
+    "32": [
+     561,
+     1103,
+     9240,
+     54048,
+     1172,
+     20618,
+     13
+    ]
+   },
+   "competing_text": {
+    "2": " The list puts Felix under tower.",
+    "8": " The list puts Felix under tower.",
+    "32": " The list puts Felix under tower."
+   },
+   "family": {
+    "grammar": "The list puts {name} under",
+    "neutral_time": "sunset",
+    "neutral_subject": "lamps"
+   },
+   "shuffle_context_id": 0,
+   "competitor_name": "Felix",
+   "competitor_word": "tower"
+  }
+ ],
+ "token_checks": {
+  "full_prompt_and_continuation_pairs": 648,
+  "bos": false,
+  "model_sha256": "671e47e0ec53c665d048b98c3ecbfd5236b5ca9c3e02ed19fc8f81f7b85140c7"
+ }
+}
