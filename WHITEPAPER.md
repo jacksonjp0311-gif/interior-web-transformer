@@ -2,7 +2,7 @@
 
 **James Jackson**
 
-November 2026 · Research package v1.2.0 · Technical revision for human review
+November 2026 · Research package v1.3.0 · Technical revision for human review
 
 ## Abstract
 
@@ -15,6 +15,8 @@ On another 100 streams covering **64 previously untested cue identities**, a rea
 With the grammar and distractors matched across familiar and new cues, the first unresolved measurement was **immediately after storage**. A reader calibrated on separate reference contexts achieved 62.50% and 53.12% balanced two-choice accuracy on familiar cues in two replications, and 65.62% and 56.25% on unseen cues. Neither domain met the prespecified criteria in both replications. Ordinary Qwen with intact context chose the correct member of every twin. The evidence leaves open whether the writer supplied too little usable identity or the reader extracted too little of it. [Matched component diagnostic](evidence/diagnostic_v1_1/RESULTS.md)
 
 A subsequent qualification campaign traced the first replicated decline to the **first writer input-to-deposit transition**. All four keyed panels had perfect two-choice discrimination at that input. The paired decline at the deposit ranged from 21.88 to 43.75 percentage points. A fresh original-grammar positive control still yielded 41/64 correct versus 0/64 swapped. Transferable recall, native transfer, capacity across the tested grid and practical utility remained unqualified. [Qualification results](evidence/qualification_v1_2/RESULTS.md)
+
+The v1.3.0 diagnostic found that cue identity was accessible in the direction of the first sparse deposit. With a reader enrolled on separate reference contexts for all candidates, the normalized sum across slots yielded **46/64 familiar and 61/64 unseen** correct among 32 choices. A reader on the same deposit flattened in slot order yielded **3/64 and 9/64**. This first-write result exposes sensitivity to the choice of measurement. Recall after later writes and use by Qwen's native head remain separate questions. [First-writer results](evidence/first_writer_v1_3/RESULTS.md)
 
 ## 1. Two implementations
 
@@ -182,7 +184,24 @@ The paired decline passed the material-drop criterion for both domains at every 
 
 **Ordinary-language behavior and cost.** On 16 short English sentences, the web recovered 15 of 48 teacher-forced target tokens, reset Qwen 20 and intact Qwen 21. Relative to intact Qwen the web increased mean NLL by 2.512 nats per token [1.871, 3.101] and took 1.523 times as long [1.475, 1.565]. Against reset Qwen the NLL increase was 0.583 [0.455, 0.717] and the time ratio 1.002 [0.961, 1.047]. The full carry consumed 512 KiB per stream versus 32 bytes for replaying four token IDs. This is a short teacher-forcing CPU comparison with shared process memory and an uncached intact baseline. The campaign's 30 passing and 79 failing component decisions left transferable packet recall, native transfer, capacity across the grid and practical utility blocked. [All gate decisions](evidence/qualification_v1_2/GATES.md) · [Trials, timing and limitations](evidence/qualification_v1_2/CAPACITY_UTILITY.md)
 
-## 8. Compute and relation to existing methods
+## 8. What can be read from the first write
+
+Version 1.3.0 kept the Qwen checkpoint and adapter frozen. Two fresh matched panels each used 16 paired contexts, familiar cues and a separate alphabet of 32 previously untested IDs. Independent reference contexts supplied stage-specific readers. An original-grammar positive control on fresh distractors yielded **50/64** with correct banks, **0/64** swapped and **2/64** zero. The study measured the writer's causal input, its parallel value and address projections, selected slots and weights, the routed and capped matrices, the actual first bank and the actual final committed bank. [Published preregistration](https://github.com/jacksonjp0311-gif/interior-web-transformer/commit/847c4176e0a844e8391f1e3e7b3eac52ed8fd2b3) · [Per-stage symmetric margins, distances, balanced two-choice accuracy and controls](evidence/first_writer_v1_3/STAGES.md)
+
+**The same deposit supported two very different exact-recall results.** The flattened and normalized slot-sum views each used independently calibrated templates on separate labeled contexts for every candidate. Numbers in the middle columns are own / swapped / zero 32-way hits out of 64. The last column is the paired change in balanced two-choice accuracy. Both gains passed in each replication. Pooled intervals preserve the two replication sizes.
+
+| Keyed panel | Flattened deposit | Normalized sum of deposit rows | Two-choice gain, pp [95% interval] |
+|---|---:|---:|---:|
+| Familiar | 3 / 3 / 2 | 46 / 0 / 2 | 39.06 [31.25, 46.88] |
+| Unseen | 9 / 2 / 2 | 61 / 0 / 2 | 32.81 [25.00, 40.63] |
+
+For dense value $v$ and positive selected weight $w_j$, each active row is $w_j v/\max(1,w_j\lVert v\rVert)$. Its direction is unchanged by scalar capping. All 512 selected evaluation rows were saturated. The normalized slot sum reproduced the normalized dense value within $1.12\times10^{-8}$ per coordinate. The two independently calibrated readers made identical two-choice and 32-way decisions across the 128 streams. This algebra applies to an isolated write. With several writes, a slot can contain a mixture of directions. [Derivation and instrumentation checks](evidence/first_writer_v1_3/MEASUREMENT.md) · [Raw paired scores](evidence/first_writer_v1_3/writer_predictions.jsonl)
+
+**Where the decline first appeared depended on the cue panel.** On familiar cues, the earliest replicated drops in the flattened-feature assay occurred at both parallel projections. Input-to-value declined by 28.13 and 21.88 points in A and B. Input-to-address declined by 25.00 and 15.63. Both projected representations still met the strong criterion. The selected mask, weights and routed matrix were the first representations that missed it on their respective paths. On unseen cues, the first replicated internal decline was from dense value to the uncapped routed matrix, by 21.88 [6.25, 37.50] and 31.25 [18.75, 43.75] points. All unseen stages still met strong two-choice discrimination, including the final bank. Neither domain showed a replicated decline attributable to the routed-to-capped comparison. The choice to sum, normalize before centering and recalibrate exposes a measurable identity signal in the first deposit. The study supplies no causal allocation among these reader choices. [All 53 decisions](evidence/first_writer_v1_3/GATES.md) · [Paired intervals and distributions](evidence/first_writer_v1_3/summary.json)
+
+**Remaining limit.** After four more writes the final flattened-bank reader selected **1/64** familiar cues and **11/64** unseen cues. Swapping produced **1/64** and **0/64**. The fate of the initially recoverable direction after mixing remains unresolved. Labeled enrollment for every candidate, short contexts and one frozen fit restrict interpretation. The v1.2.0 failures for transferable recall without enrollment, native transfer, capacity and practical utility continue to define the evidence on those questions. [Full diagnostic and replay](evidence/first_writer_v1_3/RESULTS.md) · [v1.2.0 qualification](evidence/qualification_v1_2/RESULTS.md)
+
+## 9. Compute and relation to existing methods
 
 Each local splice has an address map $D\to P$, a write-value map $D\to D$, a read-query map $D\to D$ and a read-output map $D\to D$. Five splices at $D=2048$, $P=64$ have $5(3D^2+DP)=63{,}569{,}920$ trainable weights. For batch size $B$ and chunk length $T$, dense projection and packet work scales as $O(BT(D^2+PD))$ per splice. This implementation materializes prefix banks of shape $B\times T\times P\times D$. Top-k limits the destinations of a write. Scoring and reads still span the slots. Section 7 reports measured short-sequence latency and persistent storage for the local implementation. Deployment throughput and optimized long-context cache costs remain unmeasured.
 
@@ -202,8 +221,8 @@ These comparisons describe design choices. No head-to-head evaluation of these m
 
 ## Study status and provenance
 
-This revision preserves the archive audit and four subsequent human-approved frozen-model evaluations. The original familiar-cue positive result holds in its copy grammar. The transfer study in v1.0.0 failed, the matched v1.1.0 measurement first fell short at storage, and v1.2.0 found a replicated discrimination drop at the first sparse deposit. The public package includes all independent measurements and failed gates. Full model replay requires the pinned local assets. [Study record](STUDY_REVIEW.md) · [Earlier evidence](evidence/README.md) · [Qualification replay](evidence/qualification_v1_2/REPLAY.md)
+This revision preserves the archive audit and five subsequent human-approved evaluations. The familiar-cue positive result holds in the original copy grammar. Historical tests of transfer without enrollment and native recall remain unsuccessful. Version 1.3.0 narrows the earlier first-writer measurement by recovering the value direction from its isolated deposit. Its result applies to external readers with independent reference examples for each class. Statistical replay uses the public scores. Model replay requires the pinned local assets. [Study record](STUDY_REVIEW.md) · [Earlier evidence](evidence/README.md) · [First-writer replay](evidence/first_writer_v1_3/REPLAY.md)
 
-**Human review checkpoint.** One next experiment worth considering is a fresh frozen-model comparison of the first writer's dense value, address scores, selected slots and capped deposit using independent reference-only readers. This would test where discrimination first falls within the measured transition and how it depends on the readout. Any such experiment requires separate review and preregistration. [Complete campaign report](evidence/qualification_v1_2/RESULTS.md)
+**Human review checkpoint.** A fresh paired test could trace the known first-write direction through subsequent writes and the final native read. It would need to distinguish the first contribution from later deposits in the same slots. This proposal awaits separate review and preregistration. [First-writer report](evidence/first_writer_v1_3/RESULTS.md)
 
 The original paper records James Jackson's account that a remote-viewing session inspired the six-boundary geometry. That account documents the author's design history. The measurements above come from the synthetic experiments. This technical revision and evidence audit were prepared with AI assistance. [Original paper](https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/c98192c45fce11d4e1b6ab2a745c402e52a9e389/WHITEPAPER.md)
