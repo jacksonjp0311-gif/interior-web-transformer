@@ -1,0 +1,17 @@
+{
+  "stage": "native",
+  "status": "complete",
+  "exit_code": 0,
+  "wall_seconds": 895.219,
+  "cpu_seconds": 5112.672,
+  "peak_bytes": 15506501632,
+  "logical_cpus": 8,
+  "campaign_bytes": 735086,
+  "limits": {
+    "seconds": 1500,
+    "aggregate_seconds": 3600,
+    "logical_cpus": 8,
+    "bytes": 51539607552,
+    "campaign_bytes": 1073741824
+  }
+}

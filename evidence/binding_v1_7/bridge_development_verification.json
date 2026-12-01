@@ -1,0 +1,180 @@
+{
+  "selection": "projection_only",
+  "tier": "single",
+  "receipt_sha256": "0349ae6bf7bda19663a7c9d4a1d9747526ef4047afe51b4fb033ad4c1d7557bd",
+  "selected_config_sha256": "bf8676a09411a93fe65caa07da46f6649127b9f278f173bc5f672e718d671284",
+  "trained_tiers": [
+    "single"
+  ],
+  "gates": {
+    "single": "FAIL",
+    "crossed": "BLOCKED",
+    "delays": "BLOCKED"
+  },
+  "training_records": 48,
+  "dev_records": 56,
+  "updates": 2,
+  "objectives_checked": 12,
+  "geometry_rows": 35,
+  "intact_development_rates": {
+    "single": 1.0,
+    "crossed": 0.125
+  },
+  "selection_panel": {
+    "single": {
+      "selected": "projection_only",
+      "status": "FAIL",
+      "selected_endpoints": {
+        "0/immediate": {
+          "correct": 0.0,
+          "donor": 0.0,
+          "unrestricted": 0.0,
+          "donor_unrestricted": 0.0,
+          "margin": -0.00019758939743041992
+        }
+      },
+      "metrics": {
+        "historical": {
+          "ce": 12.249029321570491,
+          "hinge": 1.000398725271225,
+          "margin": -0.0001993626356124878,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "novelty": {
+          "ce": 12.321518051117103,
+          "hinge": 1.0080745816230774,
+          "margin": -0.004037290811538696,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "plain": {
+          "ce": 16.198678150127932,
+          "hinge": 0.9981431216001511,
+          "margin": 0.000928439199924469,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "delta": {
+          "ce": 12.304556724824419,
+          "hinge": 1.0007146000862122,
+          "margin": -0.0003573000431060791,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "projection_only": {
+          "ce": 12.249009181228192,
+          "hinge": 1.0003951787948608,
+          "margin": -0.00019758939743041992,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "writer_only": {
+          "ce": 12.315884959713985,
+          "hinge": 1.0313454866409302,
+          "margin": -0.015672743320465088,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "combined": {
+          "ce": 12.314961894600438,
+          "hinge": 1.032558023929596,
+          "margin": -0.016279011964797974,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        }
+      }
+    }
+  },
+  "private_tensors_checked": false,
+  "first_write_development_geometry": {
+    "historical": {
+      "effective_rank": 2.939338077644969,
+      "maximum_coherence": 0.7502413850852392,
+      "support": 4.0
+    },
+    "novelty": {
+      "effective_rank": 2.939338077644969,
+      "maximum_coherence": 0.7502413850852392,
+      "support": 4.0
+    },
+    "plain": {
+      "effective_rank": 1.0000000000000013,
+      "maximum_coherence": 0.999999909115501,
+      "support": 64.0
+    },
+    "delta": {
+      "effective_rank": 2.861062176318383,
+      "maximum_coherence": 0.7603669740662014,
+      "support": 4.0
+    },
+    "projection_only": {
+      "effective_rank": 2.9393380703400713,
+      "maximum_coherence": 0.7502414148760694,
+      "support": 4.0
+    },
+    "writer_only": {
+      "effective_rank": 2.086697280706924,
+      "maximum_coherence": 0.9904355584939246,
+      "support": 4.0
+    },
+    "combined": {
+      "effective_rank": 2.0221748151181203,
+      "maximum_coherence": 0.9333980842216665,
+      "support": 4.0
+    }
+  },
+  "delta_checks": {
+    "delta": {
+      "cap_delta": 0.0,
+      "contraction_defect": 5.6340230258911106e-08,
+      "post_cap_max": 0.17797596752643585
+    },
+    "writer_only": {
+      "cap_delta": 0.0,
+      "contraction_defect": 5.4404527105589295e-08,
+      "post_cap_max": 0.16700701415538788
+    },
+    "combined": {
+      "cap_delta": 0.0,
+      "contraction_defect": 5.686368709234557e-08,
+      "post_cap_max": 0.16251488029956818
+    }
+  },
+  "training_selection_seconds": 282.85899999993853,
+  "worker_resources": {
+    "stage": "development",
+    "status": "complete",
+    "exit_code": 0,
+    "wall_seconds": 313.625,
+    "cpu_seconds": 1701.969,
+    "peak_bytes": 13580238848,
+    "logical_cpus": 8,
+    "campaign_bytes": 164030,
+    "limits": {
+      "seconds": 1500,
+      "aggregate_seconds": 3600,
+      "logical_cpus": 8,
+      "bytes": 51539607552,
+      "campaign_bytes": 1073741824
+    }
+  },
+  "limitations": [
+    "Language KL and within-update training coherence enter the arithmetic replay from compact scalar receipts.",
+    "Full log partitions and unrestricted winners are model receipts; native candidate logits are available directly."
+  ]
+}

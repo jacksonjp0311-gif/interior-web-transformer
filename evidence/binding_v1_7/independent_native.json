@@ -1,0 +1,35 @@
+{
+  "version": "1.7.0",
+  "decision": "HOLD",
+  "raw_counts": {
+    "native_rows": 112,
+    "context_rows": 16,
+    "language_rows": 16,
+    "competence_rows": 48,
+    "development_edit_rows": 56
+  },
+  "complete_cells": 14,
+  "gates": {
+    "PASS": 7,
+    "FAIL": 8,
+    "BLOCKED": 82
+  },
+  "summary_matches": true,
+  "provenance": {
+    "train.json": "90744d3fecad6d320136524dd33c6c6b0a7f5acfb6775494308e0e45e9d410ec",
+    "dev.json": "610dc446dd9e1f1aeca254ccf2e80e0114b8348c1b867d3b3e88cd5fb087469b",
+    "qualification_A.json": "76d16c4a876531fd5c2ea770ce4a6b5ac5a540d450ea8ad2cc7862ab9cccf9da",
+    "qualification_B.json": "cdf05cf3f4e54b40467c7c5deabf772f4abb108f1d2886ad70c26874a86dcff6",
+    "native/competence.jsonl": "867deb89462ce3ace661006fccfebaf2580a8cdd3839c45314f9d7a4068b18e7",
+    "native/context.jsonl": "a833b62368526962bfe24f494d1733ca1f13bf72dcc55ae03786022b26e4af0c",
+    "native/development_edits.jsonl": "e4449bc01c952f386dba41985dd1d027ef920830d8cbd4f765c82409b106bcee",
+    "native/execution.json": "72b784694ce7b0edd255c6ccd5c09e896a26222fbcdb5d1338a07e9efeea941d",
+    "native/language.jsonl": "cd0267baa3e0764a2e1f7eac7a3ea8443d65adf2c1381ac5c489e7fbf43812c9",
+    "native/native.jsonl": "082234b6f397cda970b0cb20a215c3cad8f369184b6de48deaac637d7ee0bb72",
+    "native/resource.json": "81f1659a5c22c6f5a6b240a0a6acb2a0af4a6af84dfe59df1544620e90500d78",
+    "development/selection.json": "0349ae6bf7bda19663a7c9d4a1d9747526ef4047afe51b4fb033ad4c1d7557bd"
+  },
+  "bootstrap": "all 256 whole-context resamples per four-context panel",
+  "vocabulary_limit": "Recorded unrestricted argmax and log partition are replayed. Candidate logits can disprove inconsistent winners; the omitted remaining logits preclude independent full-head argmax reconstruction.",
+  "summary_sha256": "99726d4128faf779cf0606620db41d851cabe14665c884e1ead70789f36e03c0"
+}

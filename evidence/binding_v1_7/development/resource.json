@@ -1,0 +1,17 @@
+{
+  "stage": "development",
+  "status": "complete",
+  "exit_code": 0,
+  "wall_seconds": 313.625,
+  "cpu_seconds": 1701.969,
+  "peak_bytes": 13580238848,
+  "logical_cpus": 8,
+  "campaign_bytes": 164030,
+  "limits": {
+    "seconds": 1500,
+    "aggregate_seconds": 3600,
+    "logical_cpus": 8,
+    "bytes": 51539607552,
+    "campaign_bytes": 1073741824
+  }
+}

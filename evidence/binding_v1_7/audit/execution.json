@@ -1,0 +1,32 @@
+{
+  "stage": "audit",
+  "complete": true,
+  "seconds": 320.85899999993853,
+  "tasks": {
+    "frozen_binding_audit": "complete"
+  },
+  "frozen_before": {
+    "inference_mode": true,
+    "grad_enabled": false,
+    "training_modules": 0,
+    "trainable_parameter_tensors": 0,
+    "parameter_tensors_with_grad": 0,
+    "initial_packets_sha256": "4eef89674f17df95da0658c810d5b676a56173201819a28bb541dfefd4986ded"
+  },
+  "frozen_after": {
+    "inference_mode": true,
+    "grad_enabled": false,
+    "training_modules": 0,
+    "trainable_parameter_tensors": 0,
+    "parameter_tensors_with_grad": 0,
+    "initial_packets_sha256": "4eef89674f17df95da0658c810d5b676a56173201819a28bb541dfefd4986ded"
+  },
+  "selection_sha256": "0349ae6bf7bda19663a7c9d4a1d9747526ef4047afe51b4fb033ad4c1d7557bd",
+  "work": {
+    "forwards": 18,
+    "prompt_token_positions": 1828,
+    "sequences": 284,
+    "task_seconds": 297.2029999999795,
+    "prompt_positions_per_task_second": 6.15067815600827
+  }
+}

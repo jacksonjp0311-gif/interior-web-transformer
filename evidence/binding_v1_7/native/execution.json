@@ -1,0 +1,33 @@
+{
+  "stage": "native",
+  "complete": true,
+  "seconds": 888.6569999998901,
+  "tasks": {
+    "licensed_native": "complete",
+    "matched_writer_edits": "complete"
+  },
+  "frozen_before": {
+    "inference_mode": true,
+    "grad_enabled": false,
+    "training_modules": 0,
+    "trainable_parameter_tensors": 0,
+    "parameter_tensors_with_grad": 0,
+    "initial_packets_sha256": "4eef89674f17df95da0658c810d5b676a56173201819a28bb541dfefd4986ded"
+  },
+  "frozen_after": {
+    "inference_mode": true,
+    "grad_enabled": false,
+    "training_modules": 0,
+    "trainable_parameter_tensors": 0,
+    "parameter_tensors_with_grad": 0,
+    "initial_packets_sha256": "4eef89674f17df95da0658c810d5b676a56173201819a28bb541dfefd4986ded"
+  },
+  "selection_sha256": "0349ae6bf7bda19663a7c9d4a1d9747526ef4047afe51b4fb033ad4c1d7557bd",
+  "work": {
+    "forwards": 61,
+    "prompt_token_positions": 4568,
+    "sequences": 632,
+    "task_seconds": 864.1100000001024,
+    "prompt_positions_per_task_second": 5.286364004582123
+  }
+}
