@@ -1,0 +1,33 @@
+{
+  "status": "HOLD",
+  "failure": "no_qualifying_causal_site",
+  "sites": [
+    "L7.post_mlp",
+    "L14.post_mlp",
+    "L21.post_mlp",
+    "L28.post_mlp",
+    "L34.post_mlp"
+  ],
+  "bridge": "not_run",
+  "intact": {
+    "n": 8,
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "packet": "complete",
+  "crossed": "complete",
+  "probes": {
+    "INVALID_PROBE": 42,
+    "UNMEASURABLE": 16,
+    "MEASURABLE": 65
+  },
+  "wall_seconds": 2901.594,
+  "work": {
+    "forwards": 344,
+    "prompt_token_positions": 4352
+  },
+  "oracle_is_memory": false
+}

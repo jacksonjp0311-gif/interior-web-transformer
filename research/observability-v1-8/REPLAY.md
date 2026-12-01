@@ -58,3 +58,9 @@ Replay the saved causal rows and panel hashes without the checkpoint:
 ```
 
 The ggml path in these commands is the historical library. The worker checks its SHA-256 before scoring. If the file is elsewhere, pass that path. The hash in `preregistered.py` does not change.
+
+The scored development run is archived in `development/`. Its decision is `HOLD` / `no_qualifying_causal_site`. Seal was not started. Replaying the archive does not load Qwen:
+
+```powershell
+& 'C:\Users\jacks\Projects\WeightCrack\.venv-real\Scripts\python.exe' -B verify_obs.py --panels panels --causal development\causal.jsonl --decision development\decision.json
+```
