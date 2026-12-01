@@ -1,0 +1,51 @@
+{
+  "inputs_sha256": "de98c1821facb2e729f07d08673cb05cbb6f1e65c1c1ecb333728de1a4d1ce31",
+  "references_sha256": "f8bb519679f31e3ac17dae52206d8c577b162fc9f5bc6c9e1f147b365c9c4411",
+  "seeds": {
+    "A": 20261231,
+    "B": 20270101
+  },
+  "key": 100,
+  "design": {
+    "replicates": {
+      "A": {
+        "evaluation_contexts": 16,
+        "evaluation_streams": 64,
+        "reference_contexts": 3,
+        "reference_streams": 192,
+        "prototype_contexts": 2,
+        "calibration_contexts": 1,
+        "evaluation_cue_multiplicity_per_domain": 1
+      },
+      "B": {
+        "evaluation_contexts": 16,
+        "evaluation_streams": 64,
+        "reference_contexts": 3,
+        "reference_streams": 192,
+        "prototype_contexts": 2,
+        "calibration_contexts": 1,
+        "evaluation_cue_multiplicity_per_domain": 1
+      }
+    },
+    "evaluation_streams": 128,
+    "reference_streams": 384,
+    "distinct_evaluation_neutrals": 192,
+    "distinct_reference_neutrals": 12,
+    "reference_evaluation_neutral_overlap": 0
+  },
+  "historical_exclusion": {
+    "prior_input_sources_sha256": {
+      "matched/inputs.jsonl": "2b1262c6d78a68579e0eb6369c0f70a3aeaa97cf8b6dd715475e4b8d9c4d6a6b",
+      "unseen_v1/inputs.jsonl": "0b568e1746db3e27143ca55038a9e7e55551607de17bfe6aa8fbee42f04f694c",
+      "unseen_v1/inputs-receipt.json": "7be71e48b0db30371add664b1687732a2f2c811b037294337c4a90a3232d0f0e"
+    },
+    "old_domain_via_prior_receipt": [
+      0,
+      63
+    ],
+    "previous_covered_token_ids": 330,
+    "unseen_candidate_overlap": 0,
+    "fresh_neutral_overlap": 0
+  },
+  "reference_access": "Both domains' candidate labels are explicitly enrolled in prototype and calibration contexts."
+}
