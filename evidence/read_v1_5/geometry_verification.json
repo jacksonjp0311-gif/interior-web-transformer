@@ -1,0 +1,104 @@
+{
+  "counts": {
+    "arm_routes": 384,
+    "vector_geometry_closures": 512,
+    "identical_prefix_and_write_contrasts": 128,
+    "contrasts": 256,
+    "matched_norms": 2688,
+    "zero_directions": 377,
+    "zero_direction_oracle_zero": 121,
+    "zero_direction_no_write_zero": 128,
+    "zero_direction_patch_zero": 128,
+    "frozen_identical_record": 128,
+    "lanes": 128,
+    "direct_swap_within_tolerance": 2,
+    "archive_digests": 8
+  },
+  "extrema": {
+    "coordinate_closure_abs_error": {
+      "min": 1.170371581241922e-10,
+      "max": 2.8284427550577084e-10
+    },
+    "dense_read_softmax_abs_error": {
+      "min": 9.652255661407594e-10,
+      "max": 4.431242189156803e-09
+    },
+    "direct_swap_different_batch_max_abs": {
+      "min": 3.9458274841308594e-05,
+      "max": 6.818771362304688e-05
+    },
+    "donor_common_deposit_bank_norm_rescaling_abs_error": {
+      "min": 3.603560450038401e-09,
+      "max": 1.002477095779497e-08
+    },
+    "donor_prefix_max_abs": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "donor_projection_cast_delta_max_abs": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "donor_query_write_recurrence_max_abs": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "donor_residual_coordinate_closure_abs_error": {
+      "min": 5.901443127859774e-08,
+      "max": 4.475538660133991e-07
+    },
+    "donor_residual_delta_reconstruction_max_abs": {
+      "min": 5.727633833885193e-08,
+      "max": 4.4750049710273743e-07
+    },
+    "frozen_replay_logits_max_abs": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "matched_relative_norm_error": {
+      "min": 0.0,
+      "max": 3.4041810148544016e-08
+    },
+    "projected_coordinate_closure_abs_error": {
+      "min": 1.4523192796761421e-09,
+      "max": 3.0781061792558987e-09
+    },
+    "projected_squared_norm_identity_abs_error": {
+      "min": 1.9658515351732514e-14,
+      "max": 4.0925592428853186e-10
+    },
+    "selected_write_softmax_abs_error": {
+      "min": 1.193220039441556e-08,
+      "max": 1.2092995438361953e-08
+    },
+    "squared_norm_identity_abs_error": {
+      "min": 4.986419433015022e-17,
+      "max": 5.878520543609045e-12
+    },
+    "updating_step_norm": {
+      "min": 0.27364712953567505,
+      "max": 0.46890538930892944
+    },
+    "zero_prefix_max_abs": {
+      "min": 5.245208740234375e-06,
+      "max": 5.245208740234375e-06
+    },
+    "zero_projection_cast_delta_max_abs": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_query_write_recurrence_max_abs": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_residual_coordinate_closure_abs_error": {
+      "min": 4.4453521020950955e-08,
+      "max": 3.3406563748398073e-07
+    },
+    "zero_residual_delta_reconstruction_max_abs": {
+      "min": 4.470348358154297e-08,
+      "max": 3.3387914299964905e-07
+    }
+  },
+  "scope": "Independent checks of stored routing arrays and signed scalar geometry. Full bank, residual and component vectors are not archived."
+}

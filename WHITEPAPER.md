@@ -2,7 +2,7 @@
 
 **James Jackson**
 
-December 2026 · Research package v1.4.0 · Technical revision for human review
+December 2026 · Research package v1.5.0 · Technical revision for human review
 
 ## Abstract
 
@@ -19,6 +19,8 @@ A subsequent qualification campaign traced the first replicated decline to the *
 The v1.3.0 diagnostic found that cue identity was accessible in the direction of the first sparse deposit. With a reader enrolled on separate reference contexts for all candidates, the normalized sum across slots yielded **46/64 familiar and 61/64 unseen** correct among 32 choices. A reader on the same deposit flattened in slot order yielded **3/64 and 9/64**. This first-write result exposes sensitivity to the choice of measurement. Recall after later writes and use by Qwen's native head remain separate questions. [First-writer results](evidence/first_writer_v1_3/RESULTS.md)
 
 The v1.4.0 study followed the cue through the next four storage writes and into Qwen's reset query. The enrolled normalized slot-sum reader identified **56/64 familiar and 64/64 unseen** cues at commit, versus **1/64 and 0/64** with swapped banks. The first replicated loss of discrimination was from the committed bank to the first query-time read injection. Native recall remained **2/64 under 32-way restriction and 0/64 unrestricted** in both domains with correct, swapped or zero banks. A rank-four conditional Jacobian lens failed counterfactual validation at every tested site across replications, leaving the output-relevant transport unresolved. [Transport qualification](evidence/transport_v1_4/RESULTS.md)
+
+A further first-read study localized the first replicated decline to the frozen read-output projection. Its input mixture distinguished every tested twin pair in balanced two-choice. Its output scored 51.56% familiar and 73.44% enrolled unseen. Every tested magnitude-matched intervention missed the rescue criteria for native output. Two genuinely cue-free chunks also exposed a separate retention decline when writes continued. [Read-channel results](evidence/read_v1_5/RESULTS.md)
 
 ## 1. Two implementations
 
@@ -222,7 +224,28 @@ Version 1.4.0 used fresh familiar/unseen twin pairs, separate reference contexts
 
 **Transport validation.** Inspired by Anthropic's Jacobian lens, the experiment fitted four residual perturbation directions per replication and site on separate reference streams. Two-center directional differences estimate transport into the actual final RMS-normalized representation, which is decoded with Qwen's unembedding. Each controlled comparison injects the own-minus-zero residual difference on the zero-bank trajectory at a fixed site (layer 7, 21 or 34). This separates a conditional residual effect from the natural change in the entire incoming bank. At primary layer 34 the pooled candidate-logit errors, normalized by the measured change, were **0.965 familiar and 1.168 unseen** with cosines **0.701 and 0.679**. Validation required error ≤0.50 and cosine ≥0.80 on reference holdout and evaluation in both replications. No site met those criteria. The ordinary and Jacobian lenses at layer 34 each yielded 2/64 restricted and zero unrestricted hits per domain. The data support bank retention and weakening at the first read. They leave the route into native cue-specific output unresolved. [Transport derivation](evidence/transport_v1_4/LENS.md) · [Measured approximation errors](evidence/transport_v1_4/FIDELITY.md) · [Anthropic's pinned reference code](https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e)
 
-## 10. Compute and relation to existing methods
+## 10. Isolating the first query read
+
+Version 1.5.0 measured the first read at layer 7 of the same frozen Qwen graft. Two independent panels contained a total of 64 familiar and 64 newly enrolled unseen cue streams. Each stage-specific reader used separate prototype and calibration contexts. The outcomes, stage order, replicate-specific decision thresholds and compute cap were public before scoring. The first-write slot-sum controls recovered 50/64 familiar and 64/64 unseen. The historical ridge on the original grammar recovered 35/64 correct, 0 swapped and 2 zero. [Preregistration](https://github.com/jacksonjp0311-gif/interior-web-transformer/commit/3f7142cea53e5c8f4490d772d01e97d0e0f47f4b) · [Study results](evidence/read_v1_5/RESULTS.md)
+
+| Ordinary path at the fixed query | Familiar 32-way hits / 64 | Unseen 32-way hits / 64 |
+|---|---:|---:|
+| Committed bank | 56 | 59 |
+| Bank after first query write | 56 | 59 |
+| Dense attention mixture | 49 | 59 |
+| Projected read, injected vector and post-addition residual | 10 at each stage | 16 at each stage |
+
+The **first replicated decline in balanced two-choice accuracy was from the mixture to the read-output projection**. Accuracy fell from 100% to 51.56% familiar, a paired decline of 48.44 percentage points [40.63, 56.25]. It fell from 100% to 73.44% unseen, a decline of 26.56 points [18.75, 34.38]. Unseen post-projection discrimination remained above the registered strong threshold. With the balanced cue prior, the empirical mixture-to-projection Fano bound changed from 3.054 to 0.200 bits familiar and 4.241 to 0.488 bits unseen. These bounds depend on the enrolled decoder and the observed data. [Stage distributions, cross-entropies and interval estimates](evidence/read_v1_5/STATISTICS.md)
+
+![Cue discrimination before and after each operation in the first read.](evidence/read_v1_5/read_channel.svg)
+
+The query-time write adds the same deposit on the reciprocal lanes and scales their incoming bank difference by 0.9. For attention $A$ and updated bank $B$, the exact mixture difference $\Delta(AB)=\bar A\Delta B+\Delta A\bar B$ reconstructs the change under a bank swap. The maximum absolute coordinate discrepancy was $2.83\times10^{-10}$ at the mixture and $3.08\times10^{-9}$ after the projection. In familiar and unseen domains the output map respectively scaled the content-component norms by 0.773 and 0.737 and the routing-component norms by 4.569 and 4.503 (ratios of summed norms). The ratios for the full twin difference were 1.122 and 0.977. This locates a change in cue discrimination and relative contribution while leaving cue recoverability under other readers open. [Derivation](evidence/read_v1_5/MATH.md) · [Counterfactual geometry](evidence/read_v1_5/GEOMETRY.md)
+
+**Intervention outcome.** Shared routing, uniform routing, labeled oracle routing, query-write bypass and projection bypass each failed the magnitude-matched rescue gate. The intact-history patch also failed it. The common injection norm was 0.03470, compared with about 0.163 for ordinary reads and 12.23 for intact-history patch vectors at natural size. All matched interventions, including matched ordinary, gave 2/64 exact hits per domain on the fixed external injection reader. All immediate own-bank interventions recovered zero unrestricted native cues. Ordinary unscaled native 32-way recall was 2/64 familiar and 3/64 unseen, compared with 2/64 each for swapped and zero. Keeping the complete ordinary language-model history yielded 52/64 and 4/64 unrestricted. The failure of the single-position intact patch limits causal inference about downstream accessibility. [Native scores and all gates](evidence/read_v1_5/RESULTS.md)
+
+**Cue-free delay.** Across two neutral singleton chunks a frozen bank preserved exact predictions. Carrying ordinary writes through those chunks reduced the same reader's recall from 56/64 to 6/64 familiar and 59/64 to 4/64 unseen. This additional loss concerns retention with intervening updates. The immediate-query loss concerns readout from a still-discriminable bank. Earlier failures to establish longer-horizon transfer, capacity and practical utility remain in the record. [Raw delay rows and controls](evidence/read_v1_5/writer_predictions.jsonl)
+
+## 11. Compute and relation to existing methods
 
 Each local splice has an address map $D\to P$, a write-value map $D\to D$, a read-query map $D\to D$ and a read-output map $D\to D$. Five splices at $D=2048$, $P=64$ have $5(3D^2+DP)=63{,}569{,}920$ trainable weights. For batch size $B$ and chunk length $T$, dense projection and packet work scales as $O(BT(D^2+PD))$ per splice. This implementation materializes prefix banks of shape $B\times T\times P\times D$. Top-k limits the destinations of a write. Scoring and reads still span the slots. Section 7 reports measured short-sequence latency and persistent storage for the local implementation. Deployment throughput and optimized long-context cache costs remain unmeasured.
 
@@ -242,8 +265,8 @@ These comparisons describe design choices. No head-to-head evaluation of these m
 
 ## Study status and provenance
 
-This revision preserves the archive audit and six subsequent human-approved evaluations. The v1.4 study shows accessible cue identity after five storage writes under a single-fact grammar and enrolled readout. The historical results on transfer without enrollment, native recall, capacity and utility still stand. Both input replications share one fitted checkpoint. Full model replay requires the pinned local assets; the public records support an offline numerical replay. [Study record](STUDY_REVIEW.md) · [Qualification archive](evidence/qualification_v1_2/RESULTS.md) · [Transport replay](evidence/transport_v1_4/REPLAY.md)
+This revision preserves the archive audit and seven subsequent human-approved evaluations. The v1.4 and v1.5 studies show accessible identity after storage in a single-fact grammar and declining discrimination through the first read. Each input replication uses the same fitted checkpoint and adapter. The historical results on transfer without enrollment, native recall, capacity and utility still stand. Full model replay requires the pinned local assets. Independent numerical replay uses the public synthetic observations. [Study record](STUDY_REVIEW.md) · [Historical qualification](evidence/qualification_v1_2/RESULTS.md) · [Read-channel replay](evidence/read_v1_5/REPLAY.md)
 
-**Human review checkpoint.** A fresh evaluation could intervene separately on the query-time deposit, attention mixture and projected read while measuring their effect on native target logits. It would need independent calibration and a new preregistration. [Completed transport study](evidence/transport_v1_4/RESULTS.md)
+**Human review checkpoint.** A separately preregistered evaluation could calibrate a projection-aware reader on fresh references and test a layer-matched patch with suffix access to ordinary history. The present evidence establishes neither irreversible erasure at the projection nor a native-output rescue. [Completed qualification and limits](evidence/read_v1_5/RESULTS.md)
 
 The original paper records James Jackson's account that a remote-viewing session inspired the six-boundary geometry. That account documents the author's design history. The measurements above come from the synthetic experiments. This technical revision and evidence audit were prepared with AI assistance. [Original paper](https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/c98192c45fce11d4e1b6ab2a745c402e52a9e389/WHITEPAPER.md)

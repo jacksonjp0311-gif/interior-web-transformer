@@ -69,4 +69,12 @@ The worktree started at `ac96b39b1ef915cc5f0f3be68c625842a70d141a`. An active/qu
 
 All five storage writes supported replicated bank discrimination, and the first query injection showed a replicated decline in both domains. The original copy-grammar control passed. Whole-bank swaps produced no replicated cue-specific native output effect. The rank-four Jacobian missed its controlled fidelity gate across replications and a three-layer top-1 search matched its shuffled null. All 101 decisions and the raw trial rows are retained. [Results](evidence/transport_v1_4/RESULTS.md) · [Decisions](evidence/transport_v1_4/GATES.md) · [Offline replay](evidence/transport_v1_4/REPLAY.md)
 
-**Human review checkpoint.** Isolation of the query write, read attention and read projection would be a separate, newly preregistered study. [White paper](WHITEPAPER.md#study-status-and-provenance)
+The v1.4 cycle ended at human review. James authorized the following read-channel qualification on a separate review branch.
+
+## v1.5.0 first-read isolation
+
+The workstation and chat queue showed no competing study. All 24 prescoring tests passed. The panel manifest, direct intervention code, analysis, thresholds and 1,800-second budget were published at `3f7142c` before the single scoring run. The model and adapter were frozen. All 384 reference streams were processed before the sealed evaluation. All 128 keyed lanes and 64 original-grammar controls completed in 1,174.219 seconds. [Public freeze](https://github.com/jacksonjp0311-gif/interior-web-transformer/commit/3f7142cea53e5c8f4490d772d01e97d0e0f47f4b) · [Supervisor receipt](evidence/read_v1_5/resource.json)
+
+Mixture-to-projection was the first replicated loss in balanced two-choice. Unseen projected vectors still passed strong discrimination. The magnitude-matched replacements and intact-context residual patch failed the native rescue gates. Every failed and blocked decision is retained. Continuing ordinary packet updates over two cue-free chunks also reduced bank discrimination. [Results](evidence/read_v1_5/RESULTS.md) · [Raw synthetic rows](evidence/read_v1_5/writer_predictions.jsonl) · [Gate record](evidence/read_v1_5/GATES.md)
+
+**Human review checkpoint.** Fresh calibration and a new decision would be required for further evaluation. [White paper](WHITEPAPER.md#study-status-and-provenance)
