@@ -2,13 +2,15 @@
 
 **James Jackson**
 
-November 2026 · Technical revision for human review
+November 2026 · Research package v1.0.0 · Technical revision for human review
 
 ## Abstract
 
 Can a frozen decoder use a persistent bank of vectors to recall a cue after its ordinary context resets? On a local Qwen3.6-35B-A3B checkpoint, an external classifier identified the cue from the frozen bank on **558 of 768** held-out streams (72.66%, uniform chance 3.125%). The task reused 32 cue identities and varied three distractors. On a separate 100-cue panel, Qwen's own vocabulary head recovered **1/100** with the correct bank, **1/100** with a swapped bank, **1/100** with untouched Qwen and **0/100** with six-block mean pooling. The paired interval for the correct-bank likelihood advantage includes zero. The classifier establishes that cue information was accessible to a fitted readout under these conditions. How much of it Qwen can use remains unresolved.
 
 A fresh matched comparison addressed the difference in candidate sets and streams. All readers ranked the same 32 cue IDs on 100 new streams. The frozen external decoder recovered **69/100** with its own bank and **1/100** with the paired donor's bank. Qwen's native head recovered **5/100** in both conditions. The positive result concerns the explicitly queried external readout. [Matched-panel evidence](evidence/matched/RESULTS.md)
+
+On another 100 streams covering **64 previously untested cue identities**, a reader without labeled examples of those identities recovered **4/100** among 32 candidates, versus **2/100** after swapping banks and **4/100** after zeroing them. Neither replication met the transfer criterion. Qwen with an intact history recovered **71/100** among the candidates and **29/100** over the full vocabulary. Supplying the true cue twice in ordinary context raised those counts to **99/100** and **96/100**. Bank identity changed query logits in every twin pair, but the native packet path yielded no unrestricted hits. [Preregistered unseen-cue study](evidence/unseen_v1/RESULTS.md)
 
 ## 1. Two implementations
 
@@ -103,9 +105,36 @@ The **primary comparison**, native own minus swapped 32-way accuracy, was **0 pe
 
 The external readout met all its **prespecified secondary criteria**. Its own-bank accuracy was **69%** (whole-pair bootstrap 95% interval **60–78%**, uniform chance **3.125%**). Its paired advantage was **68 percentage points** over its swapped-bank control (95% interval **58–77**) and **64 percentage points** over the native own-bank head (95% interval **54–74**). All intervals used the same 100,000 whole-pair bootstrap draws. The swapped bank contained a different cue by design. The comparison demonstrates usable recall through the external decoder for this synthetic task. It does not identify how much writer training contributed, establish a native capability gain, or test ordinary full-context generation. [Predictions and score replay](evidence/matched/RESULTS.md)
 
-## 5. Compute and relation to existing methods
+## 5. Retention and recall for held-out cue identities
+
+The preregistered study used two disjoint 32-cue alphabets and independent synthetic context seeds. Each replication comprised 25 twin pairs. Only the value of the queried fact differed within each pair. Histories contained one or two keyed facts, zero or two extra neutral tokens and, on half the streams overall, a later four-token delay chunk. All evaluated cue and neutral IDs fell outside the previous packet study's input domain. The base model already had vocabulary entries for these IDs. The study measured generalization of the frozen packet system; the checkpoint's pretraining exposure is unknown. [Protocol fixed before scoring](https://github.com/jacksonjp0311-gif/interior-web-transformer/tree/9b33406ecd811022c6644e4ee62e5d89b36264d1/evidence/unseen_v1) · [Input receipt](evidence/unseen_v1/inputs-receipt.json)
+
+The original ridge classifier could emit only the original 32 IDs. The new primary reader used its centered scores to combine those 32 frozen input embeddings and then ranked token embeddings by cosine similarity. It could rank all 248,320 tokens without labeled reference banks for the new identities. The direction being scored lies in a subspace of dimension at most 31, and the reader does not consume the requested key. A separate key-aware diagnostic received 128 labeled two-token reference banks, one per candidate and key in each alphabet. Its nearest-template result measures decoding with candidate enrollment.
+
+| Frozen condition, 100 streams | 32-way hits | Full-vocabulary hits |
+|---|---:|---:|
+| Embedding reader, correct / swapped / zero bank | 4 / 2 / 4 | 0 / 0 / 0 |
+| Native head, correct / swapped / zero incoming bank | 4 / 4 / 4 | 0 / 0 / 0 |
+| Untouched Qwen, query only after reset | 4 | 2 |
+| Ordinary Qwen, intact history and query | 71 | 29 |
+| Ordinary Qwen, true cue demonstrated twice | 99 | 96 |
+| Native logits minus zero-bank logits, correct / swapped | 4 / 3 | 0 / 0 |
+| Enrolled template after history, correct / swapped | 8 / 3 | — |
+| Enrolled template before query, correct / swapped | 7 / 4 | — |
+
+The primary reader's correct/swapped/zero counts were **1/0/2** and **3/2/2** in the two 50-stream replications. Across all 100 streams its correct-minus-swapped effect was **+2 percentage points** (paired 95% interval **0 to +5**), and correct minus zero was **0** (**−5 to +5**). The correct-minus-swapped interval touched zero in both replications. Both failed the prespecified criteria. The 32-way uniform-guess rate is 3.125%. Neither reader tested here establishes transferable recall without new-identity examples. [All predictions](evidence/unseen_v1/predictions.jsonl) · [Paired intervals and qualification](evidence/unseen_v1/summary.json)
+
+**Retention.** Changing just the target changed the bank in all 50 pairs. In the delayed pairs, the ratio of pre-query to post-history distance between twin banks ranged from 0.59045 to 0.59061, close to the isolated-amplitude factor $0.9^5$. This descriptive agreement on one short delay supplies no general contraction result. The enrolled template recovered five of 50 delayed cues immediately after storage and four just before the query. One stream gained a hit and two lost one, a paired change of −2 points (95% interval −8 to +4). Even immediately after storage the available template supplied little evidence of accessible identity. Pre-query correct minus swapped was +3 points (−2 to +8).
+
+**Retrieval and answer production.** Swapping the bank changed some query logits in every pair. It changed zero 32-way native winners and two unrestricted winners, both between incorrect tokens. The mean true-target log-probability shift, correct minus swapped, was −0.00409 nats. The intact-history and answer-exposed controls show that Qwen could select and emit the unseen IDs from ordinary context. The 71 versus 29 intact-history hits also show how much candidate restriction mattered. On the 50 two-fact streams Qwen selected the unqueried value 12 times among the candidates, compared with once when the answer was demonstrated. The evidence places a practical limitation somewhere along storage, retrieval and use of the bank after reset. It leaves the individual writer, retrieval rule and residual-to-vocabulary mapping unresolved. Untouched Qwen had two unrestricted hits after reset and the graft had zero, a small observed regression on this panel.
+
+**Scope.** Each interval resamples twins together, preserving the two replication sizes for pooled estimates. Both panels share the same fitted graft and base model. Cue identities, neutral tokens, task format and external reader all changed relative to the historical 69/100 comparison. The difference between panels cannot identify the effect of cue novelty alone. One-/two-fact, distractor, delay and position breakdowns are exploratory. Only one four-token delay and two adjacent vocabulary bands were tested. [Factor breakdowns, uncertainty and limitations](evidence/unseen_v1/RESULTS.md)
+
+## 6. Compute and relation to existing methods
 
 Each local splice has an address map $D\to P$, a write-value map $D\to D$, a read-query map $D\to D$ and a read-output map $D\to D$. Five splices at $D=2048$, $P=64$ have $5(3D^2+DP)=63{,}569{,}920$ trainable weights. For batch size $B$ and chunk length $T$, dense projection and packet work scales as $O(BT(D^2+PD))$ per splice. This implementation materializes prefix banks of shape $B\times T\times P\times D$. Top-k limits the destinations of a write. Scoring and reads still span the slots. A matched time, memory and throughput benchmark is needed to estimate deployment overhead.
+
+The unseen-cue experiment measured **512 KiB per saved packet bank** (64 by 2,048 float32 values). The complete eight-logical-CPU job took **786.515 seconds** and peaked at **20.24 GiB** of process working set. This includes checkpoint verification, a 4,068,474,880-byte normalized vocabulary table, enrolled reference construction and every control. These are whole-study costs. [Resource receipt](evidence/unseen_v1/resource.json) · [Stage timings](evidence/unseen_v1/timings.jsonl)
 
 | Prior work | Mechanism and point of comparison |
 |---|---|
@@ -119,6 +148,8 @@ These comparisons describe design choices. No head-to-head evaluation of these m
 
 ## Study status and provenance
 
-This revision combines the earlier archive audit with one human-approved, inference-only evaluation on fresh synthetic streams. The checkpoint, adapter and external classifier were frozen throughout that pass. Short streams, a fixed cue vocabulary, explicit recall timing and a single fitted readout of each kind limit the findings. A human review checkpoint precedes any further cycle. [Study record](STUDY_REVIEW.md) · [Earlier evidence](evidence/README.md) · [Fresh evidence](evidence/matched/RESULTS.md)
+This revision preserves the archive audit, the matched familiar-cue evaluation and the subsequent held-out-identity evaluation. The latter two cycles used separate, human-approved panels with the checkpoint, adapter and fitted ridge coefficients frozen. The evidence supports familiar-cue decoding across new distractors and successful ordinary-context production of many held-out cues. Transferable packet recall remains unqualified. [Study record](STUDY_REVIEW.md) · [Earlier evidence](evidence/README.md) · [Matched panel](evidence/matched/RESULTS.md) · [Unseen-cue replay](evidence/unseen_v1/REPRODUCE.md)
+
+The next proposed experiment would hold the single-fact key/value format, context length and distractor distribution fixed while crossing familiar and unseen cues. With independent reference contexts, measure identification of the true cue against its paired foil immediately after the write, after the delay, and by the native target-versus-foil logit margin after the query. A stored-cue advantage that persists through the delay but disappears at the native output would narrow the bottleneck to use of the retained signal. Failure at the first measurement would also leave reference-reader mismatch in play. This proposal awaits human review and fresh inputs.
 
 The original paper records James Jackson's account that a remote-viewing session inspired the six-boundary geometry. That account documents the author's design history. The measurements above come from the synthetic experiments. This technical revision and evidence audit were prepared with AI assistance. [Original paper](https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/c98192c45fce11d4e1b6ab2a745c402e52a9e389/WHITEPAPER.md)

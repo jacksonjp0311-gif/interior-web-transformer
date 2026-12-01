@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "scorer_exit": 0,
+  "completed_rows": 100,
+  "wall_seconds": 786.515,
+  "sampled_worker_cpu_seconds": 4686.438,
+  "peak_process_working_set_bytes": 21729693696,
+  "log_and_prediction_bytes": 97738,
+  "compute_affinity_logical_cpus": 8,
+  "torch_threads": 8,
+  "interop_threads": 1,
+  "poll_seconds": 0.25,
+  "limits": {
+    "seconds": 1800,
+    "working_set_bytes": 51539607552,
+    "new_output_bytes": 1073741824
+  }
+}
