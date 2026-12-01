@@ -2,7 +2,7 @@
 
 **James Jackson**
 
-November 2026 · Research package v1.0.0 · Technical revision for human review
+November 2026 · Research package v1.1.0 · Technical revision for human review
 
 ## Abstract
 
@@ -11,6 +11,8 @@ Can a frozen decoder use a persistent bank of vectors to recall a cue after its 
 A fresh matched comparison addressed the difference in candidate sets and streams. All readers ranked the same 32 cue IDs on 100 new streams. The frozen external decoder recovered **69/100** with its own bank and **1/100** with the paired donor's bank. Qwen's native head recovered **5/100** in both conditions. The positive result concerns the explicitly queried external readout. [Matched-panel evidence](evidence/matched/RESULTS.md)
 
 On another 100 streams covering **64 previously untested cue identities**, a reader without labeled examples of those identities recovered **4/100** among 32 candidates, versus **2/100** after swapping banks and **4/100** after zeroing them. Neither replication met the transfer criterion. Qwen with an intact history recovered **71/100** among the candidates and **29/100** over the full vocabulary. Supplying the true cue twice in ordinary context raised those counts to **99/100** and **96/100**. Bank identity changed query logits in every twin pair, but the native packet path yielded no unrestricted hits. [Preregistered unseen-cue study](evidence/unseen_v1/RESULTS.md)
+
+With the grammar and distractors matched across familiar and new cues, the first unresolved measurement was **immediately after storage**. A reader calibrated on separate reference contexts achieved 62.50% and 53.12% balanced two-choice accuracy on familiar cues in two replications, and 65.62% and 56.25% on unseen cues. Neither domain met the prespecified criteria in both replications. Ordinary Qwen with intact context chose the correct member of every twin. The evidence leaves open whether the writer supplied too little usable identity or the reader extracted too little of it. [Matched component diagnostic](evidence/diagnostic_v1_1/RESULTS.md)
 
 ## 1. Two implementations
 
@@ -130,11 +132,42 @@ The primary reader's correct/swapped/zero counts were **1/0/2** and **3/2/2** in
 
 **Scope.** Each interval resamples twins together, preserving the two replication sizes for pooled estimates. Both panels share the same fitted graft and base model. Cue identities, neutral tokens, task format and external reader all changed relative to the historical 69/100 comparison. The difference between panels cannot identify the effect of cue novelty alone. One-/two-fact, distractor, delay and position breakdowns are exploratory. Only one four-token delay and two adjacent vocabulary bands were tested. [Factor breakdowns, uncertainty and limitations](evidence/unseen_v1/RESULTS.md)
 
-## 6. Compute and relation to existing methods
+## 6. Where cue discrimination first falls short
+
+The v1.1.0 diagnostic held the single-fact grammar, key, sequence lengths, neutral tokens and delays fixed across a familiar pair and an unseen pair in every evaluation context. The 128 streams comprised 32 independent contexts, 16 per replication. Each replication covered all 32 familiar cues and a distinct set of 32 new cues. For both domains, the primary reader obtained labeled reference banks in two separate prototype contexts and a third calibration context. Its 32-way scores are cosines scaled by the reference dispersion. This measures discrimination with enrollment. The v1.0.0 reader without enrollment and the historical familiar-only ridge were secondary controls. [Public preregistration](https://github.com/jacksonjp0311-gif/interior-web-transformer/commit/00b4d08ccad6988f1713e73a683bb1e6ae976d5e) · [Calibration record](evidence/diagnostic_v1_1/calibration.json)
+
+For twins carrying $a$ and $b$, the symmetric margin is half the difference between the two banks' preferences for $a$ over $b$. It cancels a common score preference. Balanced two-choice accuracy gives equal weight to both lanes and half credit for ties. A small correct movement in both scores can produce a positive margin without changing the winning cue in either lane. Strong discrimination required at least 65% balanced accuracy, an accuracy lower endpoint above 50%, and a positive margin lower endpoint in each replication. Each of 20,000 bootstrap draws kept both domains and both lanes of a context together.
+
+| Primary reader immediately after storage | Balanced two-choice accuracy, 95% interval | Mean symmetric margin, 95% interval |
+|---|---:|---:|
+| Familiar, A | 62.50% [50.00, 75.00] | 0.487 [0.223, 0.754] |
+| Familiar, B | 53.12% [43.75, 62.50] | 0.211 [−0.069, 0.510] |
+| Unseen, A | 65.62% [50.00, 81.25] | 0.594 [0.275, 0.964] |
+| Unseen, B | 56.25% [43.75, 68.75] | 0.166 [−0.167, 0.536] |
+
+**Encoding or measurement is the first unresolved component.** The pooled storage margins were positive for familiar cues (0.349, interval 0.155–0.549) and unseen cues (0.380, 0.146–0.638). The enrolled reader's pooled 32-way scores on unseen cues also favored the correct bank, **11/64** versus **4/64** swapped and **2/64** zero. The correct-minus-swapped advantage was 10.94 percentage points (1.56–21.88). These secondary and pooled observations show cue sensitivity on this panel. The replication rule for strong discrimination failed in both domains. The original ridge reader on the new familiar grammar recovered **9/64** immediately after storage. Its **69/100** result in Section 4 used a different history and task. [Paired measurements](evidence/diagnostic_v1_1/pairs.jsonl) · [All distributions and decisions](evidence/diagnostic_v1_1/summary.json)
+
+**Retention and query writes.** Pooled mean twin-bank distance fell from 0.290 at storage to 0.111 before query and 0.066 after an ordinary query on familiar cues. On unseen cues it fell from 0.304 to 0.114 to 0.068. The read-only intervention disabled writes and decay while retaining the five frozen residual reads. Its post-query bank matched its pre-query bank bit for bit. For unseen cues its post-query two-choice advantage over normal writes was 3.12 points in each block, with intervals of 0–9.38. For familiar cues it was 6.25 points in A and zero in B. Neither domain met the replicated 10-point query-interference criterion. Bank differences and margins attenuated. The gates for loss following strong initial discrimination, a familiar-cue advantage, and isolated native readout failure all remained unmet.
+
+| Native head or production control | Familiar two-choice | Familiar 32-way / full hits of 64 | Unseen two-choice | Unseen 32-way / full hits of 64 |
+|---|---:|---:|---:|---:|
+| Ordinary writes, correct bank | 50.00% | 2 / 1 | 50.00% | 3 / 0 |
+| Ordinary writes, swapped bank | 50.00% | 4 / 1 | 50.00% | 2 / 0 |
+| Ordinary writes, zero incoming bank | 50.00% | 2 / 0 | 50.00% | 2 / 0 |
+| Read-only query, correct bank | 48.44% | 2 / 1 | 48.44% | 2 / 0 |
+| Untouched query after reset | 50.00% | 2 / 0 | 50.00% | 2 / 0 |
+| Ordinary Qwen with intact context | 100.00% | 60 / 53 | 100.00% | 62 / 24 |
+| True cue demonstrated twice | 100.00% | 64 / 64 | 100.00% | 64 / 62 |
+
+Qwen could distinguish the two cues in intact context while still choosing another token over the target in unrestricted generation. This was especially pronounced for the unseen IDs. The answer-exposed control establishes that the head could emit almost all these tokens when demonstrated. The two replications share one checkpoint and fit, and the intervals condition on the reference contexts and fixed cue alphabets. Only two short delays and one synthetic grammar were evaluated. [All native controls and uncertainty](evidence/diagnostic_v1_1/RESULTS.md) · [Raw scores and winners](evidence/diagnostic_v1_1/predictions.jsonl)
+
+## 7. Compute and relation to existing methods
 
 Each local splice has an address map $D\to P$, a write-value map $D\to D$, a read-query map $D\to D$ and a read-output map $D\to D$. Five splices at $D=2048$, $P=64$ have $5(3D^2+DP)=63{,}569{,}920$ trainable weights. For batch size $B$ and chunk length $T$, dense projection and packet work scales as $O(BT(D^2+PD))$ per splice. This implementation materializes prefix banks of shape $B\times T\times P\times D$. Top-k limits the destinations of a write. Scoring and reads still span the slots. A matched time, memory and throughput benchmark is needed to estimate deployment overhead.
 
 The unseen-cue experiment measured **512 KiB per saved packet bank** (64 by 2,048 float32 values). The complete eight-logical-CPU job took **786.515 seconds** and peaked at **20.24 GiB** of process working set. This includes checkpoint verification, a 4,068,474,880-byte normalized vocabulary table, enrolled reference construction and every control. These are whole-study costs. [Resource receipt](evidence/unseen_v1/resource.json) · [Stage timings](evidence/unseen_v1/timings.jsonl)
+
+The matched diagnostic took **897.969 seconds**, including **239.933 seconds** for reference encoding and reader calibration. Peak process working set was **21.80 GiB** with eight logical CPUs. One stream still carried **512 KiB** of packet state. These costs include the two readers shared across domains, the familiar-only ridge, read-only interventions and contextual controls. [Diagnostic resource receipt](evidence/diagnostic_v1_1/resource.json) · [Stage timings](evidence/diagnostic_v1_1/timings.jsonl)
 
 | Prior work | Mechanism and point of comparison |
 |---|---|
@@ -148,8 +181,8 @@ These comparisons describe design choices. No head-to-head evaluation of these m
 
 ## Study status and provenance
 
-This revision preserves the archive audit, the matched familiar-cue evaluation and the subsequent held-out-identity evaluation. The latter two cycles used separate, human-approved panels with the checkpoint, adapter and fitted ridge coefficients frozen. The evidence supports familiar-cue decoding across new distractors and successful ordinary-context production of many held-out cues. Transferable packet recall remains unqualified. [Study record](STUDY_REVIEW.md) · [Earlier evidence](evidence/README.md) · [Matched panel](evidence/matched/RESULTS.md) · [Unseen-cue replay](evidence/unseen_v1/REPRODUCE.md)
+This revision preserves the archive audit and three subsequent human-approved frozen-model panels. The familiar-cue result holds for its original task. Transfer without enrollment failed to qualify in v1.0.0. Under the matched single-fact grammar in v1.1.0, the enrolled reader already fell short of replicated strong discrimination at storage. Reading without writing during the query did not restore native recall. [Study record](STUDY_REVIEW.md) · [Earlier evidence](evidence/README.md) · [Historical matched panel](evidence/matched/RESULTS.md) · [Unseen-cue replay](evidence/unseen_v1/REPRODUCE.md) · [Matched diagnostic replay](evidence/diagnostic_v1_1/REPLAY.md)
 
-The next proposed experiment would hold the single-fact key/value format, context length and distractor distribution fixed while crossing familiar and unseen cues. With independent reference contexts, measure identification of the true cue against its paired foil immediately after the write, after the delay, and by the native target-versus-foil logit margin after the query. A stored-cue advantage that persists through the delay but disappears at the native output would narrow the bottleneck to use of the retained signal. Failure at the first measurement would also leave reference-reader mismatch in play. This proposal awaits human review and fresh inputs.
+The next proposed experiment would examine the first write on fresh streams. Use the original grammar and its frozen familiar-cue ridge as a positive control. On the matched single-fact grammar, apply the same prespecified reference-matching method to the residual presented to the writer and to the resulting deposit and committed bank, calibrating each representation on independent contexts. Reliable cue discrimination before the write followed by a replicated drop would narrow the problem to the write or the measurement of its output. Weak discrimination already in the residual would leave the input representation or assay unresolved. This proposal awaits human review.
 
 The original paper records James Jackson's account that a remote-viewing session inspired the six-boundary geometry. That account documents the author's design history. The measurements above come from the synthetic experiments. This technical revision and evidence audit were prepared with AI assistance. [Original paper](https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/c98192c45fce11d4e1b6ab2a745c402e52a9e389/WHITEPAPER.md)

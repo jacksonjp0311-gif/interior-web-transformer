@@ -1,0 +1,115 @@
+{
+  "inputs_sha256": "de98c1821facb2e729f07d08673cb05cbb6f1e65c1c1ecb333728de1a4d1ce31",
+  "references_sha256": "f8bb519679f31e3ac17dae52206d8c577b162fc9f5bc6c9e1f147b365c9c4411",
+  "scale_floor": 1e-08,
+  "frozen_v1_runner_sha256_lf": "4556a32661415bff2689b3225e5be672ccc6eef99642d3a51954b20e1a376590",
+  "reference_streams": 384,
+  "reference_bank_dtype": "float32",
+  "derived_tensor_dtype": "float64",
+  "readers": [
+    {
+      "replicate": "A",
+      "domain": "familiar",
+      "references": [
+        {
+          "ref_id": 0,
+          "role": "prototype",
+          "bank_sha256": "8f87ac32ca0c375eea8d1361319df38f28c7a190b58e443677d9384b2cda9e22"
+        },
+        {
+          "ref_id": 1,
+          "role": "prototype",
+          "bank_sha256": "1015b95a5e0fb24a608689feaa6c1b8afae6ea829075b7e27a1b1017768ccea6"
+        },
+        {
+          "ref_id": 2,
+          "role": "calibration",
+          "bank_sha256": "6b98621fa581546639c990c5ce97c89fcf04b99a33d15e8fa1467a887cdcfb53"
+        }
+      ],
+      "center_sha256": "cf4cf3804581b5b5ee469c1146fd8bdfc15fde040c83faf70c19a37807782d30",
+      "unit_prototypes_sha256": "113f59b7e5e053d6cf7ec25c419fd5153634c3d98704c86a88ec33a46a353d85",
+      "calibration_cosines_sha256": "086ec7f599e7f19b0c4c667e7680c983a611a44cee36c0e4461236ce71c3a77d",
+      "rms_before_floor": 0.2065906933573759,
+      "scale": 0.2065906933573759
+    },
+    {
+      "replicate": "A",
+      "domain": "unseen",
+      "references": [
+        {
+          "ref_id": 0,
+          "role": "prototype",
+          "bank_sha256": "29457c708393327069cea4d754051aa43877ef2eb8f92d4cd04b9e173f691fd5"
+        },
+        {
+          "ref_id": 1,
+          "role": "prototype",
+          "bank_sha256": "bfa1f180e487a88d00fb5f4275cd1d1047b4fa150dd0edab6b81d8ae018890a0"
+        },
+        {
+          "ref_id": 2,
+          "role": "calibration",
+          "bank_sha256": "31e0efe8fd891b38e4ea57ce1e4fc01a542be66b4c4853f27f2ab4bf18c24d4a"
+        }
+      ],
+      "center_sha256": "77adf669179ee8d5d7451c49e4c4985fd39a9ecd65765a9f8cf390d7656c1687",
+      "unit_prototypes_sha256": "6a1749f323f58e3ebfbd49701e79aa953b4bd346b859a569e2c9ba141d2478ec",
+      "calibration_cosines_sha256": "349064e0bc84c90dfaeb03feadb61414ddf8d88d9224eb0dca51823dad272e28",
+      "rms_before_floor": 0.189408996180781,
+      "scale": 0.189408996180781
+    },
+    {
+      "replicate": "B",
+      "domain": "familiar",
+      "references": [
+        {
+          "ref_id": 3,
+          "role": "prototype",
+          "bank_sha256": "a57e94fa607525c553fdd2f6e1361445c10e737f7bfad20ba6efb1fac3bfacc8"
+        },
+        {
+          "ref_id": 4,
+          "role": "prototype",
+          "bank_sha256": "d25a6a3259c41d5a3ee20202f879de935f99f08803d9a0462b66a443c71a18c1"
+        },
+        {
+          "ref_id": 5,
+          "role": "calibration",
+          "bank_sha256": "9685c78d60104539b17b778bb77dafb0963cd9d98f740f2d874a9ecfe63e8b6d"
+        }
+      ],
+      "center_sha256": "90513a9c6290524cf5926837cf75bf65bc12ee727474f283306c85bb6d9b122b",
+      "unit_prototypes_sha256": "710c95c52480530191f7ce25c171022aa7c106d0c7bf24510ba33335b7e00796",
+      "calibration_cosines_sha256": "4a2afe974f35490f69155f2a39c3e5d9565b5634b8c8d54650103975935c8123",
+      "rms_before_floor": 0.15751424649134413,
+      "scale": 0.15751424649134413
+    },
+    {
+      "replicate": "B",
+      "domain": "unseen",
+      "references": [
+        {
+          "ref_id": 3,
+          "role": "prototype",
+          "bank_sha256": "ac01098e2ae9bddfe2adf4036242800dcbc6ad888656fd5667109ee3bcb939fb"
+        },
+        {
+          "ref_id": 4,
+          "role": "prototype",
+          "bank_sha256": "5b2988d6e0546485ece0aeea3c16c5e239d8e7da433f00956c1967b3340ea36e"
+        },
+        {
+          "ref_id": 5,
+          "role": "calibration",
+          "bank_sha256": "5f2e8da1f8a6a7cebbb258a2db4525c1ae0e181bf911602c3025cf584fa6e1f8"
+        }
+      ],
+      "center_sha256": "a8c3f0f4ddebdb73b49de5e098b097f0024b4633442475499a3bfb33e8406884",
+      "unit_prototypes_sha256": "5e569be95c03550f4ee17b83a3a143d2e402afa5a156a2bc56eca7ee54c4c566",
+      "calibration_cosines_sha256": "bbf0e9ac7c800f6b10235354c6b384a367a5d76e3ff418a9e233d4e242e9045d",
+      "rms_before_floor": 0.2325505477980098,
+      "scale": 0.2325505477980098
+    }
+  ]
+}
