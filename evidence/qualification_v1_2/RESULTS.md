@@ -54,4 +54,13 @@ An independent implementation reconstructed **2,340 means, 4,680 interval endpoi
 python -B evidence/qualification_v1_2/verify_archive.py
 ```
 
+A clean checkout of the results commit `846c1d451c7d21b81fc349d6d44abc9efe665a07` reproduced the published summary byte for byte (SHA-256 `f4b55d102ff62806965799aeba7bbb376645551883b0e8a7b54e24db6bc79725`). It passed 21 qualification fixtures, 17 v1.1 component checks, six v1.0 analysis checks and 12 archived mathematical checks, 56 in total. All 12 published archive digests and 36 structured timing events matched. A separate preservation check confirmed the 48 original local evidence files and all 64 inherited repository files outside the three updated documents.
+
+```sh
+python -B -m unittest discover -s evidence/qualification_v1_2 -p "test_*.py"
+python -B -m unittest discover -s evidence/diagnostic_v1_1 -p "test_*.py"
+python -B -m unittest discover -s evidence/unseen_v1 -p test_analysis.py
+python -B -m unittest discover -s evidence -p test_archived_math.py
+```
+
 **Human review checkpoint.** A useful next diagnostic would measure cue discrimination in the first writer's dense value output, address scores, selected slots and capped deposit on fresh paired contexts. An independent reference-only reader on each representation would help distinguish a loss at the write from a loss due to the choice of reader. That proposal requires a new review and preregistration.
