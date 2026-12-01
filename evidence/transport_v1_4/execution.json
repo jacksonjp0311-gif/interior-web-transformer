@@ -1,0 +1,7 @@
+{
+  "panel_sha256": "a4831c3433b4048fa60daa37bd398a49b08e7e4bc726c5f5f460b04b62f95c99",
+  "suites": {
+    "keyed": "complete",
+    "positive": "complete"
+  }
+}

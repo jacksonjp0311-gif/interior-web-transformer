@@ -2,7 +2,7 @@
 
 **James Jackson**
 
-November 2026 · Research package v1.3.0 · Technical revision for human review
+December 2026 · Research package v1.4.0 · Technical revision for human review
 
 ## Abstract
 
@@ -17,6 +17,8 @@ With the grammar and distractors matched across familiar and new cues, the first
 A subsequent qualification campaign traced the first replicated decline to the **first writer input-to-deposit transition**. All four keyed panels had perfect two-choice discrimination at that input. The paired decline at the deposit ranged from 21.88 to 43.75 percentage points. A fresh original-grammar positive control still yielded 41/64 correct versus 0/64 swapped. Transferable recall, native transfer, capacity across the tested grid and practical utility remained unqualified. [Qualification results](evidence/qualification_v1_2/RESULTS.md)
 
 The v1.3.0 diagnostic found that cue identity was accessible in the direction of the first sparse deposit. With a reader enrolled on separate reference contexts for all candidates, the normalized sum across slots yielded **46/64 familiar and 61/64 unseen** correct among 32 choices. A reader on the same deposit flattened in slot order yielded **3/64 and 9/64**. This first-write result exposes sensitivity to the choice of measurement. Recall after later writes and use by Qwen's native head remain separate questions. [First-writer results](evidence/first_writer_v1_3/RESULTS.md)
+
+The v1.4.0 study followed the cue through the next four storage writes and into Qwen's reset query. The enrolled normalized slot-sum reader identified **56/64 familiar and 64/64 unseen** cues at commit, versus **1/64 and 0/64** with swapped banks. The first replicated loss of discrimination was from the committed bank to the first query-time read injection. Native recall remained **2/64 under 32-way restriction and 0/64 unrestricted** in both domains with correct, swapped or zero banks. A rank-four conditional Jacobian lens failed counterfactual validation at every tested site across replications, leaving the output-relevant transport unresolved. [Transport qualification](evidence/transport_v1_4/RESULTS.md)
 
 ## 1. Two implementations
 
@@ -201,7 +203,26 @@ For dense value $v$ and positive selected weight $w_j$, each active row is $w_j 
 
 **Remaining limit.** After four more writes the final flattened-bank reader selected **1/64** familiar cues and **11/64** unseen cues. Swapping produced **1/64** and **0/64**. The fate of the initially recoverable direction after mixing remains unresolved. Labeled enrollment for every candidate, short contexts and one frozen fit restrict interpretation. The v1.2.0 failures for transferable recall without enrollment, native transfer, capacity and practical utility continue to define the evidence on those questions. [Full diagnostic and replay](evidence/first_writer_v1_3/RESULTS.md) · [v1.2.0 qualification](evidence/qualification_v1_2/RESULTS.md)
 
-## 9. Compute and relation to existing methods
+## 9. Retention through five writes and transport at the query
+
+Version 1.4.0 used fresh familiar/unseen twin pairs, separate reference contexts and the same frozen Qwen checkpoint and adapter. The query was one token immediately following the reset of ordinary context. The 48 enrolled readers were calibrated on independent labeled examples of each candidate. A historical ridge applied to the original copy grammar recovered 48/64 familiar identities with correct banks, 0/64 swapped and 2/64 zero. Under the keyed grammar the normalized sum of the **first isolated deposit** recovered 55/64 familiar and 64/64 unseen cues. The final accumulated bank sustained the same level of discrimination. [Published preregistration](https://github.com/jacksonjp0311-gif/interior-web-transformer/commit/1cff9dd5fb73567ab72b2a13320d8c2ce86905f8) · [Stage margins and effect sizes](evidence/transport_v1_4/WRITE_TRACE.md)
+
+| 32-way exact hits out of 64, with the correct bank | Familiar | Unseen |
+|---|---:|---:|
+| Accumulated bank after writes 1, 2, 3, 4 and 5 | 55, 56, 59, 57, 56 | 64, 64, 64, 64, 64 |
+| First query-time read injection, enrolled reader | 16 | 23 |
+| Post-read residual at splice 5, enrolled reader | 5 | 9 |
+| Native vocabulary head restricted to candidates | 2 | 2 |
+
+![Cue accuracy through storage and query, comparing correct and swapped banks.](evidence/transport_v1_4/retention.svg)
+
+**The earliest replicated decline occurred from the committed bank to the first query read.** Balanced two-choice accuracy fell from 98.44% to 59.38% for familiar cues (paired decline 39.06 points, 95% interval 28.13–50.00), and from 100% to 78.13% for unseen cues (21.88 points, 14.06–31.25). The first unseen injection and its immediate residual still supported replicated discrimination. Familiar injection accuracy already missed the strong criterion. All five storage updates processed the same history, so later deposits could refresh the cue from the residual stream. Conditional on the actual later writes, the coefficient of the isolated first deposit was 0.06561 after write 5. Its causal share of correct recall remains unmeasured. [Paired controls](evidence/transport_v1_4/STATISTICS.md) · [Observed recurrence](evidence/transport_v1_4/WRITE_TRACE.md)
+
+**Native causal effect.** Changing bank identity produced paired true-token logit changes of −0.00319 [−0.01016, 0.00262] for familiar cues and +0.00412 [−0.00351, 0.01177] for unseen cues. The unseen effect had a positive lower endpoint in replication A alone. The native head scored 2/64 restricted and 0/64 unrestricted per domain under all three bank interventions and after an untouched reset. Ordinary intact-context Qwen scored 53/64 restricted and 47/64 unrestricted on familiar cues, and 59/64 and 9/64 on unseen cues. Searching for any restricted cue hit across the three measured query layers gave the same detection rates as identical searches on shuffled labels. [Raw predictions and counterfactual logits](evidence/transport_v1_4/writer_predictions.jsonl) · [Fixed-position and search results](evidence/transport_v1_4/STATISTICS.md)
+
+**Transport validation.** Inspired by Anthropic's Jacobian lens, the experiment fitted four residual perturbation directions per replication and site on separate reference streams. Two-center directional differences estimate transport into the actual final RMS-normalized representation, which is decoded with Qwen's unembedding. Each controlled comparison injects the own-minus-zero residual difference on the zero-bank trajectory at a fixed site (layer 7, 21 or 34). This separates a conditional residual effect from the natural change in the entire incoming bank. At primary layer 34 the pooled candidate-logit errors, normalized by the measured change, were **0.965 familiar and 1.168 unseen** with cosines **0.701 and 0.679**. Validation required error ≤0.50 and cosine ≥0.80 on reference holdout and evaluation in both replications. No site met those criteria. The ordinary and Jacobian lenses at layer 34 each yielded 2/64 restricted and zero unrestricted hits per domain. The data support bank retention and weakening at the first read. They leave the route into native cue-specific output unresolved. [Transport derivation](evidence/transport_v1_4/LENS.md) · [Measured approximation errors](evidence/transport_v1_4/FIDELITY.md) · [Anthropic's pinned reference code](https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e)
+
+## 10. Compute and relation to existing methods
 
 Each local splice has an address map $D\to P$, a write-value map $D\to D$, a read-query map $D\to D$ and a read-output map $D\to D$. Five splices at $D=2048$, $P=64$ have $5(3D^2+DP)=63{,}569{,}920$ trainable weights. For batch size $B$ and chunk length $T$, dense projection and packet work scales as $O(BT(D^2+PD))$ per splice. This implementation materializes prefix banks of shape $B\times T\times P\times D$. Top-k limits the destinations of a write. Scoring and reads still span the slots. Section 7 reports measured short-sequence latency and persistent storage for the local implementation. Deployment throughput and optimized long-context cache costs remain unmeasured.
 
@@ -221,8 +242,8 @@ These comparisons describe design choices. No head-to-head evaluation of these m
 
 ## Study status and provenance
 
-This revision preserves the archive audit and five subsequent human-approved evaluations. The familiar-cue positive result holds in the original copy grammar. Historical tests of transfer without enrollment and native recall remain unsuccessful. Version 1.3.0 narrows the earlier first-writer measurement by recovering the value direction from its isolated deposit. Its result applies to external readers with independent reference examples for each class. Statistical replay uses the public scores. Model replay requires the pinned local assets. [Study record](STUDY_REVIEW.md) · [Earlier evidence](evidence/README.md) · [First-writer replay](evidence/first_writer_v1_3/REPLAY.md)
+This revision preserves the archive audit and six subsequent human-approved evaluations. The v1.4 study shows accessible cue identity after five storage writes under a single-fact grammar and enrolled readout. The historical results on transfer without enrollment, native recall, capacity and utility still stand. Both input replications share one fitted checkpoint. Full model replay requires the pinned local assets; the public records support an offline numerical replay. [Study record](STUDY_REVIEW.md) · [Qualification archive](evidence/qualification_v1_2/RESULTS.md) · [Transport replay](evidence/transport_v1_4/REPLAY.md)
 
-**Human review checkpoint.** A fresh paired test could trace the known first-write direction through subsequent writes and the final native read. It would need to distinguish the first contribution from later deposits in the same slots. This proposal awaits separate review and preregistration. [First-writer report](evidence/first_writer_v1_3/RESULTS.md)
+**Human review checkpoint.** A fresh evaluation could intervene separately on the query-time deposit, attention mixture and projected read while measuring their effect on native target logits. It would need independent calibration and a new preregistration. [Completed transport study](evidence/transport_v1_4/RESULTS.md)
 
 The original paper records James Jackson's account that a remote-viewing session inspired the six-boundary geometry. That account documents the author's design history. The measurements above come from the synthetic experiments. This technical revision and evidence audit were prepared with AI assistance. [Original paper](https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/c98192c45fce11d4e1b6ab2a745c402e52a9e389/WHITEPAPER.md)
