@@ -1,0 +1,75 @@
+{
+  "panel_status": "complete",
+  "completed_pairs": 50,
+  "completed_streams": 100,
+  "inputs_sha256": "2b1262c6d78a68579e0eb6369c0f70a3aeaa97cf8b6dd715475e4b8d9c4d6a6b",
+  "predictions_sha256": "bc3241c12b36714bd8b1cbed80a8aa57af396b3281e155ac1173d96af02cb367",
+  "cue_top1_hits": {
+    "native_correct": 5,
+    "native_swapped": 5,
+    "untouched": 3,
+    "mean": 3,
+    "external_correct": 69,
+    "external_swapped": 1
+  },
+  "native_full_vocabulary_top1_hits": {
+    "native_correct": 2,
+    "native_swapped": 2,
+    "untouched": 2,
+    "mean": 0
+  },
+  "uniform_32_way_guess": {
+    "accuracy": 0.03125,
+    "expected_hits": 3.125
+  },
+  "interpretation": [
+    "The correct-versus-swapped native contrast estimates the effect of bank assignment on restricted top-1 accuracy for these fixed readouts and synthetic paired streams.",
+    "The external classifier observes the committed history bank before the query. Its hits measure external recall. The native head reads the query residual.",
+    "The between-readout comparison does not isolate a failed projection, the benefit of writer training, or the effect of the graft on ordinary full-context generation.",
+    "The 1/32 chance rate describes independent uniform guesses. Swapped predictions come from twins with distinct cues and can have a different accuracy."
+  ],
+  "prespecified_criteria_met": {
+    "positive_native_bank_effect": false,
+    "external_readout_success_on_this_panel": true
+  },
+  "primary_32_way": {
+    "native_correct_minus_native_swapped": {
+      "estimate": 0,
+      "ci95": [
+        0,
+        0
+      ]
+    }
+  },
+  "secondary_32_way": {
+    "external_correct_minus_external_swapped": {
+      "estimate": 0.68,
+      "ci95": [
+        0.58,
+        0.77
+      ]
+    },
+    "external_correct_minus_native_correct": {
+      "estimate": 0.64,
+      "ci95": [
+        0.54,
+        0.74
+      ]
+    },
+    "external_correct_accuracy": {
+      "estimate": 0.69,
+      "ci95": [
+        0.6,
+        0.78
+      ]
+    }
+  },
+  "bootstrap": {
+    "method": "percentile",
+    "confidence": 0.95,
+    "unit": "whole twin pair",
+    "resamples": 100000,
+    "seed": 1705,
+    "estimate_units": "accuracy fraction"
+  }
+}

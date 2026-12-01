@@ -8,6 +8,8 @@ November 2026 · Technical revision for human review
 
 Can a frozen decoder use a persistent bank of vectors to recall a cue after its ordinary context resets? On a local Qwen3.6-35B-A3B checkpoint, an external classifier identified the cue from the frozen bank on **558 of 768** held-out streams (72.66%, uniform chance 3.125%). The task reused 32 cue identities and varied three distractors. On a separate 100-cue panel, Qwen's own vocabulary head recovered **1/100** with the correct bank, **1/100** with a swapped bank, **1/100** with untouched Qwen and **0/100** with six-block mean pooling. The paired interval for the correct-bank likelihood advantage includes zero. The classifier establishes that cue information was accessible to a fitted readout under these conditions. How much of it Qwen can use remains unresolved.
 
+A fresh matched comparison addressed the difference in candidate sets and streams. All readers ranked the same 32 cue IDs on 100 new streams. The frozen external decoder recovered **69/100** with its own bank and **1/100** with the paired donor's bank. Qwen's native head recovered **5/100** in both conditions. The positive result concerns the explicitly queried external readout. [Matched-panel evidence](evidence/matched/RESULTS.md)
+
 ## 1. Two implementations
 
 A **packet** is one vector in a persistent bank. In the local graft, **block** means a contiguous group of frozen Qwen layers, and **packet** means state in the learned interior. Training adjusts how the graft writes and reads. The packet contents themselves evolve by recurrence.
@@ -84,6 +86,23 @@ The context-clustered 95% interval was **67.84% to 76.82%**, resampling the 24 h
 
 For a uniformly sampled archived row, cue entropy is 5 bits. Each class appears 24 times. With 210 errors in 768 predictions, Fano's inequality gives the empirical cue–prediction mutual-information lower bound $5-h_2(210/768)-(210/768)\log_2(31)$, approximately **2.79898 bits per cue**. The fixed probe sees only the bank, so data processing gives the same lower bound for cue–bank mutual information on this finite panel. This plug-in calculation supplies no population confidence bound. [Archive checks and derivation](evidence/MATH_AUDIT.md#empirical-fano-bound) · [Fano's inequality](https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/b208f091f76052d60eda895dc8d13e97_MIT6_441S16_chapter_5.pdf#page=4)
 
+### Fresh comparison on identical streams
+
+We froze the checkpoint, prior-write-gradient adapter and external ridge decoder. The new panel used 50 pairs. Each pair shared a previously unused history distractor triple and query token, and carried two different cues. The 32 familiar cue IDs occurred three or four times each. The task schedule specified when to answer. The external reader had access only to the committed pre-query bank. All 32-way predictions used the same candidate IDs and tie rule. The four native arms also produced ordinary full-vocabulary winners under the chunk reset. The manifest, scoring rules and success criteria were committed locally before scoring. [Protocol](evidence/matched/PROTOCOL.md) · [Input checks](evidence/matched/inputs-receipt.json)
+
+| Frozen condition | 32-way hits / 100 | Full-vocabulary hits / 100 |
+|---|---:|---:|
+| Native head, own bank | 5 | 2 |
+| Native head, swapped bank | 5 | 2 |
+| Untouched Qwen | 3 | 2 |
+| Six-block mean pooling | 3 | 0 |
+| External packet decoder, own bank | 69 | — |
+| External packet decoder, swapped bank | 1 | — |
+
+The **primary comparison**, native own minus swapped 32-way accuracy, was **0 percentage points**. Swapping changed ten 32-way predictions, all from one wrong cue to another. Both conditions recovered the same five trials, so every observed twin pair had zero net difference in hits. Resampling these pairs gives the degenerate percentile interval [0, 0]. That interval describes the observed pairs and does not establish equivalence on new data.
+
+The external readout met all its **prespecified secondary criteria**. Its own-bank accuracy was **69%** (whole-pair bootstrap 95% interval **60–78%**, uniform chance **3.125%**). Its paired advantage was **68 percentage points** over its swapped-bank control (95% interval **58–77**) and **64 percentage points** over the native own-bank head (95% interval **54–74**). All intervals used the same 100,000 whole-pair bootstrap draws. The swapped bank contained a different cue by design. The comparison demonstrates usable recall through the external decoder for this synthetic task. It does not identify how much writer training contributed, establish a native capability gain, or test ordinary full-context generation. [Predictions and score replay](evidence/matched/RESULTS.md)
+
 ## 5. Compute and relation to existing methods
 
 Each local splice has an address map $D\to P$, a write-value map $D\to D$, a read-query map $D\to D$ and a read-output map $D\to D$. Five splices at $D=2048$, $P=64$ have $5(3D^2+DP)=63{,}569{,}920$ trainable weights. For batch size $B$ and chunk length $T$, dense projection and packet work scales as $O(BT(D^2+PD))$ per splice. This implementation materializes prefix banks of shape $B\times T\times P\times D$. Top-k limits the destinations of a write. Scoring and reads still span the slots. A matched time, memory and throughput benchmark is needed to estimate deployment overhead.
@@ -100,6 +119,6 @@ These comparisons describe design choices. No head-to-head evaluation of these m
 
 ## Study status and provenance
 
-This revision audits archived synthetic predictions. No model was trained or newly evaluated for it. The short streams, single fitted adapter per training rule and shared cue vocabulary limit the conclusions. A human review checkpoint precedes any further cycle. [Review protocol](STUDY_REVIEW.md) · [Evidence replay and scope](evidence/README.md)
+This revision combines the earlier archive audit with one human-approved, inference-only evaluation on fresh synthetic streams. The checkpoint, adapter and external classifier were frozen throughout that pass. Short streams, a fixed cue vocabulary, explicit recall timing and a single fitted readout of each kind limit the findings. A human review checkpoint precedes any further cycle. [Study record](STUDY_REVIEW.md) · [Earlier evidence](evidence/README.md) · [Fresh evidence](evidence/matched/RESULTS.md)
 
 The original paper records James Jackson's account that a remote-viewing session inspired the six-boundary geometry. That account documents the author's design history. The measurements above come from the synthetic experiments. This technical revision and evidence audit were prepared with AI assistance. [Original paper](https://github.com/jacksonjp0311-gif/interior-web-transformer/blob/c98192c45fce11d4e1b6ab2a745c402e52a9e389/WHITEPAPER.md)
