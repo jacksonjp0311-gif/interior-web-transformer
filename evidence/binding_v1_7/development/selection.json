@@ -1,0 +1,364 @@
+{
+  "selected": "projection_only",
+  "tier": "single",
+  "trained_tiers": [
+    "single"
+  ],
+  "gates": {
+    "single": {
+      "status": "FAIL",
+      "progression_scope": "both",
+      "restricted": false,
+      "unrestricted": false,
+      "intact_competent": true,
+      "intact_full_accuracy": 1.0,
+      "intact_rows": [
+        {
+          "context_id": 0,
+          "assignment": 0,
+          "fact": 0,
+          "target": 19403,
+          "winner": 19403
+        },
+        {
+          "context_id": 0,
+          "assignment": 1,
+          "fact": 0,
+          "target": 24051,
+          "winner": 24051
+        },
+        {
+          "context_id": 2,
+          "assignment": 0,
+          "fact": 0,
+          "target": 31054,
+          "winner": 31054
+        },
+        {
+          "context_id": 2,
+          "assignment": 1,
+          "fact": 0,
+          "target": 6414,
+          "winner": 6414
+        },
+        {
+          "context_id": 1,
+          "assignment": 0,
+          "fact": 0,
+          "target": 52263,
+          "winner": 52263
+        },
+        {
+          "context_id": 1,
+          "assignment": 1,
+          "fact": 0,
+          "target": 39514,
+          "winner": 39514
+        },
+        {
+          "context_id": 3,
+          "assignment": 0,
+          "fact": 0,
+          "target": 69862,
+          "winner": 69862
+        },
+        {
+          "context_id": 3,
+          "assignment": 1,
+          "fact": 0,
+          "target": 6655,
+          "winner": 6655
+        }
+      ],
+      "selected": "projection_only",
+      "metrics": {
+        "historical": {
+          "ce": 12.249029321570491,
+          "hinge": 1.000398725271225,
+          "margin": -0.0001993626356124878,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "novelty": {
+          "ce": 12.321518051117103,
+          "hinge": 1.0080745816230774,
+          "margin": -0.004037290811538696,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "plain": {
+          "ce": 16.198678150127932,
+          "hinge": 0.9981431216001511,
+          "margin": 0.000928439199924469,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "delta": {
+          "ce": 12.304556724824419,
+          "hinge": 1.0007146000862122,
+          "margin": -0.0003573000431060791,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "projection_only": {
+          "ce": 12.249009181228192,
+          "hinge": 1.0003951787948608,
+          "margin": -0.00019758939743041992,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "writer_only": {
+          "ce": 12.315884959713985,
+          "hinge": 1.0313454866409302,
+          "margin": -0.015672743320465088,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        },
+        "combined": {
+          "ce": 12.314961894600438,
+          "hinge": 1.032558023929596,
+          "margin": -0.016279011964797974,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        }
+      },
+      "endpoints": {
+        "0/immediate": {
+          "ce": 12.249009181228192,
+          "hinge": 1.0003951787948608,
+          "margin": -0.00019758939743041992,
+          "candidate": 0.0,
+          "full": 0.0,
+          "swapped_candidate": 0.0,
+          "swapped_full": 0.0
+        }
+      },
+      "remaining_seconds": 1137.1410000000615
+    },
+    "crossed": {
+      "status": "BLOCKED",
+      "reason": "previous_gate"
+    },
+    "delays": {
+      "status": "BLOCKED",
+      "reason": "previous_gate"
+    }
+  },
+  "seed": 170713,
+  "intact_development_qualified": {
+    "single": true,
+    "crossed": false
+  },
+  "intact_development_controls": {
+    "single": [
+      {
+        "context_id": 0,
+        "assignment": 0,
+        "fact": 0,
+        "target": 19403,
+        "winner": 19403
+      },
+      {
+        "context_id": 0,
+        "assignment": 1,
+        "fact": 0,
+        "target": 24051,
+        "winner": 24051
+      },
+      {
+        "context_id": 2,
+        "assignment": 0,
+        "fact": 0,
+        "target": 31054,
+        "winner": 31054
+      },
+      {
+        "context_id": 2,
+        "assignment": 1,
+        "fact": 0,
+        "target": 6414,
+        "winner": 6414
+      },
+      {
+        "context_id": 1,
+        "assignment": 0,
+        "fact": 0,
+        "target": 52263,
+        "winner": 52263
+      },
+      {
+        "context_id": 1,
+        "assignment": 1,
+        "fact": 0,
+        "target": 39514,
+        "winner": 39514
+      },
+      {
+        "context_id": 3,
+        "assignment": 0,
+        "fact": 0,
+        "target": 69862,
+        "winner": 69862
+      },
+      {
+        "context_id": 3,
+        "assignment": 1,
+        "fact": 0,
+        "target": 6655,
+        "winner": 6655
+      }
+    ],
+    "crossed": [
+      {
+        "context_id": 0,
+        "assignment": 0,
+        "fact": 0,
+        "target": 19403,
+        "winner": 24051
+      },
+      {
+        "context_id": 0,
+        "assignment": 0,
+        "fact": 1,
+        "target": 24051,
+        "winner": 19403
+      },
+      {
+        "context_id": 0,
+        "assignment": 1,
+        "fact": 0,
+        "target": 24051,
+        "winner": 19403
+      },
+      {
+        "context_id": 0,
+        "assignment": 1,
+        "fact": 1,
+        "target": 19403,
+        "winner": 24051
+      },
+      {
+        "context_id": 2,
+        "assignment": 0,
+        "fact": 0,
+        "target": 31054,
+        "winner": 6414
+      },
+      {
+        "context_id": 2,
+        "assignment": 0,
+        "fact": 1,
+        "target": 6414,
+        "winner": 6414
+      },
+      {
+        "context_id": 2,
+        "assignment": 1,
+        "fact": 0,
+        "target": 6414,
+        "winner": 6414
+      },
+      {
+        "context_id": 2,
+        "assignment": 1,
+        "fact": 1,
+        "target": 31054,
+        "winner": 6414
+      },
+      {
+        "context_id": 1,
+        "assignment": 0,
+        "fact": 0,
+        "target": 52263,
+        "winner": 39514
+      },
+      {
+        "context_id": 1,
+        "assignment": 0,
+        "fact": 1,
+        "target": 39514,
+        "winner": 52263
+      },
+      {
+        "context_id": 1,
+        "assignment": 1,
+        "fact": 0,
+        "target": 39514,
+        "winner": 52263
+      },
+      {
+        "context_id": 1,
+        "assignment": 1,
+        "fact": 1,
+        "target": 52263,
+        "winner": 39514
+      },
+      {
+        "context_id": 3,
+        "assignment": 0,
+        "fact": 0,
+        "target": 69862,
+        "winner": 6655
+      },
+      {
+        "context_id": 3,
+        "assignment": 0,
+        "fact": 1,
+        "target": 6655,
+        "winner": 69862
+      },
+      {
+        "context_id": 3,
+        "assignment": 1,
+        "fact": 0,
+        "target": 6655,
+        "winner": 69862
+      },
+      {
+        "context_id": 3,
+        "assignment": 1,
+        "fact": 1,
+        "target": 69862,
+        "winner": 6655
+      }
+    ]
+  },
+  "selected_sha256": "bf8676a09411a93fe65caa07da46f6649127b9f278f173bc5f672e718d671284",
+  "candidate_sha256": {
+    "historical": "1b2c8837620f260c2d5c33fcbba1dfe5eb95a0b3f9d25edc0609142cd276eefe",
+    "novelty": "8c55dcfacbe6b9d89c1cef96974b1875ac86dd3874c0640ac4268ff1a3863b03",
+    "plain": "523714c1cf7c4d88962c7d859085a8a36162decc429c4cebc92b1bdb654a91d9",
+    "delta": "ed1f89764bc25fdf45654e48ec3275ccb18151c037a591d7d190661fdaab189f",
+    "projection_only": "bf8676a09411a93fe65caa07da46f6649127b9f278f173bc5f672e718d671284",
+    "writer_only": "d89133809e3ab96470fd0a69bf2cc76a527e16946c3294c849f1ee2a8109b545",
+    "combined": "022df9f5ed25c04b3ace680ff939b97e1a80f4a0cd5ab6454f85793563f956fc"
+  },
+  "selection_metric": "lowest mean own native full-vocabulary CE; ties in baseline-first declared order",
+  "tie_order": [
+    "historical",
+    "novelty",
+    "plain",
+    "delta",
+    "projection_only",
+    "writer_only",
+    "combined"
+  ],
+  "training_sha256": "73204fd3912b8f265ffe0827e7b31207d074a4825decf23c1ef6eb889b430f46",
+  "dev_sha256": "581ffb163d0ba3def58bdd7e436f006ad318d0a059d9f8d9910735c6042e09ef",
+  "language_sha256": "5dc9f244b1e23e0393dfdcfbaf237f938abe3b9933161f2736870b1e931d35d3",
+  "seconds": 282.85899999993853
+}
