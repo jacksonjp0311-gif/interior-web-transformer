@@ -1,0 +1,21 @@
+{
+  "selected": "identity",
+  "trials": 24,
+  "cells": 7,
+  "native_rows": 2688,
+  "control_rows": 336,
+  "geometry_rows": 336,
+  "acquisition_model": "original",
+  "final_position_check": {
+    "max_logit_abs_difference": 0.0,
+    "tolerance": 0.001,
+    "exact_winner": true
+  },
+  "selected_aliases_original": false,
+  "query_context": "fresh_singleton_no_cache",
+  "frozen_before_second_anchor": "after_first_fact",
+  "frozen_after_both_anchor": "ordinary_d0",
+  "recurrence_atol": 2e-06,
+  "language_rows": 24,
+  "seconds": 1577.3526949998923
+}

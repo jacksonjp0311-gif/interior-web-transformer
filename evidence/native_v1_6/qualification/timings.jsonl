@@ -1,0 +1,9 @@
+{"phase": "qualification", "seconds": 24.109598399838433, "stage": "verified_assets"}
+{"condition": "immediate", "delay": 0, "seconds": 485.495, "stage": "closed_loop_cell"}
+{"condition": "competing", "delay": 2, "seconds": 578.317, "stage": "closed_loop_cell"}
+{"condition": "unrelated", "delay": 2, "seconds": 695.214, "stage": "closed_loop_cell"}
+{"condition": "competing", "delay": 8, "seconds": 908.569, "stage": "closed_loop_cell"}
+{"condition": "unrelated", "delay": 8, "seconds": 1016.687, "stage": "closed_loop_cell"}
+{"condition": "competing", "delay": 32, "seconds": 1465.654, "stage": "closed_loop_cell"}
+{"condition": "unrelated", "delay": 32, "seconds": 1577.352, "stage": "closed_loop_cell"}
+{"name": "closed_loop_qualification", "seconds": 1577.3770297002047, "stage": "phase_task", "status": "complete"}

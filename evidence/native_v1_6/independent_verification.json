@@ -1,0 +1,6350 @@
+{
+  "selection": {
+    "name": "identity",
+    "selection_receipt_sha256": "ef442bca9c5325766c1174adca57690db3f4040897023852d1b68ef484c6a173",
+    "native_dev_ce": {
+      "original": 15.437930865813609,
+      "regularized": 15.438479796771489,
+      "identity": 15.227500043451238
+    }
+  },
+  "paired_native": {
+    "stratified_cells": 336,
+    "pooled_cells": 56,
+    "metric_count": 49,
+    "qualified_scope": "32-way and full hits, respectively",
+    "counts": {
+      "A/0/immediate/ordinary/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/0/immediate/ordinary/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/0/immediate/ordinary/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/0/immediate/ordinary/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/0/immediate/gated/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/0/immediate/gated/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/0/immediate/gated/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/0/immediate/gated/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/0/immediate/frozen_before_second/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/0/immediate/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/0/immediate/frozen_before_second/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/0/immediate/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/0/immediate/frozen_after_both/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/0/immediate/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/0/immediate/frozen_after_both/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/0/immediate/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/competing/ordinary/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/competing/ordinary/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/competing/ordinary/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/competing/ordinary/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/competing/gated/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/competing/gated/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/competing/gated/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/competing/gated/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/competing/frozen_before_second/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/competing/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/competing/frozen_before_second/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/competing/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/competing/frozen_after_both/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/competing/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/competing/frozen_after_both/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/competing/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/unrelated/ordinary/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/unrelated/ordinary/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/unrelated/ordinary/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/unrelated/ordinary/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/unrelated/gated/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/unrelated/gated/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/unrelated/gated/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/unrelated/gated/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/unrelated/frozen_before_second/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/unrelated/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/unrelated/frozen_before_second/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/unrelated/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/unrelated/frozen_after_both/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/2/unrelated/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/unrelated/frozen_after_both/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/2/unrelated/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/competing/ordinary/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/competing/ordinary/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/competing/ordinary/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/competing/ordinary/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/competing/gated/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/competing/gated/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/competing/gated/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/competing/gated/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/competing/frozen_before_second/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/competing/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/competing/frozen_before_second/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/competing/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/competing/frozen_after_both/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/competing/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/competing/frozen_after_both/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/competing/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/unrelated/ordinary/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/unrelated/ordinary/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/unrelated/ordinary/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/unrelated/ordinary/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/unrelated/gated/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/unrelated/gated/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/unrelated/gated/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/unrelated/gated/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/unrelated/frozen_before_second/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/unrelated/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/unrelated/frozen_before_second/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/unrelated/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/unrelated/frozen_after_both/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/8/unrelated/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/unrelated/frozen_after_both/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/8/unrelated/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/competing/ordinary/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/competing/ordinary/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/competing/ordinary/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/competing/ordinary/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/competing/gated/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/competing/gated/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/competing/gated/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/competing/gated/selected": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/competing/frozen_before_second/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/competing/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/competing/frozen_before_second/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/competing/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/competing/frozen_after_both/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/competing/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/competing/frozen_after_both/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/competing/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/unrelated/ordinary/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/unrelated/ordinary/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/unrelated/ordinary/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/unrelated/ordinary/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/unrelated/gated/original": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/unrelated/gated/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/unrelated/gated/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/unrelated/gated/selected": {
+        "all": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/unrelated/frozen_before_second/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/unrelated/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/unrelated/frozen_before_second/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/unrelated/frozen_before_second/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/unrelated/frozen_after_both/original": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "A/32/unrelated/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            0,
+            0
+          ],
+          "swapped": [
+            0,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/unrelated/frozen_after_both/original": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      },
+      "B/32/unrelated/frozen_after_both/selected": {
+        "all": {
+          "own": [
+            2,
+            0
+          ],
+          "swapped": [
+            2,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact0": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        },
+        "fact1": {
+          "own": [
+            1,
+            0
+          ],
+          "swapped": [
+            1,
+            0
+          ],
+          "zero": [
+            0,
+            0
+          ],
+          "reset": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "qualification_context": {
+    "rows": 336,
+    "intact_lanes": 96
+  },
+  "language_excess_intervals": {
+    "intact": [
+      0.056947946548461914,
+      0.025862592458724975,
+      0.08905720710754395
+    ],
+    "reset": [
+      -0.004536747932434082,
+      -0.02926790714263916,
+      0.016778111457824707
+    ],
+    "carried": [
+      0.007991671562194824,
+      -0.03440093994140625,
+      0.04464256763458252
+    ]
+  },
+  "isolated_retention": {
+    "rows": 56,
+    "maxima": {
+      "closure_max_abs": 1.0826624929904938e-08,
+      "bound_excess": 0.0,
+      "common_contraction_abs": 7.297653545346172e-08
+    }
+  },
+  "closed_loop_retention": {
+    "rows": 336,
+    "maxima": {
+      "closure_max_abs": 1.3737007975578308e-08,
+      "bound_excess": 0.0
+    }
+  },
+  "decisions": {
+    "decision": "HOLD",
+    "votes": {
+      "A/native/0/immediate": false,
+      "A/native/32/unrelated": false,
+      "A/native/32/competing": false,
+      "A/read_repair": false,
+      "A/retention/unrelated": false,
+      "A/retention/competing": false,
+      "B/native/0/immediate": false,
+      "B/native/32/unrelated": false,
+      "B/native/32/competing": false,
+      "B/read_repair": false,
+      "B/retention/unrelated": false,
+      "B/retention/competing": false,
+      "language/intact": true,
+      "language/reset": true,
+      "integrity/geometry": true,
+      "integrity/selection": true,
+      "integrity/completeness": true
+    }
+  },
+  "limits": "Full vocabulary argmax and partition are stored scalars. Candidate scores, margins and conditional NLL replay directly. Full tensors and private candidate weights require local replay."
+}

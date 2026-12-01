@@ -1,0 +1,130 @@
+{
+  "archive_sha256": {
+    "geometry_predictions.jsonl": "7bf62fb88a1d6a81e8cb6d772b3e76603171950bd5b56c4471a1304708cb9dbd",
+    "phase_a.json": "261fde3a35fdf46895c94fee698b7f5be1b1ce4faeaca47b9134474f236b85c1"
+  },
+  "prior_hashes": 8,
+  "fresh_lanes": 64,
+  "identical_reference_reader_receipts": 10,
+  "paired_statistic_groups": 138,
+  "rank_and_condition": {
+    "familiar": {
+      "restricted_rank": 31,
+      "sigma_min": 0.514512396038186,
+      "sigma_max": 3.9113703721194253,
+      "restricted_condition": 7.602091615746284,
+      "mean_relative_inverse_error": 0.0745087091619939,
+      "max_relative_inverse_error": 0.11333465866714057,
+      "mix_inverse_top1_id_agreements": 32
+    },
+    "unseen": {
+      "restricted_rank": 31,
+      "sigma_min": 0.5207935965296683,
+      "sigma_max": 2.9021150680348224,
+      "restricted_condition": 5.572486081574731,
+      "mean_relative_inverse_error": 0.07589006812937735,
+      "max_relative_inverse_error": 0.12337465306619488,
+      "mix_inverse_top1_id_agreements": 32
+    }
+  },
+  "fresh_reproduction": {
+    "familiar": {
+      "native_hits_candidate_full": {
+        "native/own": [
+          1,
+          0
+        ],
+        "native/swapped": [
+          1,
+          0
+        ],
+        "native/zero": [
+          1,
+          0
+        ],
+        "intact": [
+          28,
+          26
+        ]
+      },
+      "maximum_native_score_difference": 0.0,
+      "reader_hits": {
+        "first": [
+          30.0,
+          24.0
+        ],
+        "pre": [
+          32.0,
+          28.0
+        ],
+        "post": [
+          32.0,
+          28.0
+        ],
+        "mix": [
+          32.0,
+          25.0
+        ],
+        "projected": [
+          17.0,
+          6.0
+        ],
+        "inverse": [
+          32.0,
+          25.0
+        ]
+      }
+    },
+    "unseen": {
+      "native_hits_candidate_full": {
+        "native/own": [
+          1,
+          0
+        ],
+        "native/swapped": [
+          1,
+          0
+        ],
+        "native/zero": [
+          1,
+          0
+        ],
+        "intact": [
+          29,
+          3
+        ]
+      },
+      "maximum_native_score_difference": 0.0,
+      "reader_hits": {
+        "first": [
+          32.0,
+          32.0
+        ],
+        "pre": [
+          32.0,
+          31.0
+        ],
+        "post": [
+          32.0,
+          31.0
+        ],
+        "mix": [
+          32.0,
+          31.0
+        ],
+        "projected": [
+          21.0,
+          6.0
+        ],
+        "inverse": [
+          32.0,
+          31.0
+        ]
+      }
+    }
+  },
+  "maximum_conventional_stage_score_difference": 8.43769498715119e-15,
+  "maximum_decomposition_scalar_difference": 0.0,
+  "passes_tolerance": true,
+  "limits": "Raw candidate scores, historical reference hashes, spectrum/Gram identities and reported measurements can be audited. Saved spectra cannot independently rederive the private frozen map or its singular vectors."
+}
