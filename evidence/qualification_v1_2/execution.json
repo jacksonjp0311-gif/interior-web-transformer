@@ -1,0 +1,8 @@
+{
+  "panel_sha256": "2bb754d0ff75598fd9c5ce10319b4de52ac965e0afd644b58be2764eaed05cf8",
+  "suites": {
+    "writer": "complete",
+    "capacity": "complete",
+    "utility": "complete"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "scorer_exit": 0,
+  "completed_rows": {
+    "mqar_predictions.jsonl": 96,
+    "positive_predictions.jsonl": 64,
+    "utility_predictions.jsonl": 16,
+    "writer_predictions.jsonl": 128
+  },
+  "wall_seconds": 1391.375,
+  "sampled_worker_cpu_seconds": 7910.984,
+  "peak_process_working_set_bytes": 20408373248,
+  "log_and_prediction_bytes": 679327,
+  "compute_affinity_logical_cpus": 8,
+  "torch_threads": 8,
+  "interop_threads": 1,
+  "poll_seconds": 0.25,
+  "limits": {
+    "seconds": 1800,
+    "working_set_bytes": 51539607552,
+    "new_output_bytes": 1073741824
+  }
+}
