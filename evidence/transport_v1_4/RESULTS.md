@@ -59,6 +59,8 @@ The single guarded CPU run took **735.859 seconds** with eight eligible logical 
 
 Of 101 recorded decisions, **22 passed, 67 failed and 12 dependent claims were blocked**. A separate verifier reconstructed 3,063 means and their paired intervals, 540 fidelity estimates, 72 shuffled-search summaries and all 101 decisions. The original copy-grammar result and earlier negative transfer, native-recall, capacity and utility findings remain part of the evidence. The archive contains synthetic predictions, checksums and code. Reproducing full activations requires the pinned local files. [Hashes](archive_sha256.json) · [Replay commands](REPLAY.md) · [v1.3.0 results](../first_writer_v1_3/RESULTS.md)
 
+A clean checkout passed 104 fixture and archive tests, including 25 for v1.4. The sealed panel and numerical summary reproduced byte for byte. The summary SHA-256 is `25e8392fe2b060b8fc06f9cb7ae38f9a5ff438a5dfb797299f3d67448a4ec0fa`. All nine archive checksums matched, as did the regenerated figure. The release check verified the 14 preregistered files, 121 inherited repository files outside the three amended top-level documents, and 48 earlier local archive files. The historical v1.2 and v1.3 decision tables also reproduced. These checks ran from saved observations and fixtures.
+
 ```sh
 python -B evidence/transport_v1_4/verify_archive.py
 ```
