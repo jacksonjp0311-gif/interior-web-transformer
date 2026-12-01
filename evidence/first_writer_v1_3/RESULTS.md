@@ -39,4 +39,6 @@ The independent verifier reproduced **1,440 means, 2,880 paired interval endpoin
 python -B evidence/first_writer_v1_3/verify_archive.py
 ```
 
+A clean checkout of results commit `d0301be01b7dc916d24085582f226bca106fbb94` passed **79 tests** across this diagnostic (23), v1.2 qualification (21), v1.1 components (17), v1.0 analysis (6) and the archived mathematics (12). It regenerated both the inputs and the statistical summary byte for byte. The summary SHA-256 is `924561edabfa7e7db87c7457282030b0a543bd81f846da23313450656b0100ff`. All nine archive digests matched, and the v1.2 verifier independently reproduced its original 113 decisions.
+
 **Human review checkpoint.** A next diagnostic worth reviewing would track the known first-write value direction and the contributions of subsequent writes separately through the remaining four boundaries, then compare those contributions with the final native read on fresh contexts. It would need a separate preregistration. This cycle ended after the single frozen-model pass.
