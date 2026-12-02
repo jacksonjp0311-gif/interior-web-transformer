@@ -1,0 +1,20 @@
+{
+  "status": "SELECTED",
+  "raw_sha256": "b9c71496710db6e1e8dca1c267f2440bdf2d6e7593412f559dabcbdac3ece04d",
+  "step": 112,
+  "independent_selection": {
+    "writer": "ridge62",
+    "readout": "corrected",
+    "order": 7,
+    "language_pass": true,
+    "dev_performance_pass": false,
+    "minimum_cell_accuracy": 0.34375,
+    "mean_cell_accuracy": 0.3880208333333333,
+    "mean_cell_nll": 3.624167460948229
+  },
+  "development_gates_met": false,
+  "native_cells": 144,
+  "factorial_contrasts": 120,
+  "language_rows": 1024,
+  "scope": "Final development selection and matched comparator rows. Monitoring and optimizer receipts have separate scope."
+}

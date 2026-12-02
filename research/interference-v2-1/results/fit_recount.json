@@ -1,0 +1,32 @@
+{
+  "training": {
+    "updates": 1792,
+    "updates_by_model": {
+      "additive64.original.201": 112,
+      "additive64.corrected.201": 112,
+      "additive62.original.201": 112,
+      "additive62.corrected.201": 112,
+      "selective62.original.201": 112,
+      "selective62.corrected.201": 112,
+      "ridge62.original.201": 112,
+      "ridge62.corrected.201": 112,
+      "additive64.original.202": 112,
+      "additive64.corrected.202": 112,
+      "additive62.original.202": 112,
+      "additive62.corrected.202": 112,
+      "selective62.original.202": 112,
+      "selective62.corrected.202": 112,
+      "ridge62.original.202": 112,
+      "ridge62.corrected.202": 112
+    },
+    "observations": 10752,
+    "largest_separate_log_partition_minus_target_vs_native_ce_nats": 0.0001217275857925415
+  },
+  "common_step": 112,
+  "validation_cells": 96,
+  "selected_writer": "ridge62",
+  "selected_readout": "corrected",
+  "validation_observations": 2816,
+  "language_observations": 1024,
+  "status": "reproduced"
+}

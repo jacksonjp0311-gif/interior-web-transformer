@@ -1,0 +1,60 @@
+{
+  "status": "SELECTED",
+  "ready_for_seal": true,
+  "checkpoints": {
+    "201": {
+      "file": "winner.201.pt",
+      "sha256": "d54ac0e7907db4ce237c3fbd7a33deca0ca554318cf565467c9139d03254ed00"
+    },
+    "202": {
+      "file": "winner.202.pt",
+      "sha256": "4c0c53dfad0f64b71fdedb28cc36ad6b2c0a16f571c1f2ec03c46ba9a25382ff"
+    }
+  },
+  "source_checkpoints_sha256": {
+    "201": "a60e7c89a9670749a988a89dd843d38a8515f8028955ba0472d30ead62019050",
+    "202": "c8295ece9631dc66a1d0b4089ec8d43312541cce75d28abe118d0864da079cc2"
+  },
+  "common_step": 112,
+  "attempted_updates": {
+    "additive64.original.201": 112,
+    "additive64.original.202": 112,
+    "additive64.corrected.201": 112,
+    "additive64.corrected.202": 112,
+    "additive62.original.201": 112,
+    "additive62.original.202": 112,
+    "additive62.corrected.201": 112,
+    "additive62.corrected.202": 112,
+    "selective62.original.201": 112,
+    "selective62.original.202": 112,
+    "selective62.corrected.201": 112,
+    "selective62.corrected.202": 112,
+    "ridge62.original.201": 112,
+    "ridge62.original.202": 112,
+    "ridge62.corrected.201": 112,
+    "ridge62.corrected.202": 112
+  },
+  "stopping_rule": "112_step_ceiling",
+  "monitor_checkpoints_completed": 6,
+  "minimum_training_met": true,
+  "selected_writer": "ridge62",
+  "selected_readout": "corrected",
+  "writer": "ridge62",
+  "readout": "corrected",
+  "seeds": [
+    201,
+    202
+  ],
+  "development_gates_met": false,
+  "validation_groups": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "seconds": 1694.8129999999946
+}

@@ -1,0 +1,15 @@
+{
+  "writer": "ridge62",
+  "readout": "corrected",
+  "step": 112,
+  "checkpoints": {
+    "201": {
+      "file": "winner.201.pt",
+      "sha256": "d54ac0e7907db4ce237c3fbd7a33deca0ca554318cf565467c9139d03254ed00"
+    },
+    "202": {
+      "file": "winner.202.pt",
+      "sha256": "4c0c53dfad0f64b71fdedb28cc36ad6b2c0a16f571c1f2ec03c46ba9a25382ff"
+    }
+  }
+}
