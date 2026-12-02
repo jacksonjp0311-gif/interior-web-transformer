@@ -114,6 +114,15 @@ def language_gate(excess_mean):
     return "PASS" if excess_mean <= LANGUAGE_NATS else "FAIL"
 
 
+def with_language(native_status, native_reason, language_status):
+    """The required native and language gates must both pass."""
+    if native_status != "PASS":
+        return native_status, native_reason
+    if language_status != "PASS":
+        return language_status, "language"
+    return native_status, native_reason
+
+
 def campaign_decision(intact_single, wiring_ok, site_reports, bridge_gate):
     """The narrowest unresolved failure, in the order the protocol runs."""
     if intact_single is None:

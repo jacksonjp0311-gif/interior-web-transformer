@@ -1,5 +1,7 @@
 # Interior Web Transformer
 
+**v1.8.1 correction · HOLD.** Independent replay against the named person gives 5/32 unrestricted and 8/32 candidate-restricted intact crossed answers. All five single-position splice interventions failed the registered rule. [Correction](research/correction-v1-8-1/RESULTS.md) · [White paper](WHITEPAPER.md)
+
 This repository contains a parallel PyTorch toy and a review of a separate experiment that added persistent packet memory to a frozen local Qwen decoder. The toy and the local graft use different computation graphs. The paper describes both and identifies which one produced each result. [White paper](WHITEPAPER.md)
 
 **Research package v1.7.0 · HOLD for human review.** Can the model answer a natural single-fact question after its ordinary context resets? Untouched Qwen with the statement in context answered **8/8** correctly in each held-out panel across the full vocabulary. The selected packet interface answered **0/8** in each panel with the correct bank and **0/8** with its donor, even among 32 candidates. Zeroing the bank, resetting it to its initial state or restoring the recipient's first read on the donor path produced the same exact-recall counts. The immediate development gate failed, blocking the selected interface's crossed and delayed native tests. [v1.7 qualification and decision ledger](evidence/binding_v1_7/RESULTS.md) · [Native controls and intervals](evidence/binding_v1_7/NATIVE_RESULTS.md)

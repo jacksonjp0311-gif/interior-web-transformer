@@ -23,6 +23,12 @@ def genuine_reset(ctx):
     return list(ctx["queries"][0])
 
 
+def queried_answer(ctx, form, query_index):
+    """The answers array follows statement order. The query index identifies the person."""
+    history = ctx["form"][form]
+    return history["answers"][history["key_order"].index(query_index)]
+
+
 def crossed(ctx, form, query_index):
     return _cat([*ctx["form"][form]["histories"], ctx["queries"][query_index]])
 

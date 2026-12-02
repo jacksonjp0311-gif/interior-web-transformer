@@ -1,0 +1,69 @@
+{
+  "archive_commit": "b708cb27920f93c6c38b7fcccdb9126a7b50831f",
+  "files": {
+    "panels/dev.json": {
+      "bytes": 38262,
+      "sha256": "4277ff204ec6703fa491cb4054a147a5c8004c7666bea26fc038a8023cae611f"
+    },
+    "panels/panel_sha256.json": {
+      "bytes": 353,
+      "sha256": "222229c7c7cf295bf5512228d65aa42b1d6705de54eb5371a07ce588a2b16f66"
+    },
+    "panels/qualification_A.json": {
+      "bytes": 37272,
+      "sha256": "84e625067234954384807b734b979af0ec30fcd7cbd08bde4725edf44943fbe3"
+    },
+    "panels/qualification_B.json": {
+      "bytes": 37427,
+      "sha256": "2b7fb131ab46a40d80e25e6e47e42eefe0c54ff0464cb149a96a6c61a6635934"
+    },
+    "panels/train.json": {
+      "bytes": 37563,
+      "sha256": "18a4b6c0d71b75c53e82eff68291f665ee33fdec25042ceeb12bbd7eba1a9fec"
+    },
+    "development/causal.jsonl": {
+      "bytes": 13799,
+      "sha256": "7de008b6b679bd0c4b72244b6ee7ddf20641220f2c6209cb378676683339eb9e",
+      "legacy_eol": "LF"
+    },
+    "development/crossed.json": {
+      "bytes": 983,
+      "sha256": "0377fb2e524813bb00cc255bca7998f36dda4221179b34f24a4f7744c765d50a",
+      "legacy_eol": "CRLF"
+    },
+    "development/decision.json": {
+      "bytes": 561,
+      "sha256": "e6c5929caa0e3e7660a5220cb8fc9e2ca4859da733b5b66b91ff637d78947572",
+      "legacy_eol": "CRLF"
+    },
+    "development/packet.jsonl": {
+      "bytes": 98839,
+      "sha256": "72ecc774e2a16c8691a56ca817e582f0a8580e13179e612046c4d755d94a266f",
+      "legacy_eol": "LF"
+    },
+    "development/panel_hashes.json": {
+      "bytes": 357,
+      "sha256": "402e978936e049896d731f7a5db49474463f065f2fcd9d2bd1e4f08247e828b5",
+      "legacy_eol": "CRLF"
+    },
+    "development/predictions.jsonl": {
+      "bytes": 444666,
+      "sha256": "088004549557bf8bc944ff7aa2b102aad31bd1575041828328e8745786fd3978",
+      "legacy_eol": "LF"
+    },
+    "development/probes.json": {
+      "bytes": 74853,
+      "sha256": "e2a6b585f81816c8f11b12b7e05556a4b224f78a812aae286de47d36afe4bff4",
+      "legacy_eol": "CRLF"
+    },
+    "development/replay_gates.json": {
+      "bytes": 4675,
+      "sha256": "7e0f33606a54fc9290fcc438609649f4c2432971bb15a391f45e09331776d2e8",
+      "legacy_eol": "LF"
+    },
+    "development/sha256.json": {
+      "bytes": 1021,
+      "sha256": "28726167addca1559df803d282318f6510dca4208652ca24eede2d71737c5e8a"
+    }
+  }
+}

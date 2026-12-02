@@ -2,7 +2,9 @@
 
 **James Jackson**
 
-December 2026 · Research package v1.8.0 · Technical revision for human review
+December 2026 · Research package v1.8.1 · Technical revision for human review
+
+**v1.8.1 archive correction.** The two-fact scorer indexed answers by statement position in four groups where the question asked about the other person. Replaying the original predictions against the named person changes intact unrestricted recall from 14/32 to **5/32** (95% group interval 3.125–28.125%) and gives **8/32** among 32 candidates (9.375–40.625%). The fixed-order interaction remains −0.821 logits. Correct, donor and zero bank each scored 0/8 with the recipient target held fixed. Including 40 packet calls gives 384 forwards and 4,584 token positions. The independent raw-row recount reproduces the five failed causal sites and the developmental HOLD. The updated worker evaluates a real donor forward in the training loss and requires both language preservation and native accuracy. Those conditional training paths were unexecuted in v1.8. [Correction and raw provenance](research/correction-v1-8-1/RESULTS.md) · [Portable replay](research/correction-v1-8-1/REPLAY.md)
 
 ## Abstract
 

@@ -1,6 +1,6 @@
 """v1.8 development worker. Sealed panels are a separate invocation.
 
-Unit tests do not import this module. It loads the local Qwen checkpoint.
+Model loading is confined to the command entry points. Fixtures use synthetic logits.
 A scored forward runs only after the preregistration commit. An incomplete
 endpoint is BLOCKED. Oracle restorations do not pass a native gate.
 """
@@ -49,7 +49,6 @@ from preregistered import (
     DEV_SECONDS,
     FILENAMES,
     GGML_SHA,
-    LANGUAGE_NATS,
     MIN_DENOM,
     MODEL_SHA256,
     QUALIFYING_SITES,
@@ -160,11 +159,25 @@ def answer_row(logits):
 
 
 class Study:
-    def __init__(self, base, budget):
+    def __init__(self, base, budget, web):
         self.base = base
         self.budget = budget
         self.head = Head(base)
-        self.volume = {"forwards": 0, "prompt_token_positions": 0}
+        self.volume = {"forwards": 0, "prompt_token_positions": 0,
+                       "native_forwards": 0, "packet_forwards": 0}
+        # Native tracing bypasses web.forward. Every graft forward, including
+        # differentiable bridge queries, goes through these hooks.
+        web.register_forward_pre_hook(self.check_graft_budget)
+        web.register_forward_hook(self.count_graft_forward)
+
+    def check_graft_budget(self, _module, _inputs):
+        if not self.budget.allow():
+            raise BudgetStop("The packet worker reached its reserve")
+
+    def count_graft_forward(self, _module, inputs, _output):
+        self.volume["packet_forwards"] += 1
+        self.volume["forwards"] += 1
+        self.volume["prompt_token_positions"] += inputs[0].numel()
 
     def native(self, ids, patch=None, keep=None, full_final=False, full_logits=False):
         if not self.budget.allow():
@@ -181,6 +194,7 @@ class Study:
             )
         self.volume["forwards"] += 1
         self.volume["prompt_token_positions"] += len(ids)
+        self.volume["native_forwards"] += 1
         return logits, sink
 
 
@@ -321,7 +335,7 @@ def run_development(args, dest):
     started = time.monotonic()
     budget = Budget(DEV_SECONDS)
     base, web = load_runtime(args)
-    study = Study(base, budget)
+    study = Study(base, budget, web)
     book = load_split(args.panels, "dev")
     require(book["split"] == "dev" and len(book["contexts"]) == 8, "Development panel shape")
     candidates = book["candidates"]
@@ -378,7 +392,8 @@ def run_development(args, dest):
             crossed_status = run_crossed(study, captures, candidates, predictions, dest)
         memory = [r for r in reports if r.get("memory_site")]
         if sweep_complete and memory and budget.allow():
-            bridge_gate = run_bridge(study, web, memory[0]["site"], captures, candidates, dest, predictions)
+            bridge_gate = run_bridge(study, web, memory[0]["site"], captures, candidates,
+                                     dest, predictions, load_split(args.panels, "train"))
         elif not sweep_complete:
             decision = {
                 "status": "BLOCKED",
@@ -503,8 +518,7 @@ def run_packet(study, web, captures, candidates, frozen, dest, predictions):
                 _logits, bank, wrote = packet_forward(web, history, None, True)
                 query = ctx["queries"][0]
                 logits, _next, read = packet_forward(web, query, bank, False)
-                true_id = ctx["form"][tag]["answers"][0]
-                foil = ctx["values"][1] if tag == "single" else ctx["values"][0]
+                true_id, foil = item["primary"]["true"], item["primary"]["foil"]
                 scored = decide.score_logits(logits[0], true_id, foil, candidates)
                 transmission = transmit(read, wrote, frozen, study, ctx["values"][0], ctx["values"][1], 1.0 if tag == "single" else -1.0)
                 append_jsonl(handle, {"group": ctx["context_id"], "arm": arm, "prediction": slim(scored), "transmission": transmission})
@@ -579,7 +593,7 @@ def run_crossed(study, captures, candidates, predictions, dest):
                     if not study.budget.allow():
                         raise BudgetStop("Crossed intact stopped for the reserve")
                     ids = sequences.crossed(ctx, form, query_index)
-                    true_id = ctx["form"][form]["answers"][query_index]
+                    true_id = sequences.queried_answer(ctx, form, query_index)
                     foil = ctx["values"][0] if true_id == ctx["values"][1] else ctx["values"][1]
                     scored, _row, _sink, _full = score_forward(study, ids, true_id, foil, candidates)
                     if int(true_id) == int(ctx["values"][0]):
@@ -606,13 +620,27 @@ def run_crossed(study, captures, candidates, predictions, dest):
     return payload["status"]
 
 
-def run_bridge(study, web, site, captures, candidates, dest, predictions):
+def training_examples(study, book):
+    """Only cache the next-token teacher logits from the registered training split."""
+    require(book["split"] == "train", "Bridge optimizer requires the training split")
+    examples = []
+    for ctx in book["contexts"]:
+        true_id, foil = ctx["values"][:2]
+        ids = sequences.intact_single(ctx)
+        logits, _ = study.native(ids)
+        examples.append({"ctx": ctx, "primary": {"true": true_id, "foil": foil,
+                                                 "logits": answer_row(logits).detach()}})
+    return examples
+
+
+def run_bridge(study, web, site, captures, candidates, dest, predictions, train_book):
     layer = int(site.split(".")[0][1:])
     splice_index = SPLICE_LAYERS.index(layer)
-    language = json.loads(LANGUAGE_PATH.read_text(encoding="utf-8"))["language"][:4]
-    examples = []
-    for item in captures:
-        examples.append(item)
+    corpus = json.loads(LANGUAGE_PATH.read_text(encoding="utf-8"))["language"]
+    language, train_language = corpus[:4], corpus[4:8]
+    require(len(language) == len(train_language) == 4, "Missing development or training language prompts")
+    require(set(candidates).isdisjoint(train_book["candidates"]), "Bridge training and development overlap")
+    examples = training_examples(study, train_book)
     arms = {}
     modules = {}
     for arm in ("original", "read", "writer", "joint"):
@@ -620,8 +648,15 @@ def run_bridge(study, web, site, captures, candidates, dest, predictions):
         best_module = None
         lambdas = (0.0,) if arm == "original" else BRIDGE_LAMBDAS
         for lam in lambdas:
-            module, losses = fit_arm(study, web, arm, splice_index, examples, language, candidates, lam)
-            record = {"arm": arm, "lambda": lam, "losses": losses, "final": losses[-1] if losses else None}
+            module, losses = fit_arm(study, web, arm, splice_index, examples,
+                                     train_language, train_book["candidates"], lam)
+            # Rank the *fitted* candidates on the same development objective,
+            # including the original arm. Candidate-specific training weights
+            # cannot make one validation loss artificially cheaper.
+            with torch.no_grad():
+                validation = bridge_objective(study, web, module, arm, splice_index, captures,
+                                              language, candidates, BRIDGE_LAMBDAS[0])
+            record = {"arm": arm, "lambda": lam, "losses": losses, "final": float(validation)}
             if best is None or record["final"] < best["final"]:
                 best = record
                 best_module = module
@@ -631,7 +666,7 @@ def run_bridge(study, web, site, captures, candidates, dest, predictions):
             torch.save({"arm": arm, "site": site, "lambda": best["lambda"], "state": best_module.state_dict()}, dest / f"bridge_{arm}.pt")
     chosen = min(arms, key=lambda name: arms[name]["final"])
     gate, detail = score_bridge(
-        study, web, chosen, modules[chosen], splice_index, arms[chosen], examples, language, candidates, predictions,
+        study, web, chosen, modules[chosen], splice_index, arms[chosen], captures, language, candidates, predictions,
     )
     dump_json(dest / "bridge.json", {"arms": {k: {kk: vv for kk, vv in v.items() if kk != "state"} for k, v in arms.items()}, "selected_arm": chosen, "gate": gate, "detail": detail})
     return gate
@@ -664,15 +699,18 @@ def bridge_objective(study, web, module, arm, splice_index, examples, language, 
     language_excess = language_term(study, web, module, arm, splice_index, language)
     total = None
     for item in examples:
-        logits = bridge_forward(web, module, arm, splice_index, item)
+        logits = bridge_forward(web, module, arm, splice_index, item, "single")
+        donor_logits = bridge_forward(web, module, arm, splice_index, item, "single_donor")
         log_packet = torch.log_softmax(logits.float().reshape(-1), dim=0)
         teacher = torch.log_softmax(item["primary"]["logits"].float().reshape(-1), dim=0).detach()
         true_id = item["primary"]["true"]
         foil_id = item["primary"]["foil"]
         flat = logits.reshape(-1)
         margin_correct = flat[true_id] - flat[foil_id]
+        donor = donor_logits.reshape(-1)
+        margin_swapped = donor[true_id] - donor[foil_id]
         part = decide_objective(
-            log_packet, true_id, teacher, margin_correct, -margin_correct, language_excess, lam,
+            log_packet, true_id, teacher, margin_correct, margin_swapped, language_excess, lam,
         )
         total = part if total is None else total + part
     return total / len(examples)
@@ -708,8 +746,8 @@ def language_student(study, web, module, arm, splice_index, row):
         return logits[0]
     with torch.inference_mode():
         _logits, bank, wrote = packet_obs.observe(web, torch.tensor([list(map(int, ids))], dtype=torch.long), None, True)
-    summary = wrote[splice_index + 1]["input"][:1] if arm in ("writer", "joint") else None
-    return query_with_bridge(web, module, arm, splice_index, ids, bank, summary)
+    summary = wrote[splice_index + 1]["input"][:1].clone() if arm in ("writer", "joint") else None
+    return query_with_bridge(web, module, arm, splice_index, ids, bank.clone(), summary)
 
 
 def query_with_bridge(web, module, arm, splice_index, ids, bank, summary):
@@ -745,17 +783,17 @@ def query_with_bridge(web, module, arm, splice_index, ids, bank, summary):
         web.packet_state = saved
 
 
-def bridge_forward(web, module, arm, splice_index, item):
+def bridge_forward(web, module, arm, splice_index, item, form):
     ctx = item["ctx"]
-    history = ctx["form"]["single"]["histories"][0]
+    history = ctx["form"][form]["histories"][0]
     with torch.inference_mode():
         _logits, bank, wrote = packet_obs.observe(
             web, torch.tensor([history], dtype=torch.long), None, True,
         )
     summary = None
     if arm in ("writer", "joint") and module is not None:
-        summary = wrote[splice_index + 1]["input"][:1]
-    return query_with_bridge(web, module, arm, splice_index, ctx["queries"][0], bank, summary)
+        summary = wrote[splice_index + 1]["input"][:1].clone()
+    return query_with_bridge(web, module, arm, splice_index, ctx["queries"][0], bank.clone(), summary)
 
 
 def score_bridge(study, web, arm, module, splice_index, chosen, examples, language, candidates, predictions):
@@ -772,7 +810,9 @@ def score_bridge(study, web, arm, module, splice_index, chosen, examples, langua
         margins.append(own["margin"])
         swapped_hits.append(int(own["unrestricted_hit"]) - int(swapped["unrestricted_hit"]))
         zero_hits.append(int(own["unrestricted_hit"]) - int(zero["unrestricted_hit"]))
-        append_jsonl(predictions, {"stage": "bridge", "arm": arm, "group": ctx["context_id"], **slim(own)})
+        for bank_name, result in (("own", own), ("swapped", swapped), ("zero", zero)):
+            append_jsonl(predictions, {"stage": "bridge", "arm": arm, "bank": bank_name,
+                                      "group": ctx["context_id"], **slim(result)})
     margin_ci = interval(margins)
     swapped_ci = interval(swapped_hits)
     zero_ci = interval(zero_hits)
@@ -783,10 +823,8 @@ def score_bridge(study, web, arm, module, splice_index, chosen, examples, langua
     with torch.inference_mode():
         excess = float(language_term(study, web, module, arm, splice_index, language))
     language_status = gates.language_gate(excess)
-    if excess > LANGUAGE_NATS:
-        language_status = "FAIL"
-    passed = status == "PASS" and language_status == "PASS"
-    return ("PASS" if passed else status), {
+    gate, reason = gates.with_language(status, reason, language_status)
+    return gate, {
         "reason": reason,
         "language": language_status,
         "language_excess": excess,
@@ -813,8 +851,7 @@ def bridge_eval_arm(web, module, arm, splice_index, item, which, candidates):
         if module is not None and arm in ("writer", "joint"):
             summary = wrote[splice_index + 1]["input"][:1]
         ids = ctx["queries"][0]
-        true_id = ctx["form"][tag]["answers"][0]
-        foil = ctx["values"][1] if tag == "single" else ctx["values"][0]
+        true_id, foil = item["primary"]["true"], item["primary"]["foil"]
     with torch.inference_mode():
         if module is None or arm == "original":
             logits, _carried, _read = packet_obs.observe(web, torch.tensor([ids], dtype=torch.long), bank, False)
@@ -831,7 +868,7 @@ def run_seal(args, decision):
     arm = info["selected_arm"]
     budget = Budget(SEAL_SECONDS)
     base, web = load_runtime(args)
-    study = Study(base, budget)
+    study = Study(base, budget, web)
     module = None
     splice_index = None
     if arm != "original":
@@ -854,14 +891,12 @@ def run_seal(args, decision):
                 dump_json(args.dest / "decision.json", payload)
                 print(json.dumps(payload["status"]), flush=True)
                 return
-        if study.budget.allow():
-            immediate = {split: panels[split]["unrestricted"] for split in ("A", "B")}
-            panels["delay"] = seal_delays(study, web, module, arm, splice_index, args.panels, predictions, immediate)
-        else:
-            panels["delay"] = "BLOCKED"
-        payload = {"status": "HOLD", "failure": None, "panels": panels, "oracle_is_memory": False}
-        # A completed sealed run still stops for human review. It does not merge.
-        payload["status"] = "REVIEW"
+        # The historical protocol has no sealed crossed packet gate. Passing
+        # both single-fact panels cannot license delay or retention scoring.
+        panels["crossed"] = "BLOCKED"
+        panels["delay"] = "BLOCKED"
+        payload = {"status": "HOLD", "failure": "sealed_crossed_not_qualified",
+                   "panels": panels, "oracle_is_memory": False}
         dump_json(args.dest / "decision.json", payload)
     except BudgetStop:
         dump_json(args.dest / "decision.json", {"status": "BLOCKED", "failure": "seal_budget", "panels": panels})
@@ -896,7 +931,9 @@ def seal_panel(study, web, module, arm, splice_index, book, language, prediction
         margins.append(own["margin"])
         swapped.append(int(own["unrestricted_hit"]) - int(other["unrestricted_hit"]))
         zero.append(int(own["unrestricted_hit"]) - int(absent["unrestricted_hit"]))
-        append_jsonl(predictions, {"stage": "seal", "split": book["split"], "group": ctx["context_id"], **slim(own)})
+        for bank_name, result in (("own", own), ("swapped", other), ("zero", absent)):
+            append_jsonl(predictions, {"stage": "seal", "split": book["split"], "bank": bank_name,
+                                      "group": ctx["context_id"], **slim(result)})
     intact_rate_value = intact_rate(intact_hits)
     margin_ci = interval(margins)
     status, reason = gates.native_memory_gate(
@@ -906,7 +943,7 @@ def seal_panel(study, web, module, arm, splice_index, book, language, prediction
     with torch.inference_mode():
         excess = float(language_term(study, web, module, arm, splice_index if splice_index is not None else 0, language))
     language_status = gates.language_gate(excess)
-    gate = "PASS" if status == "PASS" and language_status == "PASS" else status
+    gate, reason = gates.with_language(status, reason, language_status)
     return {
         "gate": gate,
         "reason": reason,
