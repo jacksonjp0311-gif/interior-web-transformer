@@ -1,5 +1,9 @@
 # Study review checkpoint
 
+## v2.0 human review
+
+The two supervised stages finished and the independent scorer reproduced the **PARTIAL** decision from all 36 held-out numerical cells. Immediate bank-dependent unrestricted recall passed the initial criterion in both panels and seeds. The earliest unmet requirement was 80% unrestricted recall immediately after storage. The 32-chunk retention requirement also failed. The supplementary training audit reports every discrepancy in reconstruction of native cross-entropy. Development and qualification are closed. A new comparison would require human review and fresh data. [Decision and open questions](research/associative-v2/RESULTS.md) · [Training audit](research/associative-v2/TRAINING_RECONCILIATION.md)
+
 ## Earlier archive audit
 
 The workstation process and queue check found no active or queued study. The related chat finished after forwarding the request. This cycle used existing source, run logs and synthetic predictions. It started zero training or evaluation runs and scheduled zero further runs. The original checkout and experiment artifacts were retained locally. The public evidence release contains numerical trial rows and a score verifier.

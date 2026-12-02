@@ -1,0 +1,13 @@
+{
+  "observations": {
+    "trial": 2048,
+    "timing": 82,
+    "language": 64,
+    "reference": 128
+  },
+  "completed_cells_verified": 36,
+  "status": "PARTIAL",
+  "complete": true,
+  "raw_sha256": "9393c013a69134c4d30b555be3a40a6bb46b51b4c1859106019e371e85887af2",
+  "summary_sha256": "2474474daabbd71448c7c533275466c3fcefb45e397f1d8a82ff293c82f3427a"
+}

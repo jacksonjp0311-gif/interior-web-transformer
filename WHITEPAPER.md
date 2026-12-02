@@ -2,7 +2,11 @@
 
 **James Jackson**
 
-December 2026 · Research package v1.9.0 · Technical revision for human review
+December 2026 · Research package v2.0.0 · Technical revision for human review
+
+**v2.0.0 · PARTIAL.** Can an internal matrix make frozen Qwen produce a newly assigned word after its context resets? In two held-out synthetic grammars, the correct matrix gave **11/32 and 9/32** unrestricted single-fact answers in panel A and **14/32 and 15/32** in panel B across two training seeds. Swapping the matrix or zeroing it yielded **0/32** in each case. The lower 95% paired confidence bounds on the unrestricted gains were +18.75, +12.50, +31.25 and +31.25 percentage points, respectively. The initial bank-dependent native recall milestone passed. The 80% full-vocabulary criterion failed at zero delay. After 32 additional writes, unrestricted crossed recall fell to **0–3/64** across panels, seeds and both interference conditions. [Qualification and intervals](research/associative-v2/QUALIFICATION.md) · [Independent recount](research/associative-v2/results/seal_recount.json)
+
+The v2 interface carries a 512 KiB matrix and learns separate write-key, write-value and read-key maps. Development compared delta-rule and additive writers and selected a bounded additive writer with a query-gated read. It uses the current fact’s first frozen block, the current query’s final residual, and Qwen’s original vocabulary head. The key occupies a known early position and the value ends the fact. The item identities are new to the experiment splits. Both seeds already recovered 8/16 unrestricted development answers before fitting. These results support immediate recall for the tested format. They leave the separate contributions of initialization and training, free-form fact extraction, and reliable retention open. The historical six-block packet graft below is a different architecture. [Design and derivation](research/associative-v2/DESIGN.md) · [Development ablations](research/associative-v2/DEVELOPMENT.md) · [Decision and costs](research/associative-v2/RESULTS.md)
 
 **v1.9.0 · HOLD.** Untouched Qwen answered 24/24 single-fact and 48/48 crossed questions over its whole vocabulary on the new development format. The intact four-cell interaction was +2.987 logits (95% group interval +2.481 to +3.550). In four single-fact cases, the target-labeled mathematical oracle achieved rank one at certified displacement norms of 6.1655–8.9410. The historical graft with a correct bank displaced the final normalized state by more than twice the minimum norm in each case. Its displacement had cosine −0.0331 to +0.0412 with the oracle direction and the intended word ranked 2,079th–6,174th. This final-head measurement uses untouched reset as the origin, so it includes the ordinary effects of the graft. [Numerical oracle and rank evidence](research/causal-v1-9/ORACLE_RESULTS.md) · [Mathematical derivation](research/causal-v1-9/MATH.md)
 
@@ -32,7 +36,7 @@ Version 1.7.0 used natural single-token answers and a task on which untouched Qw
 
 Version 1.8.0 separated a readable intact residual from an injection that restores the native answer. On eight fresh development groups, intact Qwen answered **16/16** single-fact prompts. Swapping the final normalized residual reproduced the donor logits in **8/8** groups, and swapping the layer-40 post-MLP state restored the donor answer in **8/8**. Neither swap is a splice, and neither counts as memory. All five splice terminals failed the causal rule. The closest, layer 34, reached the restoration count in **4/8** groups and the donor answer in **1/8**. The carried packet scored **0/8** with its own bank, a swapped bank, or a zero bank. No bridge was trained, and the sealed panels were not scored. A failed linear probe is an unmeasured site. It is not evidence that the fact was absent. [v1.8 development result](research/observability-v1-8/RESULTS.md)
 
-## 1. Two implementations
+## 1. Historical packet implementations
 
 A **packet** is one vector in a persistent bank. In the local graft, **block** means a contiguous group of frozen Qwen layers, and **packet** means state in the learned interior. Training adjusts how the graft writes and reads. The packet contents themselves evolve by recurrence.
 
