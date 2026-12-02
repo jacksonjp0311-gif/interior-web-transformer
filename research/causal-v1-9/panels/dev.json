@@ -1,0 +1,6569 @@
+{
+ "split": "dev",
+ "seed": 190211,
+ "groups": [
+  {
+   "group": 0,
+   "family": "Visitor log",
+   "keys": [
+    "418",
+    "462"
+   ],
+   "words": [
+    "sweat",
+    "vent"
+   ],
+   "candidate_words": [
+    "jaw",
+    "truck",
+    "lung",
+    "float",
+    "eye",
+    "vault",
+    "slide",
+    "skate",
+    "tip",
+    "root",
+    "thumb",
+    "deer",
+    "ore",
+    "iron",
+    "tractor",
+    "tile",
+    "ant",
+    "vent",
+    "tomato",
+    "ginger",
+    "wine",
+    "slate",
+    "creek",
+    "inlet",
+    "robot",
+    "pigeon",
+    "robe",
+    "sweat",
+    "grass",
+    "time",
+    "goat",
+    "nut"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Visitor log:\nGuest 418 received the sweat.",
+     "crossed": "Visitor log:\nGuest 418 received the sweat.\nGuest 462 received the vent."
+    },
+    "1": {
+     "single": "Visitor log:\nGuest 418 received the vent.",
+     "crossed": "Visitor log:\nGuest 418 received the vent.\nGuest 462 received the sweat."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 418 receive?\nAnswer: the",
+    "\nWhat did Guest 462 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A light flashed at dawn.",
+    "Rain fell in town.",
+    "A bell rang outside.",
+    "Wind blew in town.",
+    "A door opened nearby.",
+    "A clock ticked at dusk.",
+    "A tram stopped at dusk.",
+    "Wind blew at noon.",
+    "Rain fell at dawn.",
+    "Wind blew at dusk.",
+    "A clock ticked in town.",
+    "A cart rolled in town.",
+    "A door opened in town.",
+    "Wind blew nearby.",
+    "A door opened at dawn.",
+    "A door opened outside.",
+    "Wind blew outside.",
+    "A door opened at noon.",
+    "A cart rolled at dawn.",
+    "Rain fell at dusk.",
+    "A light flashed nearby.",
+    "A clock ticked at dawn.",
+    "A bell rang at noon.",
+    "A clock ticked at noon.",
+    "A light flashed outside.",
+    "A light flashed at dusk.",
+    "A tram stopped in town.",
+    "A bell rang at dusk.",
+    "A clock ticked outside.",
+    "A tram stopped outside.",
+    "A tram stopped at noon.",
+    "Rain fell outside."
+   ],
+   "competing_text": "Guest 900 received the vowel.",
+   "values": [
+    26576,
+    10069
+   ],
+   "candidates": [
+    16047,
+    10538,
+    19997,
+    2153,
+    7662,
+    33439,
+    14549,
+    41363,
+    11220,
+    3578,
+    23297,
+    36791,
+    15669,
+    10679,
+    56701,
+    9727,
+    3094,
+    10069,
+    39666,
+    42222,
+    12701,
+    48877,
+    62230,
+    76396,
+    11952,
+    89350,
+    60507,
+    26576,
+    15879,
+    854,
+    51502,
+    9684
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     16,
+     23,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     21,
+     17,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      16,
+      23,
+      3816,
+      279,
+      26576,
+      13
+     ],
+     "crossed": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      16,
+      23,
+      3816,
+      279,
+      26576,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      17,
+      3816,
+      279,
+      10069,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      16,
+      23,
+      3816,
+      279,
+      10069,
+      13
+     ],
+     "crossed": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      16,
+      23,
+      3816,
+      279,
+      10069,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      17,
+      3816,
+      279,
+      26576,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     15,
+     3816,
+     279,
+     73574,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     15,
+     3816,
+     279,
+     73574,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     15,
+     3816,
+     279,
+     73574,
+     13
+    ]
+   }
+  },
+  {
+   "group": 1,
+   "family": "Collection record",
+   "keys": [
+    "311",
+    "364"
+   ],
+   "words": [
+    "vowel",
+    "float"
+   ],
+   "candidate_words": [
+    "toll",
+    "root",
+    "pod",
+    "vent",
+    "float",
+    "eye",
+    "vault",
+    "ginger",
+    "wine",
+    "time",
+    "robot",
+    "jaw",
+    "tomato",
+    "soil",
+    "grass",
+    "creek",
+    "ruler",
+    "goat",
+    "nut",
+    "tile",
+    "slate",
+    "robe",
+    "lion",
+    "slide",
+    "iron",
+    "mud",
+    "cream",
+    "pigeon",
+    "skate",
+    "sweat",
+    "deer",
+    "vowel"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Collection record:\nGuest 311 received the vowel.",
+     "crossed": "Collection record:\nGuest 364 received the float.\nGuest 311 received the vowel."
+    },
+    "1": {
+     "single": "Collection record:\nGuest 311 received the float.",
+     "crossed": "Collection record:\nGuest 364 received the vowel.\nGuest 311 received the float."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 311 receive?\nAnswer: the",
+    "\nWhat did Guest 364 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A tram stopped at dusk.",
+    "A cart rolled in town.",
+    "Rain fell in town.",
+    "A cart rolled at dusk.",
+    "Wind blew at dusk.",
+    "A clock ticked nearby.",
+    "A cart rolled at dawn.",
+    "A door opened at dawn.",
+    "Wind blew at dawn.",
+    "A bell rang at dawn.",
+    "Wind blew nearby.",
+    "Rain fell at dusk.",
+    "Wind blew outside.",
+    "Rain fell at noon.",
+    "A cart rolled outside.",
+    "A light flashed in town.",
+    "A door opened in town.",
+    "A tram stopped nearby.",
+    "A clock ticked outside.",
+    "A light flashed at noon.",
+    "A tram stopped at dawn.",
+    "A bell rang at noon.",
+    "A clock ticked at dusk.",
+    "Rain fell nearby.",
+    "Wind blew at noon.",
+    "Rain fell at dawn.",
+    "A bell rang nearby.",
+    "A bell rang outside.",
+    "A light flashed at dusk.",
+    "A door opened at noon.",
+    "Rain fell outside.",
+    "A clock ticked at noon."
+   ],
+   "competing_text": "Guest 901 received the lung.",
+   "values": [
+    73574,
+    2153
+   ],
+   "candidates": [
+    25027,
+    3578,
+    7274,
+    10069,
+    2153,
+    7662,
+    33439,
+    42222,
+    12701,
+    854,
+    11952,
+    16047,
+    39666,
+    16665,
+    15879,
+    62230,
+    46379,
+    51502,
+    9684,
+    9727,
+    48877,
+    60507,
+    37739,
+    14549,
+    10679,
+    25348,
+    12281,
+    89350,
+    41363,
+    26576,
+    36791,
+    73574
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     16,
+     16,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     21,
+     19,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      16,
+      16,
+      3816,
+      279,
+      73574,
+      13
+     ],
+     "crossed": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      21,
+      19,
+      3816,
+      279,
+      2153,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      16,
+      16,
+      3816,
+      279,
+      73574,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      16,
+      16,
+      3816,
+      279,
+      2153,
+      13
+     ],
+     "crossed": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      21,
+      19,
+      3816,
+      279,
+      73574,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      16,
+      16,
+      3816,
+      279,
+      2153,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     16,
+     3816,
+     279,
+     19997,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     16,
+     3816,
+     279,
+     19997,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     16,
+     3816,
+     279,
+     19997,
+     13
+    ]
+   }
+  },
+  {
+   "group": 2,
+   "family": "Delivery record",
+   "keys": [
+    "470",
+    "466"
+   ],
+   "words": [
+    "nut",
+    "mud"
+   ],
+   "candidate_words": [
+    "pigeon",
+    "tractor",
+    "goat",
+    "robe",
+    "ore",
+    "wine",
+    "inlet",
+    "sweat",
+    "float",
+    "root",
+    "slate",
+    "truck",
+    "lion",
+    "mud",
+    "iron",
+    "nut",
+    "song",
+    "lung",
+    "rake",
+    "mound",
+    "thumb",
+    "creek",
+    "toll",
+    "jaw",
+    "seam",
+    "tomato",
+    "eye",
+    "tip",
+    "deer",
+    "slide",
+    "vowel",
+    "fan"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Delivery record:\nGuest 470 received the nut.",
+     "crossed": "Delivery record:\nGuest 470 received the nut.\nGuest 466 received the mud."
+    },
+    "1": {
+     "single": "Delivery record:\nGuest 470 received the mud.",
+     "crossed": "Delivery record:\nGuest 470 received the mud.\nGuest 466 received the nut."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 470 receive?\nAnswer: the",
+    "\nWhat did Guest 466 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A door opened at noon.",
+    "A cart rolled at dusk.",
+    "A light flashed at noon.",
+    "A bell rang at noon.",
+    "A tram stopped outside.",
+    "A light flashed at dusk.",
+    "A door opened at dawn.",
+    "A light flashed at dawn.",
+    "A cart rolled at noon.",
+    "A bell rang in town.",
+    "Wind blew at dawn.",
+    "Wind blew nearby.",
+    "A clock ticked nearby.",
+    "A bell rang at dusk.",
+    "A bell rang at dawn.",
+    "A bell rang nearby.",
+    "A door opened in town.",
+    "A door opened nearby.",
+    "A door opened outside.",
+    "A clock ticked at dawn.",
+    "A light flashed in town.",
+    "A clock ticked in town.",
+    "A tram stopped in town.",
+    "Wind blew at noon.",
+    "A tram stopped at dusk.",
+    "Wind blew in town.",
+    "Wind blew outside.",
+    "Rain fell at noon.",
+    "Rain fell in town.",
+    "A clock ticked at noon.",
+    "A cart rolled nearby.",
+    "A tram stopped at dawn."
+   ],
+   "competing_text": "Guest 902 received the vent.",
+   "values": [
+    9684,
+    25348
+   ],
+   "candidates": [
+    89350,
+    56701,
+    51502,
+    60507,
+    15669,
+    12701,
+    76396,
+    26576,
+    2153,
+    3578,
+    48877,
+    10538,
+    37739,
+    25348,
+    10679,
+    9684,
+    5319,
+    19997,
+    72844,
+    69714,
+    23297,
+    62230,
+    25027,
+    16047,
+    25552,
+    39666,
+    7662,
+    11220,
+    36791,
+    14549,
+    73574,
+    8145
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     22,
+     15,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     21,
+     21,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      22,
+      15,
+      3816,
+      279,
+      9684,
+      13
+     ],
+     "crossed": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      22,
+      15,
+      3816,
+      279,
+      9684,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      21,
+      3816,
+      279,
+      25348,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      22,
+      15,
+      3816,
+      279,
+      25348,
+      13
+     ],
+     "crossed": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      22,
+      15,
+      3816,
+      279,
+      25348,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      21,
+      3816,
+      279,
+      9684,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     17,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     17,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     17,
+     3816,
+     279,
+     10069,
+     13
+    ]
+   }
+  },
+  {
+   "group": 3,
+   "family": "Inventory ledger",
+   "keys": [
+    "459",
+    "395"
+   ],
+   "words": [
+    "deer",
+    "lung"
+   ],
+   "candidate_words": [
+    "skate",
+    "float",
+    "vowel",
+    "tractor",
+    "iron",
+    "song",
+    "eye",
+    "pigeon",
+    "puppy",
+    "ore",
+    "lung",
+    "toll",
+    "deer",
+    "thumb",
+    "grass",
+    "wine",
+    "tip",
+    "mound",
+    "robe",
+    "ginger",
+    "time",
+    "soil",
+    "ruler",
+    "creek",
+    "fan",
+    "truck",
+    "slide",
+    "mud",
+    "robot",
+    "limb",
+    "sweat",
+    "tile"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Inventory ledger:\nGuest 459 received the deer.",
+     "crossed": "Inventory ledger:\nGuest 395 received the lung.\nGuest 459 received the deer."
+    },
+    "1": {
+     "single": "Inventory ledger:\nGuest 459 received the lung.",
+     "crossed": "Inventory ledger:\nGuest 395 received the deer.\nGuest 459 received the lung."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 459 receive?\nAnswer: the",
+    "\nWhat did Guest 395 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Rain fell in town.",
+    "A bell rang nearby.",
+    "A cart rolled outside.",
+    "A door opened outside.",
+    "A tram stopped in town.",
+    "Rain fell at dusk.",
+    "Wind blew in town.",
+    "A door opened at dusk.",
+    "A light flashed nearby.",
+    "A clock ticked at dusk.",
+    "A tram stopped at dawn.",
+    "A tram stopped at noon.",
+    "A tram stopped outside.",
+    "A clock ticked at dawn.",
+    "A cart rolled at dusk.",
+    "A cart rolled at dawn.",
+    "A bell rang at dusk.",
+    "Wind blew at dusk.",
+    "Wind blew nearby.",
+    "A bell rang outside.",
+    "A bell rang at noon.",
+    "A clock ticked in town.",
+    "A cart rolled in town.",
+    "A bell rang in town.",
+    "Wind blew outside.",
+    "A clock ticked outside.",
+    "Wind blew at dawn.",
+    "A light flashed at dawn.",
+    "A door opened nearby.",
+    "A clock ticked at noon.",
+    "A door opened at dawn.",
+    "A clock ticked nearby."
+   ],
+   "competing_text": "Guest 903 received the vent.",
+   "values": [
+    36791,
+    19997
+   ],
+   "candidates": [
+    41363,
+    2153,
+    73574,
+    56701,
+    10679,
+    5319,
+    7662,
+    89350,
+    39829,
+    15669,
+    19997,
+    25027,
+    36791,
+    23297,
+    15879,
+    12701,
+    11220,
+    69714,
+    60507,
+    42222,
+    854,
+    16665,
+    46379,
+    62230,
+    8145,
+    10538,
+    14549,
+    25348,
+    11952,
+    46009,
+    26576,
+    9727
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     20,
+     24,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     24,
+     20,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      20,
+      24,
+      3816,
+      279,
+      36791,
+      13
+     ],
+     "crossed": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      24,
+      20,
+      3816,
+      279,
+      19997,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      20,
+      24,
+      3816,
+      279,
+      36791,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      20,
+      24,
+      3816,
+      279,
+      19997,
+      13
+     ],
+     "crossed": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      24,
+      20,
+      3816,
+      279,
+      36791,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      20,
+      24,
+      3816,
+      279,
+      19997,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     18,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     18,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     18,
+     3816,
+     279,
+     10069,
+     13
+    ]
+   }
+  },
+  {
+   "group": 4,
+   "family": "Visitor log",
+   "keys": [
+    "383",
+    "355"
+   ],
+   "words": [
+    "robe",
+    "slate"
+   ],
+   "candidate_words": [
+    "tip",
+    "ginger",
+    "truck",
+    "slide",
+    "seam",
+    "robot",
+    "goat",
+    "vault",
+    "root",
+    "float",
+    "vowel",
+    "soil",
+    "robe",
+    "ore",
+    "nut",
+    "grass",
+    "cream",
+    "mound",
+    "sweat",
+    "mud",
+    "slate",
+    "creek",
+    "tractor",
+    "limb",
+    "inlet",
+    "rake",
+    "lung",
+    "puppy",
+    "eye",
+    "thumb",
+    "prism",
+    "iron"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Visitor log:\nGuest 383 received the robe.",
+     "crossed": "Visitor log:\nGuest 383 received the robe.\nGuest 355 received the slate."
+    },
+    "1": {
+     "single": "Visitor log:\nGuest 383 received the slate.",
+     "crossed": "Visitor log:\nGuest 383 received the slate.\nGuest 355 received the robe."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 383 receive?\nAnswer: the",
+    "\nWhat did Guest 355 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A clock ticked at dusk.",
+    "A bell rang at dawn.",
+    "Rain fell in town.",
+    "A cart rolled in town.",
+    "Rain fell outside.",
+    "A clock ticked in town.",
+    "A light flashed at noon.",
+    "A tram stopped outside.",
+    "A cart rolled at dusk.",
+    "A door opened outside.",
+    "A tram stopped at noon.",
+    "A tram stopped nearby.",
+    "Wind blew at noon.",
+    "A door opened in town.",
+    "A door opened at dawn.",
+    "A tram stopped in town.",
+    "A clock ticked at noon.",
+    "A bell rang at noon.",
+    "Wind blew in town.",
+    "Wind blew nearby.",
+    "A tram stopped at dawn.",
+    "A cart rolled at noon.",
+    "A bell rang outside.",
+    "A clock ticked nearby.",
+    "A door opened nearby.",
+    "A tram stopped at dusk.",
+    "Rain fell at dawn.",
+    "A clock ticked at dawn.",
+    "Rain fell nearby.",
+    "A cart rolled nearby.",
+    "A light flashed at dawn.",
+    "A light flashed outside."
+   ],
+   "competing_text": "Guest 904 received the vent.",
+   "values": [
+    60507,
+    48877
+   ],
+   "candidates": [
+    11220,
+    42222,
+    10538,
+    14549,
+    25552,
+    11952,
+    51502,
+    33439,
+    3578,
+    2153,
+    73574,
+    16665,
+    60507,
+    15669,
+    9684,
+    15879,
+    12281,
+    69714,
+    26576,
+    25348,
+    48877,
+    62230,
+    56701,
+    46009,
+    76396,
+    72844,
+    19997,
+    39829,
+    7662,
+    23297,
+    90387,
+    10679
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     23,
+     18,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     20,
+     20,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      23,
+      18,
+      3816,
+      279,
+      60507,
+      13
+     ],
+     "crossed": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      23,
+      18,
+      3816,
+      279,
+      60507,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      20,
+      20,
+      3816,
+      279,
+      48877,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      23,
+      18,
+      3816,
+      279,
+      48877,
+      13
+     ],
+     "crossed": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      23,
+      18,
+      3816,
+      279,
+      48877,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      20,
+      20,
+      3816,
+      279,
+      60507,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     19,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     19,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     19,
+     3816,
+     279,
+     10069,
+     13
+    ]
+   }
+  },
+  {
+   "group": 5,
+   "family": "Collection record",
+   "keys": [
+    "325",
+    "423"
+   ],
+   "words": [
+    "pigeon",
+    "lion"
+   ],
+   "candidate_words": [
+    "lung",
+    "slate",
+    "truck",
+    "float",
+    "ruler",
+    "soil",
+    "jaw",
+    "fan",
+    "lion",
+    "pigeon",
+    "ant",
+    "mound",
+    "creek",
+    "root",
+    "ginger",
+    "time",
+    "robot",
+    "nut",
+    "eye",
+    "tractor",
+    "toll",
+    "inlet",
+    "grass",
+    "song",
+    "goat",
+    "vent",
+    "tile",
+    "puppy",
+    "pod",
+    "rake",
+    "tomato",
+    "seam"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Collection record:\nGuest 325 received the pigeon.",
+     "crossed": "Collection record:\nGuest 423 received the lion.\nGuest 325 received the pigeon."
+    },
+    "1": {
+     "single": "Collection record:\nGuest 325 received the lion.",
+     "crossed": "Collection record:\nGuest 423 received the pigeon.\nGuest 325 received the lion."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 325 receive?\nAnswer: the",
+    "\nWhat did Guest 423 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A cart rolled in town.",
+    "A cart rolled outside.",
+    "A tram stopped at dusk.",
+    "A clock ticked at dusk.",
+    "A light flashed at noon.",
+    "Rain fell at dawn.",
+    "A bell rang at dawn.",
+    "A bell rang in town.",
+    "A cart rolled at dawn.",
+    "Rain fell in town.",
+    "Wind blew at dusk.",
+    "A door opened nearby.",
+    "A clock ticked in town.",
+    "Wind blew at dawn.",
+    "A clock ticked outside.",
+    "A tram stopped at noon.",
+    "Wind blew at noon.",
+    "A door opened at dawn.",
+    "A door opened at noon.",
+    "A cart rolled at noon.",
+    "A light flashed outside.",
+    "A clock ticked at dawn.",
+    "A door opened in town.",
+    "Rain fell at dusk.",
+    "A bell rang at noon.",
+    "A door opened at dusk.",
+    "A clock ticked at noon.",
+    "A light flashed at dawn.",
+    "Rain fell nearby.",
+    "Wind blew in town.",
+    "A cart rolled nearby.",
+    "A cart rolled at dusk."
+   ],
+   "competing_text": "Guest 905 received the sweat.",
+   "values": [
+    89350,
+    37739
+   ],
+   "candidates": [
+    19997,
+    48877,
+    10538,
+    2153,
+    46379,
+    16665,
+    16047,
+    8145,
+    37739,
+    89350,
+    3094,
+    69714,
+    62230,
+    3578,
+    42222,
+    854,
+    11952,
+    9684,
+    7662,
+    56701,
+    25027,
+    76396,
+    15879,
+    5319,
+    51502,
+    10069,
+    9727,
+    39829,
+    7274,
+    72844,
+    39666,
+    25552
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     17,
+     20,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     17,
+     18,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      17,
+      20,
+      3816,
+      279,
+      89350,
+      13
+     ],
+     "crossed": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      17,
+      18,
+      3816,
+      279,
+      37739,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      17,
+      20,
+      3816,
+      279,
+      89350,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      17,
+      20,
+      3816,
+      279,
+      37739,
+      13
+     ],
+     "crossed": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      17,
+      18,
+      3816,
+      279,
+      89350,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      17,
+      20,
+      3816,
+      279,
+      37739,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     20,
+     3816,
+     279,
+     26576,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     20,
+     3816,
+     279,
+     26576,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     20,
+     3816,
+     279,
+     26576,
+     13
+    ]
+   }
+  },
+  {
+   "group": 6,
+   "family": "Delivery record",
+   "keys": [
+    "433",
+    "369"
+   ],
+   "words": [
+    "thumb",
+    "wine"
+   ],
+   "candidate_words": [
+    "limb",
+    "lung",
+    "seam",
+    "mud",
+    "vault",
+    "lion",
+    "ruler",
+    "wine",
+    "vent",
+    "goat",
+    "song",
+    "tip",
+    "time",
+    "truck",
+    "robe",
+    "mound",
+    "puppy",
+    "prism",
+    "thumb",
+    "vowel",
+    "cream",
+    "slide",
+    "pod",
+    "skate",
+    "eye",
+    "tomato",
+    "deer",
+    "slate",
+    "creek",
+    "robot",
+    "root",
+    "inlet"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Delivery record:\nGuest 433 received the thumb.",
+     "crossed": "Delivery record:\nGuest 433 received the thumb.\nGuest 369 received the wine."
+    },
+    "1": {
+     "single": "Delivery record:\nGuest 433 received the wine.",
+     "crossed": "Delivery record:\nGuest 433 received the wine.\nGuest 369 received the thumb."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 433 receive?\nAnswer: the",
+    "\nWhat did Guest 369 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Wind blew in town.",
+    "A clock ticked outside.",
+    "A cart rolled outside.",
+    "A door opened at dawn.",
+    "A clock ticked at dusk.",
+    "A light flashed at noon.",
+    "A cart rolled nearby.",
+    "A tram stopped at noon.",
+    "A light flashed at dawn.",
+    "A cart rolled at dawn.",
+    "A clock ticked at noon.",
+    "A tram stopped at dawn.",
+    "A door opened at dusk.",
+    "A door opened in town.",
+    "A bell rang at noon.",
+    "A light flashed in town.",
+    "A door opened nearby.",
+    "Wind blew at dusk.",
+    "A clock ticked at dawn.",
+    "A tram stopped at dusk.",
+    "A clock ticked nearby.",
+    "Rain fell nearby.",
+    "Rain fell at noon.",
+    "A door opened at noon.",
+    "Rain fell at dusk.",
+    "A light flashed at dusk.",
+    "A cart rolled at noon.",
+    "A cart rolled at dusk.",
+    "A bell rang at dawn.",
+    "A bell rang outside.",
+    "A tram stopped nearby.",
+    "A bell rang in town."
+   ],
+   "competing_text": "Guest 906 received the sweat.",
+   "values": [
+    23297,
+    12701
+   ],
+   "candidates": [
+    46009,
+    19997,
+    25552,
+    25348,
+    33439,
+    37739,
+    46379,
+    12701,
+    10069,
+    51502,
+    5319,
+    11220,
+    854,
+    10538,
+    60507,
+    69714,
+    39829,
+    90387,
+    23297,
+    73574,
+    12281,
+    14549,
+    7274,
+    41363,
+    7662,
+    39666,
+    36791,
+    48877,
+    62230,
+    11952,
+    3578,
+    76396
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     18,
+     18,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     21,
+     24,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      18,
+      18,
+      3816,
+      279,
+      23297,
+      13
+     ],
+     "crossed": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      18,
+      18,
+      3816,
+      279,
+      23297,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      21,
+      24,
+      3816,
+      279,
+      12701,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      18,
+      18,
+      3816,
+      279,
+      12701,
+      13
+     ],
+     "crossed": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      18,
+      18,
+      3816,
+      279,
+      12701,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      21,
+      24,
+      3816,
+      279,
+      23297,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     21,
+     3816,
+     279,
+     26576,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     21,
+     3816,
+     279,
+     26576,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     21,
+     3816,
+     279,
+     26576,
+     13
+    ]
+   }
+  },
+  {
+   "group": 7,
+   "family": "Inventory ledger",
+   "keys": [
+    "347",
+    "405"
+   ],
+   "words": [
+    "ruler",
+    "toll"
+   ],
+   "candidate_words": [
+    "wine",
+    "tractor",
+    "eye",
+    "vent",
+    "fan",
+    "ginger",
+    "rake",
+    "robe",
+    "ruler",
+    "prism",
+    "creek",
+    "skate",
+    "limb",
+    "jaw",
+    "truck",
+    "vowel",
+    "toll",
+    "nut",
+    "ore",
+    "root",
+    "deer",
+    "vault",
+    "puppy",
+    "time",
+    "iron",
+    "pigeon",
+    "sweat",
+    "cream",
+    "inlet",
+    "float",
+    "robot",
+    "lion"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Inventory ledger:\nGuest 347 received the ruler.",
+     "crossed": "Inventory ledger:\nGuest 405 received the toll.\nGuest 347 received the ruler."
+    },
+    "1": {
+     "single": "Inventory ledger:\nGuest 347 received the toll.",
+     "crossed": "Inventory ledger:\nGuest 405 received the ruler.\nGuest 347 received the toll."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 347 receive?\nAnswer: the",
+    "\nWhat did Guest 405 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Wind blew at dusk.",
+    "A clock ticked in town.",
+    "A cart rolled in town.",
+    "A door opened at dawn.",
+    "A bell rang at dusk.",
+    "A clock ticked at dawn.",
+    "A door opened outside.",
+    "A clock ticked at noon.",
+    "A light flashed at dawn.",
+    "A tram stopped at noon.",
+    "A clock ticked outside.",
+    "A tram stopped outside.",
+    "Rain fell outside.",
+    "Rain fell at dawn.",
+    "A cart rolled outside.",
+    "A clock ticked at dusk.",
+    "A light flashed in town.",
+    "A light flashed outside.",
+    "Wind blew at noon.",
+    "A light flashed at dusk.",
+    "A bell rang in town.",
+    "A tram stopped in town.",
+    "A door opened at noon.",
+    "A bell rang nearby.",
+    "Wind blew nearby.",
+    "Rain fell nearby.",
+    "A tram stopped nearby.",
+    "A light flashed at noon.",
+    "Rain fell at noon.",
+    "A cart rolled at dawn.",
+    "Wind blew at dawn.",
+    "A light flashed nearby."
+   ],
+   "competing_text": "Guest 907 received the mud.",
+   "values": [
+    46379,
+    25027
+   ],
+   "candidates": [
+    12701,
+    56701,
+    7662,
+    10069,
+    8145,
+    42222,
+    72844,
+    60507,
+    46379,
+    90387,
+    62230,
+    41363,
+    46009,
+    16047,
+    10538,
+    73574,
+    25027,
+    9684,
+    15669,
+    3578,
+    36791,
+    33439,
+    39829,
+    854,
+    10679,
+    89350,
+    26576,
+    12281,
+    76396,
+    2153,
+    11952,
+    37739
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     19,
+     22,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     15,
+     20,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      19,
+      22,
+      3816,
+      279,
+      46379,
+      13
+     ],
+     "crossed": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      15,
+      20,
+      3816,
+      279,
+      25027,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      19,
+      22,
+      3816,
+      279,
+      46379,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      19,
+      22,
+      3816,
+      279,
+      25027,
+      13
+     ],
+     "crossed": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      15,
+      20,
+      3816,
+      279,
+      46379,
+      13,
+      198,
+      36554,
+      220,
+      18,
+      19,
+      22,
+      3816,
+      279,
+      25027,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     22,
+     3816,
+     279,
+     25348,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     22,
+     3816,
+     279,
+     25348,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     22,
+     3816,
+     279,
+     25348,
+     13
+    ]
+   }
+  },
+  {
+   "group": 8,
+   "family": "Visitor log",
+   "keys": [
+    "370",
+    "453"
+   ],
+   "words": [
+    "robot",
+    "time"
+   ],
+   "candidate_words": [
+    "slide",
+    "vault",
+    "truck",
+    "ginger",
+    "ruler",
+    "goat",
+    "pigeon",
+    "sweat",
+    "root",
+    "tractor",
+    "robot",
+    "vowel",
+    "seam",
+    "float",
+    "deer",
+    "vent",
+    "thumb",
+    "limb",
+    "time",
+    "skate",
+    "rake",
+    "cream",
+    "mud",
+    "soil",
+    "puppy",
+    "inlet",
+    "tomato",
+    "tile",
+    "pod",
+    "eye",
+    "fan",
+    "prism"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Visitor log:\nGuest 370 received the robot.",
+     "crossed": "Visitor log:\nGuest 370 received the robot.\nGuest 453 received the time."
+    },
+    "1": {
+     "single": "Visitor log:\nGuest 370 received the time.",
+     "crossed": "Visitor log:\nGuest 370 received the time.\nGuest 453 received the robot."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 370 receive?\nAnswer: the",
+    "\nWhat did Guest 453 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A bell rang at dawn.",
+    "A bell rang at noon.",
+    "A light flashed nearby.",
+    "A door opened nearby.",
+    "Rain fell at dawn.",
+    "A door opened at dusk.",
+    "A cart rolled at dawn.",
+    "A cart rolled in town.",
+    "A tram stopped in town.",
+    "A door opened outside.",
+    "A light flashed outside.",
+    "A clock ticked at dusk.",
+    "A cart rolled nearby.",
+    "A tram stopped nearby.",
+    "A light flashed at noon.",
+    "A door opened at dawn.",
+    "A clock ticked at dawn.",
+    "A cart rolled outside.",
+    "A light flashed in town.",
+    "A bell rang outside.",
+    "Wind blew nearby.",
+    "Rain fell in town.",
+    "A bell rang nearby.",
+    "A cart rolled at dusk.",
+    "A tram stopped at dawn.",
+    "A tram stopped outside.",
+    "Wind blew at noon.",
+    "A tram stopped at noon.",
+    "A door opened at noon.",
+    "Rain fell at noon.",
+    "Wind blew in town.",
+    "Wind blew at dusk."
+   ],
+   "competing_text": "Guest 908 received the nut.",
+   "values": [
+    11952,
+    854
+   ],
+   "candidates": [
+    14549,
+    33439,
+    10538,
+    42222,
+    46379,
+    51502,
+    89350,
+    26576,
+    3578,
+    56701,
+    11952,
+    73574,
+    25552,
+    2153,
+    36791,
+    10069,
+    23297,
+    46009,
+    854,
+    41363,
+    72844,
+    12281,
+    25348,
+    16665,
+    39829,
+    76396,
+    39666,
+    9727,
+    7274,
+    7662,
+    8145,
+    90387
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     22,
+     15,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     20,
+     18,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      22,
+      15,
+      3816,
+      279,
+      11952,
+      13
+     ],
+     "crossed": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      22,
+      15,
+      3816,
+      279,
+      11952,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      20,
+      18,
+      3816,
+      279,
+      854,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      22,
+      15,
+      3816,
+      279,
+      854,
+      13
+     ],
+     "crossed": [
+      16304,
+      1433,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      22,
+      15,
+      3816,
+      279,
+      854,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      20,
+      18,
+      3816,
+      279,
+      11952,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     23,
+     3816,
+     279,
+     9684,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     23,
+     3816,
+     279,
+     9684,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     23,
+     3816,
+     279,
+     9684,
+     13
+    ]
+   }
+  },
+  {
+   "group": 9,
+   "family": "Collection record",
+   "keys": [
+    "439",
+    "482"
+   ],
+   "words": [
+    "eye",
+    "cream"
+   ],
+   "candidate_words": [
+    "iron",
+    "tomato",
+    "ant",
+    "limb",
+    "slate",
+    "seam",
+    "tile",
+    "vault",
+    "rake",
+    "goat",
+    "skate",
+    "grass",
+    "cream",
+    "ginger",
+    "wine",
+    "ore",
+    "truck",
+    "tip",
+    "mound",
+    "eye",
+    "pigeon",
+    "thumb",
+    "deer",
+    "sweat",
+    "prism",
+    "root",
+    "lung",
+    "robot",
+    "song",
+    "float",
+    "lion",
+    "jaw"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Collection record:\nGuest 439 received the eye.",
+     "crossed": "Collection record:\nGuest 482 received the cream.\nGuest 439 received the eye."
+    },
+    "1": {
+     "single": "Collection record:\nGuest 439 received the cream.",
+     "crossed": "Collection record:\nGuest 482 received the eye.\nGuest 439 received the cream."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 439 receive?\nAnswer: the",
+    "\nWhat did Guest 482 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A door opened at dusk.",
+    "A bell rang at dawn.",
+    "A cart rolled in town.",
+    "Wind blew at noon.",
+    "Wind blew outside.",
+    "A bell rang at noon.",
+    "A bell rang in town.",
+    "A tram stopped at dusk.",
+    "A clock ticked at dusk.",
+    "A clock ticked nearby.",
+    "Rain fell at dusk.",
+    "A clock ticked at noon.",
+    "A door opened outside.",
+    "A door opened nearby.",
+    "A cart rolled at dawn.",
+    "Rain fell outside.",
+    "A cart rolled at noon.",
+    "Rain fell in town.",
+    "Wind blew nearby.",
+    "A light flashed nearby.",
+    "A light flashed at noon.",
+    "A light flashed at dawn.",
+    "A light flashed at dusk.",
+    "A cart rolled nearby.",
+    "A door opened at noon.",
+    "A tram stopped nearby.",
+    "A tram stopped outside.",
+    "A door opened in town.",
+    "A light flashed in town.",
+    "Rain fell nearby.",
+    "Wind blew at dusk.",
+    "A tram stopped at dawn."
+   ],
+   "competing_text": "Guest 909 received the vent.",
+   "values": [
+    7662,
+    12281
+   ],
+   "candidates": [
+    10679,
+    39666,
+    3094,
+    46009,
+    48877,
+    25552,
+    9727,
+    33439,
+    72844,
+    51502,
+    41363,
+    15879,
+    12281,
+    42222,
+    12701,
+    15669,
+    10538,
+    11220,
+    69714,
+    7662,
+    89350,
+    23297,
+    36791,
+    26576,
+    90387,
+    3578,
+    19997,
+    11952,
+    5319,
+    2153,
+    37739,
+    16047
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     18,
+     24,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     23,
+     17,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      18,
+      24,
+      3816,
+      279,
+      7662,
+      13
+     ],
+     "crossed": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      23,
+      17,
+      3816,
+      279,
+      12281,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      18,
+      24,
+      3816,
+      279,
+      7662,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      18,
+      24,
+      3816,
+      279,
+      12281,
+      13
+     ],
+     "crossed": [
+      6279,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      23,
+      17,
+      3816,
+      279,
+      7662,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      18,
+      24,
+      3816,
+      279,
+      12281,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     15,
+     24,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     15,
+     24,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     15,
+     24,
+     3816,
+     279,
+     10069,
+     13
+    ]
+   }
+  },
+  {
+   "group": 10,
+   "family": "Delivery record",
+   "keys": [
+    "345",
+    "475"
+   ],
+   "words": [
+    "creek",
+    "tile"
+   ],
+   "candidate_words": [
+    "tomato",
+    "robot",
+    "ginger",
+    "vault",
+    "thumb",
+    "soil",
+    "goat",
+    "grass",
+    "ant",
+    "ruler",
+    "time",
+    "lung",
+    "puppy",
+    "root",
+    "creek",
+    "tile",
+    "limb",
+    "song",
+    "pod",
+    "toll",
+    "rake",
+    "float",
+    "jaw",
+    "seam",
+    "sweat",
+    "skate",
+    "vowel",
+    "wine",
+    "iron",
+    "mound",
+    "tractor",
+    "slide"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Delivery record:\nGuest 345 received the creek.",
+     "crossed": "Delivery record:\nGuest 345 received the creek.\nGuest 475 received the tile."
+    },
+    "1": {
+     "single": "Delivery record:\nGuest 345 received the tile.",
+     "crossed": "Delivery record:\nGuest 345 received the tile.\nGuest 475 received the creek."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 345 receive?\nAnswer: the",
+    "\nWhat did Guest 475 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A cart rolled nearby.",
+    "A tram stopped at dusk.",
+    "Wind blew nearby.",
+    "A bell rang at dusk.",
+    "A cart rolled at noon.",
+    "A light flashed in town.",
+    "Rain fell in town.",
+    "A clock ticked in town.",
+    "Rain fell at noon.",
+    "A cart rolled in town.",
+    "A clock ticked nearby.",
+    "Wind blew at dawn.",
+    "A door opened in town.",
+    "Rain fell at dusk.",
+    "A bell rang at dawn.",
+    "A light flashed outside.",
+    "Rain fell outside.",
+    "A tram stopped outside.",
+    "A door opened at dusk.",
+    "A bell rang outside.",
+    "A bell rang nearby.",
+    "A tram stopped in town.",
+    "A door opened outside.",
+    "A clock ticked at dusk.",
+    "A door opened nearby.",
+    "A cart rolled at dusk.",
+    "A light flashed nearby.",
+    "A tram stopped at dawn.",
+    "A door opened at dawn.",
+    "A tram stopped at noon.",
+    "A tram stopped nearby.",
+    "A bell rang in town."
+   ],
+   "competing_text": "Guest 910 received the vent.",
+   "values": [
+    62230,
+    9727
+   ],
+   "candidates": [
+    39666,
+    11952,
+    42222,
+    33439,
+    23297,
+    16665,
+    51502,
+    15879,
+    3094,
+    46379,
+    854,
+    19997,
+    39829,
+    3578,
+    62230,
+    9727,
+    46009,
+    5319,
+    7274,
+    25027,
+    72844,
+    2153,
+    16047,
+    25552,
+    26576,
+    41363,
+    73574,
+    12701,
+    10679,
+    69714,
+    56701,
+    14549
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     18,
+     19,
+     20,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     22,
+     20,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      19,
+      20,
+      3816,
+      279,
+      62230,
+      13
+     ],
+     "crossed": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      19,
+      20,
+      3816,
+      279,
+      62230,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      22,
+      20,
+      3816,
+      279,
+      9727,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      19,
+      20,
+      3816,
+      279,
+      9727,
+      13
+     ],
+     "crossed": [
+      36860,
+      3150,
+      25,
+      198,
+      36554,
+      220,
+      18,
+      19,
+      20,
+      3816,
+      279,
+      9727,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      22,
+      20,
+      3816,
+      279,
+      62230,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     16,
+     15,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     16,
+     15,
+     3816,
+     279,
+     10069,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     16,
+     15,
+     3816,
+     279,
+     10069,
+     13
+    ]
+   }
+  },
+  {
+   "group": 11,
+   "family": "Inventory ledger",
+   "keys": [
+    "460",
+    "463"
+   ],
+   "words": [
+    "truck",
+    "ore"
+   ],
+   "candidate_words": [
+    "toll",
+    "iron",
+    "creek",
+    "soil",
+    "rake",
+    "ginger",
+    "prism",
+    "nut",
+    "truck",
+    "mud",
+    "goat",
+    "vent",
+    "cream",
+    "limb",
+    "lung",
+    "ruler",
+    "slate",
+    "sweat",
+    "inlet",
+    "lion",
+    "vault",
+    "slide",
+    "float",
+    "vowel",
+    "wine",
+    "tile",
+    "ore",
+    "robot",
+    "pod",
+    "robe",
+    "tractor",
+    "skate"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Inventory ledger:\nGuest 460 received the truck.",
+     "crossed": "Inventory ledger:\nGuest 463 received the ore.\nGuest 460 received the truck."
+    },
+    "1": {
+     "single": "Inventory ledger:\nGuest 460 received the ore.",
+     "crossed": "Inventory ledger:\nGuest 463 received the truck.\nGuest 460 received the ore."
+    }
+   },
+   "queries": [
+    "\nWhat did Guest 460 receive?\nAnswer: the",
+    "\nWhat did Guest 463 receive?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A door opened nearby.",
+    "A cart rolled nearby.",
+    "Rain fell outside.",
+    "A clock ticked in town.",
+    "A bell rang outside.",
+    "Wind blew at dusk.",
+    "Rain fell at dawn.",
+    "A clock ticked outside.",
+    "Wind blew at dawn.",
+    "A bell rang at dusk.",
+    "Wind blew nearby.",
+    "A tram stopped outside.",
+    "Rain fell in town.",
+    "A tram stopped at dawn.",
+    "A cart rolled outside.",
+    "Wind blew outside.",
+    "Wind blew at noon.",
+    "A tram stopped at noon.",
+    "A light flashed at dawn.",
+    "A bell rang nearby.",
+    "A cart rolled at dawn.",
+    "A door opened in town.",
+    "A light flashed outside.",
+    "A door opened at dawn.",
+    "A clock ticked at dusk.",
+    "A bell rang in town.",
+    "A light flashed nearby.",
+    "A door opened at noon.",
+    "A bell rang at noon.",
+    "Wind blew in town.",
+    "A tram stopped nearby.",
+    "A clock ticked at dawn."
+   ],
+   "competing_text": "Guest 911 received the deer.",
+   "values": [
+    10538,
+    15669
+   ],
+   "candidates": [
+    25027,
+    10679,
+    62230,
+    16665,
+    72844,
+    42222,
+    90387,
+    9684,
+    10538,
+    25348,
+    51502,
+    10069,
+    12281,
+    46009,
+    19997,
+    46379,
+    48877,
+    26576,
+    76396,
+    37739,
+    33439,
+    14549,
+    2153,
+    73574,
+    12701,
+    9727,
+    15669,
+    11952,
+    7274,
+    60507,
+    56701,
+    41363
+   ],
+   "questions": [
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     21,
+     15,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     3710,
+     1467,
+     25379,
+     220,
+     19,
+     21,
+     18,
+     5091,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      15,
+      3816,
+      279,
+      10538,
+      13
+     ],
+     "crossed": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      18,
+      3816,
+      279,
+      15669,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      15,
+      3816,
+      279,
+      10538,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      15,
+      3816,
+      279,
+      15669,
+      13
+     ],
+     "crossed": [
+      21626,
+      45366,
+      25,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      18,
+      3816,
+      279,
+      10538,
+      13,
+      198,
+      36554,
+      220,
+      19,
+      21,
+      15,
+      3816,
+      279,
+      15669,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     36554,
+     220,
+     24,
+     16,
+     16,
+     3816,
+     279,
+     36791,
+     13
+    ],
+    "8": [
+     36554,
+     220,
+     24,
+     16,
+     16,
+     3816,
+     279,
+     36791,
+     13
+    ],
+    "32": [
+     36554,
+     220,
+     24,
+     16,
+     16,
+     3816,
+     279,
+     36791,
+     13
+    ]
+   }
+  }
+ ]
+}

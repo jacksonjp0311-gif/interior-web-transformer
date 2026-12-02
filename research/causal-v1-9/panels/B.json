@@ -1,0 +1,13221 @@
+{
+ "split": "B",
+ "seed": 190411,
+ "groups": [
+  {
+   "group": 0,
+   "family": "Checkout ledger",
+   "keys": [
+    "766",
+    "776"
+   ],
+   "words": [
+    "throne",
+    "score"
+   ],
+   "candidate_words": [
+    "score",
+    "puzzle",
+    "step",
+    "steel",
+    "blouse",
+    "sack",
+    "ski",
+    "newspaper",
+    "lever",
+    "throne",
+    "glue",
+    "ranch",
+    "worm",
+    "teach",
+    "lodge",
+    "office",
+    "range",
+    "cube",
+    "wake",
+    "halo",
+    "thread",
+    "wedge",
+    "packet",
+    "lawn",
+    "face",
+    "wash",
+    "oven",
+    "beet",
+    "head",
+    "flag",
+    "pile",
+    "satin"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Checkout ledger:\nCustomer 766 chose the throne.",
+     "crossed": "Checkout ledger:\nCustomer 766 chose the throne.\nCustomer 776 chose the score."
+    },
+    "1": {
+     "single": "Checkout ledger:\nCustomer 766 chose the score.",
+     "crossed": "Checkout ledger:\nCustomer 766 chose the score.\nCustomer 776 chose the throne."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 766 choose?\nAnswer: the",
+    "\nWhich item did Customer 776 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A door opened outside.",
+    "A tram stopped at dawn.",
+    "A door opened at noon.",
+    "A door opened at dusk.",
+    "A light flashed in town.",
+    "A light flashed at noon.",
+    "A bell rang at dusk.",
+    "A bell rang at noon.",
+    "A tram stopped outside.",
+    "Rain fell outside.",
+    "Rain fell at noon.",
+    "A clock ticked outside.",
+    "A door opened nearby.",
+    "A tram stopped in town.",
+    "A clock ticked at dawn.",
+    "A bell rang in town.",
+    "Wind blew at noon.",
+    "A tram stopped at dusk.",
+    "A clock ticked in town.",
+    "A cart rolled at dawn.",
+    "A cart rolled at dusk.",
+    "Wind blew nearby.",
+    "A light flashed at dawn.",
+    "A cart rolled outside.",
+    "Wind blew at dusk.",
+    "A tram stopped nearby.",
+    "A light flashed nearby.",
+    "Wind blew outside.",
+    "A cart rolled in town.",
+    "A clock ticked nearby.",
+    "Rain fell nearby.",
+    "A tram stopped at noon."
+   ],
+   "competing_text": "Customer 900 chose the pedal.",
+   "values": [
+    42176,
+    5284
+   ],
+   "candidates": [
+    5284,
+    23850,
+    2923,
+    9229,
+    92628,
+    50576,
+    27740,
+    16311,
+    26613,
+    42176,
+    36221,
+    36803,
+    33078,
+    4390,
+    57773,
+    4998,
+    2020,
+    22997,
+    14714,
+    68318,
+    4368,
+    61536,
+    9849,
+    34832,
+    3460,
+    11041,
+    22660,
+    46410,
+    1901,
+    5016,
+    25465,
+    74448
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     21,
+     21,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     22,
+     21,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      21,
+      14135,
+      279,
+      42176,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      21,
+      14135,
+      279,
+      42176,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      21,
+      14135,
+      279,
+      5284,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      21,
+      14135,
+      279,
+      5284,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      21,
+      14135,
+      279,
+      5284,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      21,
+      14135,
+      279,
+      42176,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     15,
+     14135,
+     279,
+     46981,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     15,
+     14135,
+     279,
+     46981,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     15,
+     14135,
+     279,
+     46981,
+     13
+    ]
+   }
+  },
+  {
+   "group": 1,
+   "family": "Item register",
+   "keys": [
+    "750",
+    "771"
+   ],
+   "words": [
+    "face",
+    "lever"
+   ],
+   "candidate_words": [
+    "herd",
+    "wedge",
+    "puzzle",
+    "smoke",
+    "face",
+    "wake",
+    "ski",
+    "pitch",
+    "slice",
+    "worm",
+    "flag",
+    "vista",
+    "lodge",
+    "thread",
+    "oven",
+    "vapor",
+    "score",
+    "lever",
+    "raft",
+    "steel",
+    "step",
+    "glue",
+    "cube",
+    "pedal",
+    "beet",
+    "lawn",
+    "blouse",
+    "satin",
+    "spice",
+    "range",
+    "wool",
+    "newspaper"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Item register:\nCustomer 750 chose the face.",
+     "crossed": "Item register:\nCustomer 771 chose the lever.\nCustomer 750 chose the face."
+    },
+    "1": {
+     "single": "Item register:\nCustomer 750 chose the lever.",
+     "crossed": "Item register:\nCustomer 771 chose the face.\nCustomer 750 chose the lever."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 750 choose?\nAnswer: the",
+    "\nWhich item did Customer 771 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Wind blew at dawn.",
+    "A cart rolled nearby.",
+    "A light flashed at dusk.",
+    "A tram stopped outside.",
+    "A clock ticked at dusk.",
+    "A clock ticked in town.",
+    "A tram stopped in town.",
+    "Wind blew at dusk.",
+    "A door opened at dawn.",
+    "A door opened outside.",
+    "A tram stopped at dawn.",
+    "A light flashed at dawn.",
+    "A bell rang outside.",
+    "A clock ticked at noon.",
+    "A tram stopped nearby.",
+    "Rain fell outside.",
+    "A clock ticked at dawn.",
+    "A cart rolled at dusk.",
+    "A tram stopped at dusk.",
+    "A door opened at dusk.",
+    "Wind blew at noon.",
+    "A clock ticked nearby.",
+    "Rain fell at noon.",
+    "A cart rolled in town.",
+    "A door opened nearby.",
+    "A clock ticked outside.",
+    "A light flashed in town.",
+    "A cart rolled at dawn.",
+    "A bell rang in town.",
+    "A door opened at noon.",
+    "A bell rang nearby.",
+    "A bell rang at noon."
+   ],
+   "competing_text": "Customer 901 chose the throne.",
+   "values": [
+    3460,
+    26613
+   ],
+   "candidates": [
+    56162,
+    61536,
+    23850,
+    15728,
+    3460,
+    14714,
+    27740,
+    9361,
+    15511,
+    33078,
+    5016,
+    37743,
+    57773,
+    4368,
+    22660,
+    36405,
+    5284,
+    26613,
+    50690,
+    9229,
+    2923,
+    36221,
+    22997,
+    46981,
+    46410,
+    34832,
+    92628,
+    74448,
+    40308,
+    2020,
+    37260,
+    16311
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     20,
+     15,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     22,
+     16,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      15,
+      14135,
+      279,
+      3460,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      16,
+      14135,
+      279,
+      26613,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      15,
+      14135,
+      279,
+      3460,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      15,
+      14135,
+      279,
+      26613,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      16,
+      14135,
+      279,
+      3460,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      15,
+      14135,
+      279,
+      26613,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     16,
+     14135,
+     279,
+     42176,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     16,
+     14135,
+     279,
+     42176,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     16,
+     14135,
+     279,
+     42176,
+     13
+    ]
+   }
+  },
+  {
+   "group": 2,
+   "family": "Packing record",
+   "keys": [
+    "735",
+    "761"
+   ],
+   "words": [
+    "halo",
+    "pedal"
+   ],
+   "candidate_words": [
+    "raft",
+    "halo",
+    "ranch",
+    "spice",
+    "pitch",
+    "bed",
+    "lever",
+    "vista",
+    "saw",
+    "teach",
+    "slice",
+    "head",
+    "vapor",
+    "thread",
+    "shadow",
+    "face",
+    "sack",
+    "pedal",
+    "ski",
+    "step",
+    "range",
+    "cube",
+    "office",
+    "glue",
+    "wash",
+    "packet",
+    "pole",
+    "herd",
+    "oven",
+    "wake",
+    "flag",
+    "lodge"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Packing record:\nCustomer 735 chose the halo.",
+     "crossed": "Packing record:\nCustomer 735 chose the halo.\nCustomer 761 chose the pedal."
+    },
+    "1": {
+     "single": "Packing record:\nCustomer 735 chose the pedal.",
+     "crossed": "Packing record:\nCustomer 735 chose the pedal.\nCustomer 761 chose the halo."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 735 choose?\nAnswer: the",
+    "\nWhich item did Customer 761 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A tram stopped at dawn.",
+    "A bell rang in town.",
+    "A light flashed at dusk.",
+    "A bell rang at dusk.",
+    "A bell rang outside.",
+    "A cart rolled at dawn.",
+    "Wind blew nearby.",
+    "A light flashed nearby.",
+    "A light flashed at noon.",
+    "A cart rolled outside.",
+    "A clock ticked in town.",
+    "Wind blew outside.",
+    "A door opened in town.",
+    "A clock ticked at noon.",
+    "A cart rolled nearby.",
+    "Wind blew at dawn.",
+    "A cart rolled at dusk.",
+    "A light flashed at dawn.",
+    "A bell rang at noon.",
+    "A door opened at dawn.",
+    "A tram stopped in town.",
+    "A tram stopped at dusk.",
+    "Rain fell at dusk.",
+    "A tram stopped nearby.",
+    "A clock ticked outside.",
+    "Wind blew in town.",
+    "A door opened nearby.",
+    "A tram stopped at noon.",
+    "A cart rolled in town.",
+    "A cart rolled at noon.",
+    "A clock ticked at dusk.",
+    "A light flashed in town."
+   ],
+   "competing_text": "Customer 902 chose the throne.",
+   "values": [
+    68318,
+    46981
+   ],
+   "candidates": [
+    50690,
+    68318,
+    36803,
+    40308,
+    9361,
+    4690,
+    26613,
+    37743,
+    5312,
+    4390,
+    15511,
+    1901,
+    36405,
+    4368,
+    12098,
+    3460,
+    50576,
+    46981,
+    27740,
+    2923,
+    2020,
+    22997,
+    4998,
+    36221,
+    11041,
+    9849,
+    24233,
+    56162,
+    22660,
+    14714,
+    5016,
+    57773
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     18,
+     20,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     21,
+     16,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      20,
+      14135,
+      279,
+      68318,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      20,
+      14135,
+      279,
+      68318,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      16,
+      14135,
+      279,
+      46981,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      20,
+      14135,
+      279,
+      46981,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      20,
+      14135,
+      279,
+      46981,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      16,
+      14135,
+      279,
+      68318,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     17,
+     14135,
+     279,
+     42176,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     17,
+     14135,
+     279,
+     42176,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     17,
+     14135,
+     279,
+     42176,
+     13
+    ]
+   }
+  },
+  {
+   "group": 3,
+   "family": "Evening list",
+   "keys": [
+    "862",
+    "728"
+   ],
+   "words": [
+    "vapor",
+    "steel"
+   ],
+   "candidate_words": [
+    "lodge",
+    "lawn",
+    "step",
+    "steel",
+    "saw",
+    "teach",
+    "spice",
+    "smoke",
+    "pedal",
+    "wedge",
+    "worm",
+    "face",
+    "packet",
+    "halo",
+    "pitch",
+    "office",
+    "vapor",
+    "wake",
+    "vista",
+    "sack",
+    "beet",
+    "raft",
+    "slice",
+    "puzzle",
+    "ranch",
+    "head",
+    "odor",
+    "satin",
+    "oven",
+    "flag",
+    "lever",
+    "newspaper"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Evening list:\nCustomer 862 chose the vapor.",
+     "crossed": "Evening list:\nCustomer 728 chose the steel.\nCustomer 862 chose the vapor."
+    },
+    "1": {
+     "single": "Evening list:\nCustomer 862 chose the steel.",
+     "crossed": "Evening list:\nCustomer 728 chose the vapor.\nCustomer 862 chose the steel."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 862 choose?\nAnswer: the",
+    "\nWhich item did Customer 728 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A tram stopped at dusk.",
+    "A door opened in town.",
+    "Rain fell at noon.",
+    "Rain fell at dawn.",
+    "A door opened at dawn.",
+    "A clock ticked nearby.",
+    "A cart rolled at noon.",
+    "A bell rang at noon.",
+    "A cart rolled outside.",
+    "A light flashed at dusk.",
+    "Wind blew at dawn.",
+    "A clock ticked at dawn.",
+    "A clock ticked at noon.",
+    "Wind blew in town.",
+    "A tram stopped in town.",
+    "A clock ticked in town.",
+    "Wind blew nearby.",
+    "A tram stopped outside.",
+    "A bell rang in town.",
+    "Wind blew at dusk.",
+    "A bell rang nearby.",
+    "A light flashed in town.",
+    "A cart rolled at dusk.",
+    "A cart rolled in town.",
+    "A bell rang at dawn.",
+    "A bell rang at dusk.",
+    "Rain fell at dusk.",
+    "Wind blew at noon.",
+    "A tram stopped nearby.",
+    "A cart rolled nearby.",
+    "A clock ticked outside.",
+    "Wind blew outside."
+   ],
+   "competing_text": "Customer 903 chose the throne.",
+   "values": [
+    36405,
+    9229
+   ],
+   "candidates": [
+    57773,
+    34832,
+    2923,
+    9229,
+    5312,
+    4390,
+    40308,
+    15728,
+    46981,
+    61536,
+    33078,
+    3460,
+    9849,
+    68318,
+    9361,
+    4998,
+    36405,
+    14714,
+    37743,
+    50576,
+    46410,
+    50690,
+    15511,
+    23850,
+    36803,
+    1901,
+    51218,
+    74448,
+    22660,
+    5016,
+    26613,
+    16311
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     21,
+     17,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     17,
+     23,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      17,
+      14135,
+      279,
+      36405,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      17,
+      23,
+      14135,
+      279,
+      9229,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      17,
+      14135,
+      279,
+      36405,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      17,
+      14135,
+      279,
+      9229,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      17,
+      23,
+      14135,
+      279,
+      36405,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      17,
+      14135,
+      279,
+      9229,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     18,
+     14135,
+     279,
+     42176,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     18,
+     14135,
+     279,
+     42176,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     18,
+     14135,
+     279,
+     42176,
+     13
+    ]
+   }
+  },
+  {
+   "group": 4,
+   "family": "Checkout ledger",
+   "keys": [
+    "739",
+    "759"
+   ],
+   "words": [
+    "beet",
+    "glue"
+   ],
+   "candidate_words": [
+    "shadow",
+    "slice",
+    "oven",
+    "office",
+    "halo",
+    "packet",
+    "range",
+    "beet",
+    "spice",
+    "herd",
+    "cube",
+    "face",
+    "lodge",
+    "bed",
+    "vapor",
+    "teach",
+    "wool",
+    "glue",
+    "steel",
+    "puzzle",
+    "lawn",
+    "pedal",
+    "flag",
+    "satin",
+    "pitch",
+    "ski",
+    "step",
+    "wedge",
+    "throne",
+    "theme",
+    "smoke",
+    "blouse"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Checkout ledger:\nCustomer 739 chose the beet.",
+     "crossed": "Checkout ledger:\nCustomer 739 chose the beet.\nCustomer 759 chose the glue."
+    },
+    "1": {
+     "single": "Checkout ledger:\nCustomer 739 chose the glue.",
+     "crossed": "Checkout ledger:\nCustomer 739 chose the glue.\nCustomer 759 chose the beet."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 739 choose?\nAnswer: the",
+    "\nWhich item did Customer 759 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A tram stopped at dusk.",
+    "Wind blew at dawn.",
+    "Rain fell outside.",
+    "A clock ticked in town.",
+    "Wind blew at noon.",
+    "A clock ticked at dawn.",
+    "A bell rang in town.",
+    "A light flashed nearby.",
+    "A tram stopped at noon.",
+    "A door opened outside.",
+    "A cart rolled at dusk.",
+    "A cart rolled in town.",
+    "Rain fell in town.",
+    "A clock ticked at dusk.",
+    "A cart rolled outside.",
+    "A tram stopped outside.",
+    "A tram stopped nearby.",
+    "A clock ticked nearby.",
+    "A light flashed at dawn.",
+    "A light flashed at dusk.",
+    "A bell rang nearby.",
+    "A door opened at dusk.",
+    "A clock ticked at noon.",
+    "A cart rolled at noon.",
+    "A light flashed at noon.",
+    "Rain fell at dawn.",
+    "Rain fell at noon.",
+    "Wind blew nearby.",
+    "A door opened in town.",
+    "A bell rang at dawn.",
+    "A bell rang at dusk.",
+    "A bell rang at noon."
+   ],
+   "competing_text": "Customer 904 chose the score.",
+   "values": [
+    46410,
+    36221
+   ],
+   "candidates": [
+    12098,
+    15511,
+    22660,
+    4998,
+    68318,
+    9849,
+    2020,
+    46410,
+    40308,
+    56162,
+    22997,
+    3460,
+    57773,
+    4690,
+    36405,
+    4390,
+    37260,
+    36221,
+    9229,
+    23850,
+    34832,
+    46981,
+    5016,
+    74448,
+    9361,
+    27740,
+    2923,
+    61536,
+    42176,
+    6697,
+    15728,
+    92628
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     18,
+     24,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     20,
+     24,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      24,
+      14135,
+      279,
+      46410,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      24,
+      14135,
+      279,
+      46410,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      24,
+      14135,
+      279,
+      36221,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      24,
+      14135,
+      279,
+      36221,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      24,
+      14135,
+      279,
+      36221,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      24,
+      14135,
+      279,
+      46410,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     19,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     19,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     19,
+     14135,
+     279,
+     5284,
+     13
+    ]
+   }
+  },
+  {
+   "group": 5,
+   "family": "Item register",
+   "keys": [
+    "864",
+    "883"
+   ],
+   "words": [
+    "sack",
+    "wedge"
+   ],
+   "candidate_words": [
+    "pedal",
+    "pitch",
+    "wedge",
+    "throne",
+    "cube",
+    "lodge",
+    "theme",
+    "flag",
+    "vapor",
+    "odor",
+    "blouse",
+    "steel",
+    "worm",
+    "oven",
+    "spice",
+    "sack",
+    "satin",
+    "vista",
+    "pole",
+    "raft",
+    "newspaper",
+    "score",
+    "office",
+    "face",
+    "slice",
+    "lever",
+    "wake",
+    "smoke",
+    "pile",
+    "range",
+    "wash",
+    "glue"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Item register:\nCustomer 864 chose the sack.",
+     "crossed": "Item register:\nCustomer 883 chose the wedge.\nCustomer 864 chose the sack."
+    },
+    "1": {
+     "single": "Item register:\nCustomer 864 chose the wedge.",
+     "crossed": "Item register:\nCustomer 883 chose the sack.\nCustomer 864 chose the wedge."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 864 choose?\nAnswer: the",
+    "\nWhich item did Customer 883 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A bell rang outside.",
+    "A cart rolled at dusk.",
+    "A bell rang nearby.",
+    "A door opened in town.",
+    "Wind blew nearby.",
+    "Wind blew at dawn.",
+    "Wind blew in town.",
+    "A light flashed at noon.",
+    "A cart rolled at noon.",
+    "A bell rang at noon.",
+    "Wind blew at dusk.",
+    "Wind blew outside.",
+    "A bell rang at dawn.",
+    "Rain fell nearby.",
+    "A tram stopped at dawn.",
+    "A door opened outside.",
+    "A light flashed in town.",
+    "Rain fell at noon.",
+    "A clock ticked in town.",
+    "A light flashed outside.",
+    "A tram stopped at dusk.",
+    "A door opened at dawn.",
+    "A door opened nearby.",
+    "A tram stopped at noon.",
+    "A clock ticked at noon.",
+    "A tram stopped nearby.",
+    "A cart rolled nearby.",
+    "Wind blew at noon.",
+    "A light flashed at dawn.",
+    "A door opened at dusk.",
+    "Rain fell outside.",
+    "A cart rolled at dawn."
+   ],
+   "competing_text": "Customer 905 chose the halo.",
+   "values": [
+    50576,
+    61536
+   ],
+   "candidates": [
+    46981,
+    9361,
+    61536,
+    42176,
+    22997,
+    57773,
+    6697,
+    5016,
+    36405,
+    51218,
+    92628,
+    9229,
+    33078,
+    22660,
+    40308,
+    50576,
+    74448,
+    37743,
+    24233,
+    50690,
+    16311,
+    5284,
+    4998,
+    3460,
+    15511,
+    26613,
+    14714,
+    15728,
+    25465,
+    2020,
+    11041,
+    36221
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     21,
+     19,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     23,
+     18,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      19,
+      14135,
+      279,
+      50576,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      18,
+      14135,
+      279,
+      61536,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      19,
+      14135,
+      279,
+      50576,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      19,
+      14135,
+      279,
+      61536,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      18,
+      14135,
+      279,
+      50576,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      19,
+      14135,
+      279,
+      61536,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     20,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     20,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     20,
+     14135,
+     279,
+     68318,
+     13
+    ]
+   }
+  },
+  {
+   "group": 6,
+   "family": "Packing record",
+   "keys": [
+    "781",
+    "837"
+   ],
+   "words": [
+    "step",
+    "cube"
+   ],
+   "candidate_words": [
+    "bed",
+    "throne",
+    "smoke",
+    "oven",
+    "sack",
+    "score",
+    "flag",
+    "raft",
+    "pole",
+    "step",
+    "lodge",
+    "wake",
+    "newspaper",
+    "cube",
+    "wash",
+    "face",
+    "blouse",
+    "vista",
+    "office",
+    "theme",
+    "ranch",
+    "slice",
+    "herd",
+    "beet",
+    "range",
+    "spice",
+    "thread",
+    "vapor",
+    "teach",
+    "steel",
+    "wool",
+    "pedal"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Packing record:\nCustomer 781 chose the step.",
+     "crossed": "Packing record:\nCustomer 781 chose the step.\nCustomer 837 chose the cube."
+    },
+    "1": {
+     "single": "Packing record:\nCustomer 781 chose the cube.",
+     "crossed": "Packing record:\nCustomer 781 chose the cube.\nCustomer 837 chose the step."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 781 choose?\nAnswer: the",
+    "\nWhich item did Customer 837 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Rain fell at dusk.",
+    "A light flashed in town.",
+    "A bell rang at dusk.",
+    "A cart rolled nearby.",
+    "A clock ticked at dawn.",
+    "Rain fell nearby.",
+    "Wind blew at dawn.",
+    "A clock ticked outside.",
+    "A tram stopped at noon.",
+    "A clock ticked at dusk.",
+    "Wind blew outside.",
+    "A light flashed at dawn.",
+    "A clock ticked nearby.",
+    "A door opened nearby.",
+    "A cart rolled at noon.",
+    "A tram stopped in town.",
+    "Rain fell at dawn.",
+    "A tram stopped nearby.",
+    "A tram stopped at dawn.",
+    "A bell rang at noon.",
+    "A cart rolled outside.",
+    "Wind blew at dusk.",
+    "A bell rang nearby.",
+    "Wind blew nearby.",
+    "A light flashed nearby.",
+    "A door opened at dawn.",
+    "A tram stopped at dusk.",
+    "A clock ticked at noon.",
+    "Rain fell outside.",
+    "A bell rang outside.",
+    "A cart rolled in town.",
+    "Rain fell in town."
+   ],
+   "competing_text": "Customer 906 chose the lever.",
+   "values": [
+    2923,
+    22997
+   ],
+   "candidates": [
+    4690,
+    42176,
+    15728,
+    22660,
+    50576,
+    5284,
+    5016,
+    50690,
+    24233,
+    2923,
+    57773,
+    14714,
+    16311,
+    22997,
+    11041,
+    3460,
+    92628,
+    37743,
+    4998,
+    6697,
+    36803,
+    15511,
+    56162,
+    46410,
+    2020,
+    40308,
+    4368,
+    36405,
+    4390,
+    9229,
+    37260,
+    46981
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     23,
+     16,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     18,
+     22,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      16,
+      14135,
+      279,
+      2923,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      16,
+      14135,
+      279,
+      2923,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      18,
+      22,
+      14135,
+      279,
+      22997,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      16,
+      14135,
+      279,
+      22997,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      16,
+      14135,
+      279,
+      22997,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      18,
+      22,
+      14135,
+      279,
+      2923,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     21,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     21,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     21,
+     14135,
+     279,
+     26613,
+     13
+    ]
+   }
+  },
+  {
+   "group": 7,
+   "family": "Evening list",
+   "keys": [
+    "838",
+    "738"
+   ],
+   "words": [
+    "raft",
+    "blouse"
+   ],
+   "candidate_words": [
+    "face",
+    "vapor",
+    "vista",
+    "worm",
+    "ski",
+    "slice",
+    "pile",
+    "step",
+    "wash",
+    "pole",
+    "throne",
+    "shadow",
+    "thread",
+    "flag",
+    "blouse",
+    "wake",
+    "ranch",
+    "bed",
+    "steel",
+    "puzzle",
+    "newspaper",
+    "lodge",
+    "wool",
+    "satin",
+    "sack",
+    "glue",
+    "packet",
+    "raft",
+    "oven",
+    "office",
+    "lever",
+    "beet"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Evening list:\nCustomer 838 chose the raft.",
+     "crossed": "Evening list:\nCustomer 738 chose the blouse.\nCustomer 838 chose the raft."
+    },
+    "1": {
+     "single": "Evening list:\nCustomer 838 chose the blouse.",
+     "crossed": "Evening list:\nCustomer 738 chose the raft.\nCustomer 838 chose the blouse."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 838 choose?\nAnswer: the",
+    "\nWhich item did Customer 738 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A cart rolled at dusk.",
+    "A tram stopped outside.",
+    "Rain fell nearby.",
+    "A cart rolled in town.",
+    "Wind blew at noon.",
+    "Rain fell at dusk.",
+    "A tram stopped at noon.",
+    "A light flashed at noon.",
+    "A clock ticked nearby.",
+    "A bell rang at dusk.",
+    "A clock ticked at dawn.",
+    "A light flashed nearby.",
+    "A light flashed at dusk.",
+    "A bell rang at noon.",
+    "A door opened at noon.",
+    "A light flashed in town.",
+    "Wind blew outside.",
+    "A bell rang nearby.",
+    "Rain fell in town.",
+    "A tram stopped nearby.",
+    "A door opened in town.",
+    "A bell rang outside.",
+    "A cart rolled outside.",
+    "Rain fell outside.",
+    "Wind blew at dusk.",
+    "A door opened at dusk.",
+    "A bell rang at dawn.",
+    "A door opened outside.",
+    "Rain fell at dawn.",
+    "A bell rang in town.",
+    "A cart rolled at noon.",
+    "Wind blew in town."
+   ],
+   "competing_text": "Customer 907 chose the score.",
+   "values": [
+    50690,
+    92628
+   ],
+   "candidates": [
+    3460,
+    36405,
+    37743,
+    33078,
+    27740,
+    15511,
+    25465,
+    2923,
+    11041,
+    24233,
+    42176,
+    12098,
+    4368,
+    5016,
+    92628,
+    14714,
+    36803,
+    4690,
+    9229,
+    23850,
+    16311,
+    57773,
+    37260,
+    74448,
+    50576,
+    36221,
+    9849,
+    50690,
+    22660,
+    4998,
+    26613,
+    46410
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     18,
+     23,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     18,
+     23,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      18,
+      23,
+      14135,
+      279,
+      50690,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      23,
+      14135,
+      279,
+      92628,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      18,
+      23,
+      14135,
+      279,
+      50690,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      18,
+      23,
+      14135,
+      279,
+      92628,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      23,
+      14135,
+      279,
+      50690,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      18,
+      23,
+      14135,
+      279,
+      92628,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     22,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     22,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     22,
+     14135,
+     279,
+     5284,
+     13
+    ]
+   }
+  },
+  {
+   "group": 8,
+   "family": "Checkout ledger",
+   "keys": [
+    "885",
+    "804"
+   ],
+   "words": [
+    "vista",
+    "theme"
+   ],
+   "candidate_words": [
+    "slice",
+    "satin",
+    "shadow",
+    "lever",
+    "raft",
+    "vista",
+    "thread",
+    "glue",
+    "wash",
+    "face",
+    "spice",
+    "teach",
+    "lodge",
+    "odor",
+    "office",
+    "cube",
+    "wake",
+    "step",
+    "worm",
+    "score",
+    "puzzle",
+    "blouse",
+    "oven",
+    "newspaper",
+    "pedal",
+    "wool",
+    "pitch",
+    "theme",
+    "beet",
+    "throne",
+    "bed",
+    "packet"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Checkout ledger:\nCustomer 885 chose the vista.",
+     "crossed": "Checkout ledger:\nCustomer 885 chose the vista.\nCustomer 804 chose the theme."
+    },
+    "1": {
+     "single": "Checkout ledger:\nCustomer 885 chose the theme.",
+     "crossed": "Checkout ledger:\nCustomer 885 chose the theme.\nCustomer 804 chose the vista."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 885 choose?\nAnswer: the",
+    "\nWhich item did Customer 804 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A cart rolled at dawn.",
+    "A tram stopped in town.",
+    "A light flashed at dusk.",
+    "Rain fell in town.",
+    "A door opened nearby.",
+    "Wind blew outside.",
+    "A light flashed outside.",
+    "A bell rang at dawn.",
+    "A door opened in town.",
+    "A bell rang in town.",
+    "A light flashed in town.",
+    "Rain fell outside.",
+    "A tram stopped at dawn.",
+    "A clock ticked at dawn.",
+    "Wind blew in town.",
+    "A bell rang at noon.",
+    "A light flashed at dawn.",
+    "A door opened at dawn.",
+    "Wind blew at dusk.",
+    "Rain fell at dusk.",
+    "A clock ticked at noon.",
+    "Rain fell at dawn.",
+    "A cart rolled outside.",
+    "A light flashed nearby.",
+    "A tram stopped at dusk.",
+    "Rain fell at noon.",
+    "A cart rolled nearby.",
+    "A clock ticked nearby.",
+    "A tram stopped nearby.",
+    "Wind blew nearby.",
+    "Rain fell nearby.",
+    "A bell rang nearby."
+   ],
+   "competing_text": "Customer 908 chose the halo.",
+   "values": [
+    37743,
+    6697
+   ],
+   "candidates": [
+    15511,
+    74448,
+    12098,
+    26613,
+    50690,
+    37743,
+    4368,
+    36221,
+    11041,
+    3460,
+    40308,
+    4390,
+    57773,
+    51218,
+    4998,
+    22997,
+    14714,
+    2923,
+    33078,
+    5284,
+    23850,
+    92628,
+    22660,
+    16311,
+    46981,
+    37260,
+    9361,
+    6697,
+    46410,
+    42176,
+    4690,
+    9849
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     23,
+     20,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     15,
+     19,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      20,
+      14135,
+      279,
+      37743,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      20,
+      14135,
+      279,
+      37743,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      15,
+      19,
+      14135,
+      279,
+      6697,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      20,
+      14135,
+      279,
+      6697,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      20,
+      14135,
+      279,
+      6697,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      15,
+      19,
+      14135,
+      279,
+      37743,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     23,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     23,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     23,
+     14135,
+     279,
+     68318,
+     13
+    ]
+   }
+  },
+  {
+   "group": 9,
+   "family": "Item register",
+   "keys": [
+    "844",
+    "821"
+   ],
+   "words": [
+    "spice",
+    "wash"
+   ],
+   "candidate_words": [
+    "puzzle",
+    "worm",
+    "oven",
+    "throne",
+    "thread",
+    "step",
+    "wash",
+    "shadow",
+    "smoke",
+    "beet",
+    "flag",
+    "newspaper",
+    "raft",
+    "packet",
+    "cube",
+    "theme",
+    "lever",
+    "ranch",
+    "pitch",
+    "vista",
+    "blouse",
+    "ski",
+    "face",
+    "satin",
+    "bed",
+    "range",
+    "sack",
+    "steel",
+    "wool",
+    "odor",
+    "spice",
+    "lodge"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Item register:\nCustomer 844 chose the spice.",
+     "crossed": "Item register:\nCustomer 821 chose the wash.\nCustomer 844 chose the spice."
+    },
+    "1": {
+     "single": "Item register:\nCustomer 844 chose the wash.",
+     "crossed": "Item register:\nCustomer 821 chose the spice.\nCustomer 844 chose the wash."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 844 choose?\nAnswer: the",
+    "\nWhich item did Customer 821 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Wind blew in town.",
+    "A bell rang at dusk.",
+    "Rain fell at dusk.",
+    "Rain fell outside.",
+    "Rain fell at dawn.",
+    "A bell rang outside.",
+    "A door opened outside.",
+    "Wind blew at noon.",
+    "A door opened at dusk.",
+    "A clock ticked nearby.",
+    "A cart rolled at dawn.",
+    "A cart rolled outside.",
+    "A tram stopped nearby.",
+    "A cart rolled in town.",
+    "A door opened nearby.",
+    "Rain fell nearby.",
+    "A clock ticked in town.",
+    "A cart rolled nearby.",
+    "A clock ticked at noon.",
+    "A clock ticked outside.",
+    "A tram stopped in town.",
+    "A bell rang in town.",
+    "Wind blew nearby.",
+    "A bell rang nearby.",
+    "A door opened in town.",
+    "Rain fell at noon.",
+    "A door opened at dawn.",
+    "Wind blew outside.",
+    "A light flashed at noon.",
+    "A light flashed at dusk.",
+    "Rain fell in town.",
+    "A cart rolled at noon."
+   ],
+   "competing_text": "Customer 909 chose the score.",
+   "values": [
+    40308,
+    11041
+   ],
+   "candidates": [
+    23850,
+    33078,
+    22660,
+    42176,
+    4368,
+    2923,
+    11041,
+    12098,
+    15728,
+    46410,
+    5016,
+    16311,
+    50690,
+    9849,
+    22997,
+    6697,
+    26613,
+    36803,
+    9361,
+    37743,
+    92628,
+    27740,
+    3460,
+    74448,
+    4690,
+    2020,
+    50576,
+    9229,
+    37260,
+    51218,
+    40308,
+    57773
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     19,
+     19,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     17,
+     16,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      19,
+      19,
+      14135,
+      279,
+      40308,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      16,
+      14135,
+      279,
+      11041,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      19,
+      19,
+      14135,
+      279,
+      40308,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      19,
+      19,
+      14135,
+      279,
+      11041,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      16,
+      14135,
+      279,
+      40308,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      19,
+      19,
+      14135,
+      279,
+      11041,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     15,
+     24,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     15,
+     24,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     15,
+     24,
+     14135,
+     279,
+     5284,
+     13
+    ]
+   }
+  },
+  {
+   "group": 10,
+   "family": "Packing record",
+   "keys": [
+    "828",
+    "767"
+   ],
+   "words": [
+    "shadow",
+    "worm"
+   ],
+   "candidate_words": [
+    "pedal",
+    "worm",
+    "vista",
+    "wake",
+    "smoke",
+    "herd",
+    "ranch",
+    "thread",
+    "ski",
+    "satin",
+    "pole",
+    "raft",
+    "sack",
+    "throne",
+    "oven",
+    "spice",
+    "step",
+    "glue",
+    "lodge",
+    "office",
+    "slice",
+    "cube",
+    "head",
+    "vapor",
+    "face",
+    "pitch",
+    "wash",
+    "shadow",
+    "wool",
+    "packet",
+    "steel",
+    "range"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Packing record:\nCustomer 828 chose the shadow.",
+     "crossed": "Packing record:\nCustomer 828 chose the shadow.\nCustomer 767 chose the worm."
+    },
+    "1": {
+     "single": "Packing record:\nCustomer 828 chose the worm.",
+     "crossed": "Packing record:\nCustomer 828 chose the worm.\nCustomer 767 chose the shadow."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 828 choose?\nAnswer: the",
+    "\nWhich item did Customer 767 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A bell rang at dawn.",
+    "A light flashed at dawn.",
+    "A cart rolled at dawn.",
+    "A door opened at dawn.",
+    "A light flashed nearby.",
+    "Rain fell nearby.",
+    "Wind blew in town.",
+    "Wind blew at dusk.",
+    "Wind blew outside.",
+    "A bell rang at dusk.",
+    "Rain fell at noon.",
+    "A light flashed at noon.",
+    "Rain fell outside.",
+    "A bell rang outside.",
+    "A door opened at dusk.",
+    "A cart rolled outside.",
+    "A clock ticked at dusk.",
+    "A tram stopped at dusk.",
+    "A cart rolled at dusk.",
+    "A bell rang in town.",
+    "A tram stopped in town.",
+    "A cart rolled nearby.",
+    "Rain fell at dawn.",
+    "A bell rang nearby.",
+    "A tram stopped at noon.",
+    "A cart rolled in town.",
+    "A tram stopped at dawn.",
+    "A light flashed in town.",
+    "A clock ticked outside.",
+    "A door opened in town.",
+    "Wind blew nearby.",
+    "A cart rolled at noon."
+   ],
+   "competing_text": "Customer 910 chose the score.",
+   "values": [
+    12098,
+    33078
+   ],
+   "candidates": [
+    46981,
+    33078,
+    37743,
+    14714,
+    15728,
+    56162,
+    36803,
+    4368,
+    27740,
+    74448,
+    24233,
+    50690,
+    50576,
+    42176,
+    22660,
+    40308,
+    2923,
+    36221,
+    57773,
+    4998,
+    15511,
+    22997,
+    1901,
+    36405,
+    3460,
+    9361,
+    11041,
+    12098,
+    37260,
+    9849,
+    9229,
+    2020
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     17,
+     23,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     21,
+     22,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      23,
+      14135,
+      279,
+      12098,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      23,
+      14135,
+      279,
+      12098,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      22,
+      14135,
+      279,
+      33078,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      23,
+      14135,
+      279,
+      33078,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      23,
+      14135,
+      279,
+      33078,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      22,
+      14135,
+      279,
+      12098,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     15,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     15,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     15,
+     14135,
+     279,
+     5284,
+     13
+    ]
+   }
+  },
+  {
+   "group": 11,
+   "family": "Evening list",
+   "keys": [
+    "753",
+    "794"
+   ],
+   "words": [
+    "pile",
+    "wake"
+   ],
+   "candidate_words": [
+    "score",
+    "wedge",
+    "shadow",
+    "pile",
+    "ski",
+    "packet",
+    "herd",
+    "odor",
+    "thread",
+    "sack",
+    "saw",
+    "lawn",
+    "pedal",
+    "teach",
+    "steel",
+    "bed",
+    "puzzle",
+    "office",
+    "raft",
+    "wake",
+    "spice",
+    "step",
+    "vapor",
+    "worm",
+    "flag",
+    "lever",
+    "face",
+    "range",
+    "head",
+    "throne",
+    "newspaper",
+    "oven"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Evening list:\nCustomer 753 chose the pile.",
+     "crossed": "Evening list:\nCustomer 794 chose the wake.\nCustomer 753 chose the pile."
+    },
+    "1": {
+     "single": "Evening list:\nCustomer 753 chose the wake.",
+     "crossed": "Evening list:\nCustomer 794 chose the pile.\nCustomer 753 chose the wake."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 753 choose?\nAnswer: the",
+    "\nWhich item did Customer 794 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Wind blew outside.",
+    "A clock ticked at noon.",
+    "A cart rolled at dusk.",
+    "A cart rolled outside.",
+    "A clock ticked in town.",
+    "A tram stopped nearby.",
+    "A clock ticked nearby.",
+    "A light flashed in town.",
+    "A tram stopped at dawn.",
+    "A tram stopped at dusk.",
+    "A cart rolled at dawn.",
+    "A bell rang outside.",
+    "Rain fell at noon.",
+    "A tram stopped in town.",
+    "A cart rolled nearby.",
+    "A door opened at dawn.",
+    "A tram stopped outside.",
+    "A light flashed outside.",
+    "Rain fell at dusk.",
+    "A tram stopped at noon.",
+    "A bell rang in town.",
+    "Rain fell outside.",
+    "Wind blew nearby.",
+    "A door opened outside.",
+    "A light flashed at dawn.",
+    "A door opened nearby.",
+    "Wind blew at dusk.",
+    "A door opened at dusk.",
+    "Rain fell in town.",
+    "A light flashed nearby.",
+    "A bell rang at noon.",
+    "A clock ticked at dusk."
+   ],
+   "competing_text": "Customer 911 chose the halo.",
+   "values": [
+    25465,
+    14714
+   ],
+   "candidates": [
+    5284,
+    61536,
+    12098,
+    25465,
+    27740,
+    9849,
+    56162,
+    51218,
+    4368,
+    50576,
+    5312,
+    34832,
+    46981,
+    4390,
+    9229,
+    4690,
+    23850,
+    4998,
+    50690,
+    14714,
+    40308,
+    2923,
+    36405,
+    33078,
+    5016,
+    26613,
+    3460,
+    2020,
+    1901,
+    42176,
+    16311,
+    22660
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     20,
+     18,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     24,
+     19,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      18,
+      14135,
+      279,
+      25465,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      24,
+      19,
+      14135,
+      279,
+      14714,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      18,
+      14135,
+      279,
+      25465,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      18,
+      14135,
+      279,
+      14714,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      24,
+      19,
+      14135,
+      279,
+      25465,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      20,
+      18,
+      14135,
+      279,
+      14714,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     16,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     16,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     16,
+     14135,
+     279,
+     68318,
+     13
+    ]
+   }
+  },
+  {
+   "group": 12,
+   "family": "Checkout ledger",
+   "keys": [
+    "745",
+    "832"
+   ],
+   "words": [
+    "satin",
+    "newspaper"
+   ],
+   "candidate_words": [
+    "packet",
+    "range",
+    "theme",
+    "wake",
+    "throne",
+    "steel",
+    "odor",
+    "wool",
+    "sack",
+    "raft",
+    "vista",
+    "lodge",
+    "wedge",
+    "score",
+    "satin",
+    "pole",
+    "herd",
+    "ski",
+    "newspaper",
+    "pedal",
+    "spice",
+    "blouse",
+    "pitch",
+    "halo",
+    "step",
+    "thread",
+    "wash",
+    "slice",
+    "worm",
+    "glue",
+    "smoke",
+    "face"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Checkout ledger:\nCustomer 745 chose the satin.",
+     "crossed": "Checkout ledger:\nCustomer 745 chose the satin.\nCustomer 832 chose the newspaper."
+    },
+    "1": {
+     "single": "Checkout ledger:\nCustomer 745 chose the newspaper.",
+     "crossed": "Checkout ledger:\nCustomer 745 chose the newspaper.\nCustomer 832 chose the satin."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 745 choose?\nAnswer: the",
+    "\nWhich item did Customer 832 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A cart rolled at dusk.",
+    "A door opened at noon.",
+    "Rain fell outside.",
+    "A clock ticked in town.",
+    "A tram stopped in town.",
+    "Rain fell at dusk.",
+    "A light flashed nearby.",
+    "A cart rolled at noon.",
+    "A cart rolled in town.",
+    "A tram stopped at noon.",
+    "A bell rang at dusk.",
+    "A clock ticked at dusk.",
+    "Rain fell at dawn.",
+    "A cart rolled outside.",
+    "A door opened in town.",
+    "A bell rang nearby.",
+    "A door opened at dusk.",
+    "A bell rang at dawn.",
+    "A bell rang outside.",
+    "A clock ticked nearby.",
+    "A door opened at dawn.",
+    "A tram stopped at dawn.",
+    "A door opened nearby.",
+    "A clock ticked at dawn.",
+    "Wind blew nearby.",
+    "A bell rang in town.",
+    "A light flashed in town.",
+    "A bell rang at noon.",
+    "Wind blew at dawn.",
+    "A clock ticked outside.",
+    "A light flashed at dawn.",
+    "Wind blew at noon."
+   ],
+   "competing_text": "Customer 912 chose the lever.",
+   "values": [
+    74448,
+    16311
+   ],
+   "candidates": [
+    9849,
+    2020,
+    6697,
+    14714,
+    42176,
+    9229,
+    51218,
+    37260,
+    50576,
+    50690,
+    37743,
+    57773,
+    61536,
+    5284,
+    74448,
+    24233,
+    56162,
+    27740,
+    16311,
+    46981,
+    40308,
+    92628,
+    9361,
+    68318,
+    2923,
+    4368,
+    11041,
+    15511,
+    33078,
+    36221,
+    15728,
+    3460
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     19,
+     20,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     18,
+     17,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      19,
+      20,
+      14135,
+      279,
+      74448,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      19,
+      20,
+      14135,
+      279,
+      74448,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      18,
+      17,
+      14135,
+      279,
+      16311,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      19,
+      20,
+      14135,
+      279,
+      16311,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      19,
+      20,
+      14135,
+      279,
+      16311,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      18,
+      17,
+      14135,
+      279,
+      74448,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     17,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     17,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     17,
+     14135,
+     279,
+     26613,
+     13
+    ]
+   }
+  },
+  {
+   "group": 13,
+   "family": "Item register",
+   "keys": [
+    "882",
+    "760"
+   ],
+   "words": [
+    "thread",
+    "oven"
+   ],
+   "candidate_words": [
+    "newspaper",
+    "wedge",
+    "lever",
+    "saw",
+    "head",
+    "wool",
+    "lawn",
+    "bed",
+    "theme",
+    "flag",
+    "worm",
+    "oven",
+    "puzzle",
+    "throne",
+    "ranch",
+    "packet",
+    "sack",
+    "step",
+    "pile",
+    "raft",
+    "wake",
+    "cube",
+    "spice",
+    "pitch",
+    "smoke",
+    "lodge",
+    "thread",
+    "range",
+    "office",
+    "wash",
+    "score",
+    "face"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Item register:\nCustomer 882 chose the thread.",
+     "crossed": "Item register:\nCustomer 760 chose the oven.\nCustomer 882 chose the thread."
+    },
+    "1": {
+     "single": "Item register:\nCustomer 882 chose the oven.",
+     "crossed": "Item register:\nCustomer 760 chose the thread.\nCustomer 882 chose the oven."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 882 choose?\nAnswer: the",
+    "\nWhich item did Customer 760 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A door opened at dawn.",
+    "A light flashed at dusk.",
+    "A door opened at dusk.",
+    "A cart rolled nearby.",
+    "Wind blew outside.",
+    "A clock ticked at noon.",
+    "A light flashed in town.",
+    "A clock ticked in town.",
+    "A light flashed at dawn.",
+    "A tram stopped at noon.",
+    "A door opened in town.",
+    "Wind blew nearby.",
+    "A bell rang in town.",
+    "Rain fell at dusk.",
+    "Wind blew in town.",
+    "Rain fell at dawn.",
+    "A tram stopped in town.",
+    "Wind blew at dawn.",
+    "A light flashed nearby.",
+    "A door opened nearby.",
+    "A clock ticked outside.",
+    "A cart rolled at dusk.",
+    "A cart rolled in town.",
+    "A clock ticked at dawn.",
+    "Rain fell at noon.",
+    "Wind blew at noon.",
+    "A bell rang at noon.",
+    "A tram stopped outside.",
+    "A clock ticked at dusk.",
+    "A tram stopped at dusk.",
+    "Rain fell outside.",
+    "A cart rolled at dawn."
+   ],
+   "competing_text": "Customer 913 chose the halo.",
+   "values": [
+    4368,
+    22660
+   ],
+   "candidates": [
+    16311,
+    61536,
+    26613,
+    5312,
+    1901,
+    37260,
+    34832,
+    4690,
+    6697,
+    5016,
+    33078,
+    22660,
+    23850,
+    42176,
+    36803,
+    9849,
+    50576,
+    2923,
+    25465,
+    50690,
+    14714,
+    22997,
+    40308,
+    9361,
+    15728,
+    57773,
+    4368,
+    2020,
+    4998,
+    11041,
+    5284,
+    3460
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     23,
+     17,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     21,
+     15,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      17,
+      14135,
+      279,
+      4368,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      15,
+      14135,
+      279,
+      22660,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      17,
+      14135,
+      279,
+      4368,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      17,
+      14135,
+      279,
+      22660,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      21,
+      15,
+      14135,
+      279,
+      4368,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      17,
+      14135,
+      279,
+      22660,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     18,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     18,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     18,
+     14135,
+     279,
+     68318,
+     13
+    ]
+   }
+  },
+  {
+   "group": 14,
+   "family": "Packing record",
+   "keys": [
+    "818",
+    "785"
+   ],
+   "words": [
+    "flag",
+    "head"
+   ],
+   "candidate_words": [
+    "score",
+    "head",
+    "teach",
+    "packet",
+    "raft",
+    "theme",
+    "lodge",
+    "face",
+    "wash",
+    "halo",
+    "herd",
+    "wedge",
+    "satin",
+    "range",
+    "wool",
+    "slice",
+    "ski",
+    "newspaper",
+    "beet",
+    "lever",
+    "step",
+    "office",
+    "pile",
+    "throne",
+    "odor",
+    "ranch",
+    "cube",
+    "flag",
+    "spice",
+    "pole",
+    "pedal",
+    "thread"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Packing record:\nCustomer 818 chose the flag.",
+     "crossed": "Packing record:\nCustomer 818 chose the flag.\nCustomer 785 chose the head."
+    },
+    "1": {
+     "single": "Packing record:\nCustomer 818 chose the head.",
+     "crossed": "Packing record:\nCustomer 818 chose the head.\nCustomer 785 chose the flag."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 818 choose?\nAnswer: the",
+    "\nWhich item did Customer 785 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A clock ticked at noon.",
+    "A cart rolled at dawn.",
+    "A tram stopped at dawn.",
+    "A tram stopped nearby.",
+    "Rain fell outside.",
+    "Rain fell at noon.",
+    "A tram stopped at dusk.",
+    "A cart rolled nearby.",
+    "A tram stopped in town.",
+    "A clock ticked at dusk.",
+    "A light flashed nearby.",
+    "A light flashed at dusk.",
+    "A bell rang nearby.",
+    "A cart rolled in town.",
+    "A light flashed in town.",
+    "A light flashed outside.",
+    "Wind blew outside.",
+    "A cart rolled outside.",
+    "Wind blew at dusk.",
+    "A bell rang at noon.",
+    "A light flashed at noon.",
+    "Rain fell at dusk.",
+    "A clock ticked outside.",
+    "Wind blew in town.",
+    "A clock ticked in town.",
+    "A door opened in town.",
+    "Wind blew at noon.",
+    "A tram stopped outside.",
+    "A door opened at dawn.",
+    "A bell rang in town.",
+    "Rain fell in town.",
+    "A clock ticked nearby."
+   ],
+   "competing_text": "Customer 914 chose the vapor.",
+   "values": [
+    5016,
+    1901
+   ],
+   "candidates": [
+    5284,
+    1901,
+    4390,
+    9849,
+    50690,
+    6697,
+    57773,
+    3460,
+    11041,
+    68318,
+    56162,
+    61536,
+    74448,
+    2020,
+    37260,
+    15511,
+    27740,
+    16311,
+    46410,
+    26613,
+    2923,
+    4998,
+    25465,
+    42176,
+    51218,
+    36803,
+    22997,
+    5016,
+    40308,
+    24233,
+    46981,
+    4368
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     16,
+     23,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     23,
+     20,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      16,
+      23,
+      14135,
+      279,
+      5016,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      16,
+      23,
+      14135,
+      279,
+      5016,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      20,
+      14135,
+      279,
+      1901,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      16,
+      23,
+      14135,
+      279,
+      1901,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      16,
+      23,
+      14135,
+      279,
+      1901,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      20,
+      14135,
+      279,
+      5016,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     19,
+     14135,
+     279,
+     36405,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     19,
+     14135,
+     279,
+     36405,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     19,
+     14135,
+     279,
+     36405,
+     13
+    ]
+   }
+  },
+  {
+   "group": 15,
+   "family": "Evening list",
+   "keys": [
+    "806",
+    "734"
+   ],
+   "words": [
+    "pole",
+    "odor"
+   ],
+   "candidate_words": [
+    "smoke",
+    "ranch",
+    "spice",
+    "blouse",
+    "wake",
+    "pole",
+    "throne",
+    "satin",
+    "ski",
+    "thread",
+    "shadow",
+    "bed",
+    "lever",
+    "vista",
+    "glue",
+    "theme",
+    "wool",
+    "cube",
+    "lodge",
+    "step",
+    "lawn",
+    "herd",
+    "teach",
+    "wash",
+    "head",
+    "pedal",
+    "pitch",
+    "packet",
+    "newspaper",
+    "odor",
+    "vapor",
+    "score"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Evening list:\nCustomer 806 chose the pole.",
+     "crossed": "Evening list:\nCustomer 734 chose the odor.\nCustomer 806 chose the pole."
+    },
+    "1": {
+     "single": "Evening list:\nCustomer 806 chose the odor.",
+     "crossed": "Evening list:\nCustomer 734 chose the pole.\nCustomer 806 chose the odor."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 806 choose?\nAnswer: the",
+    "\nWhich item did Customer 734 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A light flashed outside.",
+    "A door opened outside.",
+    "Rain fell at noon.",
+    "Wind blew in town.",
+    "A light flashed at dawn.",
+    "A clock ticked at dawn.",
+    "A cart rolled at noon.",
+    "Wind blew at dawn.",
+    "A tram stopped in town.",
+    "A tram stopped at dusk.",
+    "A clock ticked nearby.",
+    "Rain fell at dusk.",
+    "Wind blew nearby.",
+    "A tram stopped outside.",
+    "A door opened nearby.",
+    "A clock ticked outside.",
+    "A bell rang at dawn.",
+    "Rain fell nearby.",
+    "A light flashed nearby.",
+    "A clock ticked at noon.",
+    "Wind blew at noon.",
+    "Rain fell at dawn.",
+    "A light flashed at noon.",
+    "A bell rang at dusk.",
+    "A cart rolled outside.",
+    "A light flashed in town.",
+    "A bell rang at noon.",
+    "A cart rolled at dawn.",
+    "A tram stopped nearby.",
+    "A cart rolled in town.",
+    "A door opened at noon.",
+    "A cart rolled at dusk."
+   ],
+   "competing_text": "Customer 915 chose the face.",
+   "values": [
+    24233,
+    51218
+   ],
+   "candidates": [
+    15728,
+    36803,
+    40308,
+    92628,
+    14714,
+    24233,
+    42176,
+    74448,
+    27740,
+    4368,
+    12098,
+    4690,
+    26613,
+    37743,
+    36221,
+    6697,
+    37260,
+    22997,
+    57773,
+    2923,
+    34832,
+    56162,
+    4390,
+    11041,
+    1901,
+    46981,
+    9361,
+    9849,
+    16311,
+    51218,
+    36405,
+    5284
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     15,
+     21,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     18,
+     19,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      15,
+      21,
+      14135,
+      279,
+      24233,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      19,
+      14135,
+      279,
+      51218,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      15,
+      21,
+      14135,
+      279,
+      24233,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      15,
+      21,
+      14135,
+      279,
+      51218,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      19,
+      14135,
+      279,
+      24233,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      15,
+      21,
+      14135,
+      279,
+      51218,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     20,
+     14135,
+     279,
+     3460,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     20,
+     14135,
+     279,
+     3460,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     20,
+     14135,
+     279,
+     3460,
+     13
+    ]
+   }
+  },
+  {
+   "group": 16,
+   "family": "Checkout ledger",
+   "keys": [
+    "774",
+    "773"
+   ],
+   "words": [
+    "wool",
+    "saw"
+   ],
+   "candidate_words": [
+    "worm",
+    "office",
+    "spice",
+    "throne",
+    "wool",
+    "teach",
+    "face",
+    "pedal",
+    "theme",
+    "ski",
+    "pile",
+    "newspaper",
+    "lodge",
+    "herd",
+    "wedge",
+    "bed",
+    "odor",
+    "vista",
+    "thread",
+    "packet",
+    "raft",
+    "range",
+    "saw",
+    "cube",
+    "step",
+    "glue",
+    "ranch",
+    "lawn",
+    "wash",
+    "slice",
+    "steel",
+    "halo"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Checkout ledger:\nCustomer 774 chose the wool.",
+     "crossed": "Checkout ledger:\nCustomer 774 chose the wool.\nCustomer 773 chose the saw."
+    },
+    "1": {
+     "single": "Checkout ledger:\nCustomer 774 chose the saw.",
+     "crossed": "Checkout ledger:\nCustomer 774 chose the saw.\nCustomer 773 chose the wool."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 774 choose?\nAnswer: the",
+    "\nWhich item did Customer 773 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A clock ticked outside.",
+    "A bell rang at dusk.",
+    "A door opened nearby.",
+    "A tram stopped at dawn.",
+    "Rain fell in town.",
+    "Rain fell outside.",
+    "A clock ticked at noon.",
+    "Wind blew at dawn.",
+    "A door opened in town.",
+    "A bell rang outside.",
+    "A light flashed in town.",
+    "A tram stopped at dusk.",
+    "Rain fell at dusk.",
+    "A light flashed at noon.",
+    "A tram stopped outside.",
+    "A bell rang nearby.",
+    "A door opened outside.",
+    "Wind blew at dusk.",
+    "Rain fell nearby.",
+    "A tram stopped in town.",
+    "A clock ticked in town.",
+    "A light flashed outside.",
+    "A clock ticked nearby.",
+    "Rain fell at dawn.",
+    "A cart rolled nearby.",
+    "A cart rolled at dusk.",
+    "A tram stopped at noon.",
+    "Rain fell at noon.",
+    "Wind blew in town.",
+    "A cart rolled in town.",
+    "A clock ticked at dawn.",
+    "Wind blew nearby."
+   ],
+   "competing_text": "Customer 916 chose the score.",
+   "values": [
+    37260,
+    5312
+   ],
+   "candidates": [
+    33078,
+    4998,
+    40308,
+    42176,
+    37260,
+    4390,
+    3460,
+    46981,
+    6697,
+    27740,
+    25465,
+    16311,
+    57773,
+    56162,
+    61536,
+    4690,
+    51218,
+    37743,
+    4368,
+    9849,
+    50690,
+    2020,
+    5312,
+    22997,
+    2923,
+    36221,
+    36803,
+    34832,
+    11041,
+    15511,
+    9229,
+    68318
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     22,
+     19,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     22,
+     18,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      19,
+      14135,
+      279,
+      37260,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      19,
+      14135,
+      279,
+      37260,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      18,
+      14135,
+      279,
+      5312,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      19,
+      14135,
+      279,
+      5312,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      19,
+      14135,
+      279,
+      5312,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      18,
+      14135,
+      279,
+      37260,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     21,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     21,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     21,
+     14135,
+     279,
+     5284,
+     13
+    ]
+   }
+  },
+  {
+   "group": 17,
+   "family": "Item register",
+   "keys": [
+    "816",
+    "727"
+   ],
+   "words": [
+    "teach",
+    "ranch"
+   ],
+   "candidate_words": [
+    "wake",
+    "wash",
+    "flag",
+    "lodge",
+    "office",
+    "wool",
+    "shadow",
+    "teach",
+    "odor",
+    "beet",
+    "throne",
+    "ski",
+    "oven",
+    "slice",
+    "vista",
+    "step",
+    "theme",
+    "steel",
+    "score",
+    "pedal",
+    "glue",
+    "face",
+    "worm",
+    "ranch",
+    "satin",
+    "wedge",
+    "pile",
+    "puzzle",
+    "vapor",
+    "halo",
+    "pole",
+    "sack"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Item register:\nCustomer 816 chose the teach.",
+     "crossed": "Item register:\nCustomer 727 chose the ranch.\nCustomer 816 chose the teach."
+    },
+    "1": {
+     "single": "Item register:\nCustomer 816 chose the ranch.",
+     "crossed": "Item register:\nCustomer 727 chose the teach.\nCustomer 816 chose the ranch."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 816 choose?\nAnswer: the",
+    "\nWhich item did Customer 727 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A tram stopped nearby.",
+    "Wind blew at dusk.",
+    "A cart rolled outside.",
+    "A bell rang at dusk.",
+    "A tram stopped outside.",
+    "A light flashed at noon.",
+    "A door opened in town.",
+    "A cart rolled at noon.",
+    "Wind blew at dawn.",
+    "A clock ticked at noon.",
+    "A light flashed nearby.",
+    "A clock ticked at dusk.",
+    "Rain fell at dawn.",
+    "Wind blew at noon.",
+    "A clock ticked outside.",
+    "A clock ticked nearby.",
+    "Wind blew nearby.",
+    "A clock ticked at dawn.",
+    "A tram stopped at dusk.",
+    "Rain fell in town.",
+    "A clock ticked in town.",
+    "A cart rolled nearby.",
+    "A tram stopped in town.",
+    "Rain fell at dusk.",
+    "A cart rolled at dusk.",
+    "A cart rolled at dawn.",
+    "A cart rolled in town.",
+    "A door opened at noon.",
+    "Rain fell nearby.",
+    "A door opened outside.",
+    "A bell rang in town.",
+    "A door opened nearby."
+   ],
+   "competing_text": "Customer 917 chose the lever.",
+   "values": [
+    4390,
+    36803
+   ],
+   "candidates": [
+    14714,
+    11041,
+    5016,
+    57773,
+    4998,
+    37260,
+    12098,
+    4390,
+    51218,
+    46410,
+    42176,
+    27740,
+    22660,
+    15511,
+    37743,
+    2923,
+    6697,
+    9229,
+    5284,
+    46981,
+    36221,
+    3460,
+    33078,
+    36803,
+    74448,
+    61536,
+    25465,
+    23850,
+    36405,
+    68318,
+    24233,
+    50576
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     16,
+     21,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     17,
+     22,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      16,
+      21,
+      14135,
+      279,
+      4390,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      17,
+      22,
+      14135,
+      279,
+      36803,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      16,
+      21,
+      14135,
+      279,
+      4390,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      16,
+      21,
+      14135,
+      279,
+      36803,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      17,
+      22,
+      14135,
+      279,
+      4390,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      16,
+      21,
+      14135,
+      279,
+      36803,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     22,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     22,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     22,
+     14135,
+     279,
+     26613,
+     13
+    ]
+   }
+  },
+  {
+   "group": 18,
+   "family": "Packing record",
+   "keys": [
+    "730",
+    "719"
+   ],
+   "words": [
+    "packet",
+    "herd"
+   ],
+   "candidate_words": [
+    "beet",
+    "puzzle",
+    "office",
+    "vapor",
+    "slice",
+    "pitch",
+    "shadow",
+    "blouse",
+    "range",
+    "face",
+    "theme",
+    "lever",
+    "bed",
+    "cube",
+    "flag",
+    "pedal",
+    "teach",
+    "herd",
+    "worm",
+    "pile",
+    "sack",
+    "step",
+    "wake",
+    "ranch",
+    "thread",
+    "raft",
+    "lawn",
+    "packet",
+    "smoke",
+    "score",
+    "halo",
+    "steel"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Packing record:\nCustomer 730 chose the packet.",
+     "crossed": "Packing record:\nCustomer 730 chose the packet.\nCustomer 719 chose the herd."
+    },
+    "1": {
+     "single": "Packing record:\nCustomer 730 chose the herd.",
+     "crossed": "Packing record:\nCustomer 730 chose the herd.\nCustomer 719 chose the packet."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 730 choose?\nAnswer: the",
+    "\nWhich item did Customer 719 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A cart rolled at dusk.",
+    "Wind blew at dusk.",
+    "A clock ticked at noon.",
+    "A cart rolled in town.",
+    "A door opened in town.",
+    "A clock ticked outside.",
+    "Wind blew at dawn.",
+    "Wind blew in town.",
+    "A clock ticked at dusk.",
+    "A tram stopped nearby.",
+    "A cart rolled at dawn.",
+    "A bell rang outside.",
+    "Rain fell at dusk.",
+    "A light flashed outside.",
+    "A light flashed at dawn.",
+    "A light flashed in town.",
+    "A door opened at noon.",
+    "A tram stopped at dawn.",
+    "A clock ticked at dawn.",
+    "A bell rang at dawn.",
+    "A bell rang nearby.",
+    "A tram stopped in town.",
+    "A cart rolled outside.",
+    "Rain fell at dawn.",
+    "A tram stopped at dusk.",
+    "A clock ticked nearby.",
+    "A cart rolled at noon.",
+    "A tram stopped outside.",
+    "A clock ticked in town.",
+    "A door opened at dusk.",
+    "A light flashed nearby.",
+    "Rain fell nearby."
+   ],
+   "competing_text": "Customer 918 chose the throne.",
+   "values": [
+    9849,
+    56162
+   ],
+   "candidates": [
+    46410,
+    23850,
+    4998,
+    36405,
+    15511,
+    9361,
+    12098,
+    92628,
+    2020,
+    3460,
+    6697,
+    26613,
+    4690,
+    22997,
+    5016,
+    46981,
+    4390,
+    56162,
+    33078,
+    25465,
+    50576,
+    2923,
+    14714,
+    36803,
+    4368,
+    50690,
+    34832,
+    9849,
+    15728,
+    5284,
+    68318,
+    9229
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     18,
+     15,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     16,
+     24,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      15,
+      14135,
+      279,
+      9849,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      15,
+      14135,
+      279,
+      9849,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      16,
+      24,
+      14135,
+      279,
+      56162,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      15,
+      14135,
+      279,
+      56162,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      18,
+      15,
+      14135,
+      279,
+      56162,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      16,
+      24,
+      14135,
+      279,
+      9849,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     23,
+     14135,
+     279,
+     42176,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     23,
+     14135,
+     279,
+     42176,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     23,
+     14135,
+     279,
+     42176,
+     13
+    ]
+   }
+  },
+  {
+   "group": 19,
+   "family": "Evening list",
+   "keys": [
+    "823",
+    "860"
+   ],
+   "words": [
+    "lawn",
+    "lodge"
+   ],
+   "candidate_words": [
+    "pile",
+    "score",
+    "odor",
+    "wake",
+    "lawn",
+    "smoke",
+    "beet",
+    "raft",
+    "step",
+    "office",
+    "ski",
+    "shadow",
+    "lodge",
+    "sack",
+    "pitch",
+    "wash",
+    "puzzle",
+    "newspaper",
+    "thread",
+    "wool",
+    "satin",
+    "throne",
+    "worm",
+    "saw",
+    "bed",
+    "spice",
+    "range",
+    "herd",
+    "flag",
+    "ranch",
+    "vapor",
+    "steel"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Evening list:\nCustomer 823 chose the lawn.",
+     "crossed": "Evening list:\nCustomer 860 chose the lodge.\nCustomer 823 chose the lawn."
+    },
+    "1": {
+     "single": "Evening list:\nCustomer 823 chose the lodge.",
+     "crossed": "Evening list:\nCustomer 860 chose the lawn.\nCustomer 823 chose the lodge."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 823 choose?\nAnswer: the",
+    "\nWhich item did Customer 860 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Rain fell at dawn.",
+    "A tram stopped at dawn.",
+    "A clock ticked at noon.",
+    "A bell rang at noon.",
+    "Wind blew at dusk.",
+    "A cart rolled at dawn.",
+    "A clock ticked at dawn.",
+    "Wind blew in town.",
+    "A cart rolled at dusk.",
+    "A light flashed in town.",
+    "A door opened outside.",
+    "Wind blew outside.",
+    "A bell rang nearby.",
+    "A light flashed outside.",
+    "A bell rang in town.",
+    "Wind blew nearby.",
+    "Rain fell outside.",
+    "A clock ticked in town.",
+    "A cart rolled nearby.",
+    "Wind blew at noon.",
+    "A tram stopped at noon.",
+    "A bell rang outside.",
+    "A light flashed at dusk.",
+    "A door opened in town.",
+    "Rain fell at noon.",
+    "Rain fell in town.",
+    "Rain fell at dusk.",
+    "A cart rolled in town.",
+    "A bell rang at dawn.",
+    "A tram stopped in town.",
+    "A door opened at dusk.",
+    "A tram stopped nearby."
+   ],
+   "competing_text": "Customer 919 chose the face.",
+   "values": [
+    34832,
+    57773
+   ],
+   "candidates": [
+    25465,
+    5284,
+    51218,
+    14714,
+    34832,
+    15728,
+    46410,
+    50690,
+    2923,
+    4998,
+    27740,
+    12098,
+    57773,
+    50576,
+    9361,
+    11041,
+    23850,
+    16311,
+    4368,
+    37260,
+    74448,
+    42176,
+    33078,
+    5312,
+    4690,
+    40308,
+    2020,
+    56162,
+    5016,
+    36803,
+    36405,
+    9229
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     17,
+     18,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     21,
+     15,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      18,
+      14135,
+      279,
+      34832,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      15,
+      14135,
+      279,
+      57773,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      18,
+      14135,
+      279,
+      34832,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      18,
+      14135,
+      279,
+      57773,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      21,
+      15,
+      14135,
+      279,
+      34832,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      18,
+      14135,
+      279,
+      57773,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     16,
+     24,
+     14135,
+     279,
+     3460,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     16,
+     24,
+     14135,
+     279,
+     3460,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     16,
+     24,
+     14135,
+     279,
+     3460,
+     13
+    ]
+   }
+  },
+  {
+   "group": 20,
+   "family": "Checkout ledger",
+   "keys": [
+    "825",
+    "887"
+   ],
+   "words": [
+    "smoke",
+    "bed"
+   ],
+   "candidate_words": [
+    "face",
+    "herd",
+    "throne",
+    "oven",
+    "step",
+    "raft",
+    "pole",
+    "spice",
+    "wool",
+    "newspaper",
+    "head",
+    "score",
+    "range",
+    "slice",
+    "vista",
+    "shadow",
+    "beet",
+    "thread",
+    "wake",
+    "teach",
+    "office",
+    "pitch",
+    "bed",
+    "lawn",
+    "glue",
+    "lodge",
+    "smoke",
+    "satin",
+    "puzzle",
+    "wash",
+    "halo",
+    "packet"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Checkout ledger:\nCustomer 825 chose the smoke.",
+     "crossed": "Checkout ledger:\nCustomer 825 chose the smoke.\nCustomer 887 chose the bed."
+    },
+    "1": {
+     "single": "Checkout ledger:\nCustomer 825 chose the bed.",
+     "crossed": "Checkout ledger:\nCustomer 825 chose the bed.\nCustomer 887 chose the smoke."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 825 choose?\nAnswer: the",
+    "\nWhich item did Customer 887 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A bell rang at dusk.",
+    "A bell rang nearby.",
+    "A tram stopped nearby.",
+    "A cart rolled at noon.",
+    "Rain fell nearby.",
+    "Wind blew at dawn.",
+    "Rain fell at noon.",
+    "A door opened outside.",
+    "A light flashed at dusk.",
+    "A cart rolled outside.",
+    "A clock ticked at noon.",
+    "A clock ticked outside.",
+    "A light flashed in town.",
+    "A tram stopped at noon.",
+    "A bell rang at noon.",
+    "Wind blew at noon.",
+    "A clock ticked at dawn.",
+    "Wind blew in town.",
+    "Rain fell at dusk.",
+    "Rain fell at dawn.",
+    "A clock ticked at dusk.",
+    "A tram stopped in town.",
+    "A bell rang in town.",
+    "A light flashed nearby.",
+    "Rain fell outside.",
+    "A light flashed at dawn.",
+    "A cart rolled in town.",
+    "Wind blew outside.",
+    "Wind blew at dusk.",
+    "A door opened at dawn.",
+    "A tram stopped outside.",
+    "A door opened at dusk."
+   ],
+   "competing_text": "Customer 920 chose the lever.",
+   "values": [
+    15728,
+    4690
+   ],
+   "candidates": [
+    3460,
+    56162,
+    42176,
+    22660,
+    2923,
+    50690,
+    24233,
+    40308,
+    37260,
+    16311,
+    1901,
+    5284,
+    2020,
+    15511,
+    37743,
+    12098,
+    46410,
+    4368,
+    14714,
+    4390,
+    4998,
+    9361,
+    4690,
+    34832,
+    36221,
+    57773,
+    15728,
+    74448,
+    23850,
+    11041,
+    68318,
+    9849
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     17,
+     20,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     23,
+     22,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      20,
+      14135,
+      279,
+      15728,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      20,
+      14135,
+      279,
+      15728,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      22,
+      14135,
+      279,
+      4690,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      20,
+      14135,
+      279,
+      4690,
+      13
+     ],
+     "crossed": [
+      53291,
+      45366,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      17,
+      20,
+      14135,
+      279,
+      4690,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      23,
+      22,
+      14135,
+      279,
+      15728,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     37119,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     17,
+     15,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     17,
+     15,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     17,
+     15,
+     14135,
+     279,
+     26613,
+     13
+    ]
+   }
+  },
+  {
+   "group": 21,
+   "family": "Item register",
+   "keys": [
+    "780",
+    "743"
+   ],
+   "words": [
+    "puzzle",
+    "ski"
+   ],
+   "candidate_words": [
+    "cube",
+    "lever",
+    "beet",
+    "throne",
+    "lodge",
+    "flag",
+    "sack",
+    "glue",
+    "halo",
+    "ranch",
+    "wash",
+    "pedal",
+    "theme",
+    "wedge",
+    "shadow",
+    "oven",
+    "slice",
+    "teach",
+    "satin",
+    "puzzle",
+    "packet",
+    "wake",
+    "blouse",
+    "lawn",
+    "raft",
+    "thread",
+    "face",
+    "pole",
+    "ski",
+    "pitch",
+    "wool",
+    "smoke"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Item register:\nCustomer 780 chose the puzzle.",
+     "crossed": "Item register:\nCustomer 743 chose the ski.\nCustomer 780 chose the puzzle."
+    },
+    "1": {
+     "single": "Item register:\nCustomer 780 chose the ski.",
+     "crossed": "Item register:\nCustomer 743 chose the puzzle.\nCustomer 780 chose the ski."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 780 choose?\nAnswer: the",
+    "\nWhich item did Customer 743 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A bell rang nearby.",
+    "Wind blew at noon.",
+    "A clock ticked at noon.",
+    "A tram stopped nearby.",
+    "A clock ticked at dusk.",
+    "A light flashed at dawn.",
+    "Rain fell outside.",
+    "A clock ticked outside.",
+    "A tram stopped at dusk.",
+    "A light flashed outside.",
+    "A door opened at noon.",
+    "A cart rolled at noon.",
+    "A light flashed at dusk.",
+    "A door opened outside.",
+    "Wind blew at dawn.",
+    "A cart rolled nearby.",
+    "A tram stopped at noon.",
+    "Rain fell at noon.",
+    "Rain fell at dusk.",
+    "A tram stopped in town.",
+    "A cart rolled at dawn.",
+    "A clock ticked nearby.",
+    "Rain fell in town.",
+    "Rain fell nearby.",
+    "Wind blew in town.",
+    "A cart rolled at dusk.",
+    "Wind blew outside.",
+    "A bell rang outside.",
+    "A light flashed in town.",
+    "A light flashed nearby.",
+    "A door opened in town.",
+    "A tram stopped outside."
+   ],
+   "competing_text": "Customer 921 chose the score.",
+   "values": [
+    23850,
+    27740
+   ],
+   "candidates": [
+    22997,
+    26613,
+    46410,
+    42176,
+    57773,
+    5016,
+    50576,
+    36221,
+    68318,
+    36803,
+    11041,
+    46981,
+    6697,
+    61536,
+    12098,
+    22660,
+    15511,
+    4390,
+    74448,
+    23850,
+    9849,
+    14714,
+    92628,
+    34832,
+    50690,
+    4368,
+    3460,
+    24233,
+    27740,
+    9361,
+    37260,
+    15728
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     23,
+     15,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     19,
+     18,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      15,
+      14135,
+      279,
+      23850,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      19,
+      18,
+      14135,
+      279,
+      27740,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      15,
+      14135,
+      279,
+      23850,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      15,
+      14135,
+      279,
+      27740,
+      13
+     ],
+     "crossed": [
+      1192,
+      4025,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      19,
+      18,
+      14135,
+      279,
+      23850,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      23,
+      15,
+      14135,
+      279,
+      27740,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     303,
+     6092,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     56829,
+     39957,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     17,
+     16,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     17,
+     16,
+     14135,
+     279,
+     5284,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     17,
+     16,
+     14135,
+     279,
+     5284,
+     13
+    ]
+   }
+  },
+  {
+   "group": 22,
+   "family": "Packing record",
+   "keys": [
+    "770",
+    "802"
+   ],
+   "words": [
+    "slice",
+    "range"
+   ],
+   "candidate_words": [
+    "pedal",
+    "lodge",
+    "lawn",
+    "satin",
+    "wash",
+    "teach",
+    "shadow",
+    "score",
+    "glue",
+    "pile",
+    "herd",
+    "pole",
+    "odor",
+    "beet",
+    "steel",
+    "wake",
+    "head",
+    "packet",
+    "slice",
+    "newspaper",
+    "spice",
+    "oven",
+    "throne",
+    "cube",
+    "face",
+    "bed",
+    "wool",
+    "range",
+    "raft",
+    "vista",
+    "saw",
+    "pitch"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "prompts": {
+    "0": {
+     "single": "Packing record:\nCustomer 770 chose the slice.",
+     "crossed": "Packing record:\nCustomer 770 chose the slice.\nCustomer 802 chose the range."
+    },
+    "1": {
+     "single": "Packing record:\nCustomer 770 chose the range.",
+     "crossed": "Packing record:\nCustomer 770 chose the range.\nCustomer 802 chose the slice."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 770 choose?\nAnswer: the",
+    "\nWhich item did Customer 802 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "Wind blew at noon.",
+    "A light flashed at noon.",
+    "A light flashed nearby.",
+    "A clock ticked at noon.",
+    "A door opened at noon.",
+    "Rain fell outside.",
+    "Rain fell at dawn.",
+    "A light flashed in town.",
+    "A bell rang at noon.",
+    "Wind blew at dawn.",
+    "A light flashed at dawn.",
+    "A cart rolled outside.",
+    "A door opened at dawn.",
+    "A door opened outside.",
+    "A tram stopped at noon.",
+    "A bell rang outside.",
+    "A clock ticked nearby.",
+    "A cart rolled at dawn.",
+    "A tram stopped nearby.",
+    "Rain fell at dusk.",
+    "A tram stopped at dawn.",
+    "A door opened nearby.",
+    "A bell rang at dawn.",
+    "A clock ticked outside.",
+    "A cart rolled at noon.",
+    "A door opened at dusk.",
+    "A bell rang nearby.",
+    "A light flashed outside.",
+    "A light flashed at dusk.",
+    "A bell rang at dusk.",
+    "A clock ticked at dusk.",
+    "A bell rang in town."
+   ],
+   "competing_text": "Customer 922 chose the lever.",
+   "values": [
+    15511,
+    2020
+   ],
+   "candidates": [
+    46981,
+    57773,
+    34832,
+    74448,
+    11041,
+    4390,
+    12098,
+    5284,
+    36221,
+    25465,
+    56162,
+    24233,
+    51218,
+    46410,
+    9229,
+    14714,
+    1901,
+    9849,
+    15511,
+    16311,
+    40308,
+    22660,
+    42176,
+    22997,
+    3460,
+    4690,
+    37260,
+    2020,
+    50690,
+    37743,
+    5312,
+    9361
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     22,
+     15,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     15,
+     17,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      15,
+      14135,
+      279,
+      15511,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      15,
+      14135,
+      279,
+      15511,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      15,
+      17,
+      14135,
+      279,
+      2020,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      15,
+      14135,
+      279,
+      2020,
+      13
+     ],
+     "crossed": [
+      47,
+      8714,
+      3150,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      22,
+      15,
+      14135,
+      279,
+      2020,
+      13,
+      198,
+      12425,
+      220,
+      23,
+      15,
+      17,
+      14135,
+      279,
+      15511,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     35915,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     57044,
+     10729,
+     4732,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     4732,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     303,
+     6092,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     17,
+     17,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     17,
+     17,
+     14135,
+     279,
+     26613,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     17,
+     17,
+     14135,
+     279,
+     26613,
+     13
+    ]
+   }
+  },
+  {
+   "group": 23,
+   "family": "Evening list",
+   "keys": [
+    "718",
+    "874"
+   ],
+   "words": [
+    "pitch",
+    "office"
+   ],
+   "candidate_words": [
+    "vista",
+    "step",
+    "bed",
+    "puzzle",
+    "shadow",
+    "office",
+    "thread",
+    "packet",
+    "glue",
+    "raft",
+    "vapor",
+    "wedge",
+    "wool",
+    "range",
+    "beet",
+    "face",
+    "wash",
+    "score",
+    "newspaper",
+    "pitch",
+    "herd",
+    "lodge",
+    "worm",
+    "ski",
+    "odor",
+    "wake",
+    "lever",
+    "pile",
+    "throne",
+    "lawn",
+    "head",
+    "teach"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "prompts": {
+    "0": {
+     "single": "Evening list:\nCustomer 718 chose the pitch.",
+     "crossed": "Evening list:\nCustomer 874 chose the office.\nCustomer 718 chose the pitch."
+    },
+    "1": {
+     "single": "Evening list:\nCustomer 718 chose the office.",
+     "crossed": "Evening list:\nCustomer 874 chose the pitch.\nCustomer 718 chose the office."
+    }
+   },
+   "queries": [
+    "\nWhich item did Customer 718 choose?\nAnswer: the",
+    "\nWhich item did Customer 874 choose?\nAnswer: the"
+   ],
+   "delay_text": [
+    "A tram stopped nearby.",
+    "A bell rang at dawn.",
+    "Rain fell nearby.",
+    "A tram stopped outside.",
+    "A light flashed outside.",
+    "A tram stopped at noon.",
+    "A cart rolled nearby.",
+    "Rain fell at dusk.",
+    "A bell rang at dusk.",
+    "A door opened at dusk.",
+    "A bell rang at noon.",
+    "A clock ticked nearby.",
+    "A bell rang nearby.",
+    "A tram stopped at dawn.",
+    "A cart rolled at noon.",
+    "Wind blew at noon.",
+    "A cart rolled in town.",
+    "A door opened at noon.",
+    "A door opened outside.",
+    "A cart rolled outside.",
+    "A door opened at dawn.",
+    "A cart rolled at dawn.",
+    "Rain fell at noon.",
+    "Wind blew nearby.",
+    "A door opened nearby.",
+    "A clock ticked at noon.",
+    "A cart rolled at dusk.",
+    "A light flashed in town.",
+    "Wind blew outside.",
+    "Wind blew at dusk.",
+    "A light flashed at dawn.",
+    "A clock ticked at dusk."
+   ],
+   "competing_text": "Customer 923 chose the halo.",
+   "values": [
+    9361,
+    4998
+   ],
+   "candidates": [
+    37743,
+    2923,
+    4690,
+    23850,
+    12098,
+    4998,
+    4368,
+    9849,
+    36221,
+    50690,
+    36405,
+    61536,
+    37260,
+    2020,
+    46410,
+    3460,
+    11041,
+    5284,
+    16311,
+    9361,
+    56162,
+    57773,
+    33078,
+    27740,
+    51218,
+    14714,
+    26613,
+    25465,
+    42176,
+    34832,
+    1901,
+    4390
+   ],
+   "questions": [
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     22,
+     16,
+     23,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ],
+    [
+     198,
+     22365,
+     1455,
+     1467,
+     11926,
+     220,
+     23,
+     22,
+     19,
+     4992,
+     30,
+     198,
+     15666,
+     25,
+     279
+    ]
+   ],
+   "storage": {
+    "0": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      16,
+      23,
+      14135,
+      279,
+      9361,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      22,
+      19,
+      14135,
+      279,
+      4998,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      16,
+      23,
+      14135,
+      279,
+      9361,
+      13
+     ]
+    },
+    "1": {
+     "single": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      22,
+      16,
+      23,
+      14135,
+      279,
+      4998,
+      13
+     ],
+     "crossed": [
+      12777,
+      286,
+      1103,
+      25,
+      198,
+      12425,
+      220,
+      23,
+      22,
+      19,
+      14135,
+      279,
+      9361,
+      13,
+      198,
+      12425,
+      220,
+      22,
+      16,
+      23,
+      14135,
+      279,
+      4998,
+      13
+     ]
+    }
+   },
+   "pad": 13,
+   "unrelated": [
+    [
+     32,
+     50491,
+     10184,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     37119,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     57044,
+     10729,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     4732,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     4732,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     13643,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     89687,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     13643,
+     13
+    ],
+    [
+     32,
+     27491,
+     40707,
+     13643,
+     13
+    ],
+    [
+     32,
+     50491,
+     10184,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     303,
+     6092,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     4732,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     4732,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     37119,
+     13
+    ],
+    [
+     57044,
+     10729,
+     506,
+     35915,
+     13
+    ],
+    [
+     56829,
+     39957,
+     13643,
+     13
+    ],
+    [
+     32,
+     5817,
+     8660,
+     13643,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     35915,
+     13
+    ],
+    [
+     32,
+     7171,
+     21748,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     303,
+     6092,
+     13
+    ],
+    [
+     56829,
+     39957,
+     4732,
+     13
+    ],
+    [
+     56829,
+     39957,
+     506,
+     89687,
+     13
+    ],
+    [
+     32,
+     3000,
+     67474,
+     506,
+     37119,
+     13
+    ],
+    [
+     32,
+     8598,
+     9063,
+     290,
+     506,
+     89687,
+     13,
+     13,
+     13
+    ]
+   ],
+   "competing": {
+    "2": [
+     12425,
+     220,
+     24,
+     17,
+     18,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "8": [
+     12425,
+     220,
+     24,
+     17,
+     18,
+     14135,
+     279,
+     68318,
+     13
+    ],
+    "32": [
+     12425,
+     220,
+     24,
+     17,
+     18,
+     14135,
+     279,
+     68318,
+     13
+    ]
+   }
+  }
+ ]
+}
