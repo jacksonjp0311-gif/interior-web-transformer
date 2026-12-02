@@ -1,0 +1,17 @@
+{
+  "diagnostic/competence.json": "eba68ece9c764562bd00d85698c4d033602d04b60710109e7f300e6ffa2ec6c7",
+  "diagnostic/decision.json": "219a9c7c3f315206d9a0a9822e9ab53f678edf15437297292f9902a1a1d2517b",
+  "diagnostic/oracle.json": "b2d8021acad09b9e96285b8d6ba317162423ba5259f881da024566d6fe1ca096",
+  "diagnostic/oracle_observations.jsonl": "75f28806fb5325fe31225d8c1bd0ddf1c2820c1bcf0c73f74fa915291d705f7a",
+  "diagnostic/resource.json": "800fe80b7f636e7a82ef0a3ec947ddfc6f2a75a2d92f50da9e80fdc0f579bc9b",
+  "diagnostic/teacher_predictions.jsonl": "a0c57a97d3fde764cecbdf56a9439720b4baa842d1eb9b24fb5acd82eb95949f",
+  "diagnostic/teacher_predictions_intact.jsonl": "b8852b70fbef41cd435e9cbedfe9642ab42a3b721be242353afe844f3cf1a61b",
+  "diagnostic/teacher_summary.json": "108ee35a86dc906aee6754888a2238c957e417dc62faa9cb26d0d1ef988d063f",
+  "diagnostic/work.json": "238486fe9a8334a542c9a9e035c48d8ce6b1d7e4091b934c455c11d79aacc19f",
+  "independent.json": "69c906b03a3fa74e05fabab4073a870967807990a471183e4490eb0534bd977f",
+  "panels/A.json": "5b0cada6fa54a8a4150342dc45cf4e12e2596f5b0ee13eb6d5a8fdf57803dccb",
+  "panels/B.json": "322879904822131013f613e9d6e37f44126c47e8c2f3a55f424e7fdd1794de25",
+  "panels/dev.json": "e5ba4d1f1e5c4a80d3ab518de48774d4fe49aa47c3cbb612d96b7e6a90452b8d",
+  "panels/sha256.json": "c15a50cadb399ca51e18f1f5eb171b3bc9ff9f42f07652b4cdb6cbb3245e01bf",
+  "panels/train.json": "7395ebd5fb349c947900058c8c29e7c7e09bfe7fbcb582567a83d44a038a190a"
+}

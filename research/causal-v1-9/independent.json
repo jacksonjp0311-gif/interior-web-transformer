@@ -1,0 +1,113 @@
+{
+  "first": "causal_interface",
+  "status": "HOLD",
+  "oracle": {
+    "rows": 12,
+    "complete": true,
+    "witnesses": {
+      "0/0": {
+        "status": "CERTIFIED",
+        "norm": 8.79400317270302,
+        "lower_norm": 8.794002010905865,
+        "gap": 1.0216847229571613e-05
+      },
+      "0/1": {
+        "status": "CERTIFIED",
+        "norm": 8.940955044069565,
+        "lower_norm": 8.940953977154248,
+        "gap": 9.53924133284545e-06
+      },
+      "1/0": {
+        "status": "CERTIFIED",
+        "norm": 8.828313787910606,
+        "lower_norm": 8.828312365576894,
+        "gap": 1.255680730594122e-05
+      },
+      "1/1": {
+        "status": "CERTIFIED",
+        "norm": 6.165469704264297,
+        "lower_norm": 6.165468624808635,
+        "gap": 6.655350603068655e-06
+      }
+    },
+    "shared_cost": {
+      "full_vocabulary_sweeps": 5,
+      "head_vectors": 28,
+      "head_weight_bytes": 2034237440,
+      "head_cache_load_seconds": 0.5619999999980791,
+      "batch_seconds": 1.7969999999986612,
+      "batch_cases": 4
+    },
+    "pass": true
+  },
+  "competence": {
+    "single": {
+      "hits": 24,
+      "n": 24,
+      "restricted_hits": 24,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    "crossed": {
+      "hits": 48,
+      "n": 48,
+      "restricted_hits": 48,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "pass": true,
+      "D": 2.9873058597246804,
+      "D_ci95": [
+        2.4811860998471578,
+        3.5501557290554047
+      ]
+    }
+  },
+  "patches": {
+    "rows": 1184,
+    "complete": false,
+    "status": "BLOCKED",
+    "selected": null,
+    "verified_sites": {}
+  },
+  "unreached": [
+    "completed causal patch sweep",
+    "native bridge",
+    "sealed panels",
+    "retention and interference"
+  ],
+  "work": {
+    "native_forwards": 158,
+    "native_token_positions": 27152,
+    "native_lanes": 812,
+    "packet_forwards": 8,
+    "packet_token_positions": 108,
+    "packet_lanes": 8
+  },
+  "resources": {
+    "status": "complete",
+    "wall_seconds": 3576.952999999994,
+    "cpu_seconds": 19683.640625,
+    "peak_bytes": 15539331072,
+    "logical_cpus": 8
+  },
+  "archive_sha256": {
+    "competence.json": "eba68ece9c764562bd00d85698c4d033602d04b60710109e7f300e6ffa2ec6c7",
+    "decision.json": "219a9c7c3f315206d9a0a9822e9ab53f678edf15437297292f9902a1a1d2517b",
+    "oracle.json": "b2d8021acad09b9e96285b8d6ba317162423ba5259f881da024566d6fe1ca096",
+    "oracle_observations.jsonl": "75f28806fb5325fe31225d8c1bd0ddf1c2820c1bcf0c73f74fa915291d705f7a",
+    "resource.json": "800fe80b7f636e7a82ef0a3ec947ddfc6f2a75a2d92f50da9e80fdc0f579bc9b",
+    "teacher_predictions.jsonl": "a0c57a97d3fde764cecbdf56a9439720b4baa842d1eb9b24fb5acd82eb95949f",
+    "teacher_predictions_intact.jsonl": "b8852b70fbef41cd435e9cbedfe9642ab42a3b721be242353afe844f3cf1a61b",
+    "teacher_summary.json": "108ee35a86dc906aee6754888a2238c957e417dc62faa9cb26d0d1ef988d063f",
+    "work.json": "238486fe9a8334a542c9a9e035c48d8ce6b1d7e4091b934c455c11d79aacc19f"
+  },
+  "limits": [
+    "Full-vocabulary ranks and worst constraint violation require the original head for independent reproduction.",
+    "Scalar geometry and Gram witnesses are verified against recorded values; original residual vectors are private."
+  ]
+}

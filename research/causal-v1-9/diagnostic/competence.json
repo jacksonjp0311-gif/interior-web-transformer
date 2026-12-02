@@ -1,0 +1,64 @@
+{
+  "tasks": {
+    "single": {
+      "groups": 12,
+      "n": 24,
+      "hits": 24,
+      "restricted_hits": 24,
+      "accuracy": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    "crossed": {
+      "groups": 12,
+      "n": 48,
+      "hits": 48,
+      "restricted_hits": 48,
+      "accuracy": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "pass": true,
+      "D": 2.9873058597246804,
+      "D_ci95": [
+        2.4811860998471578,
+        3.5501557290554047
+      ],
+      "by_fact_position": {
+        "0": {
+          "hits": 24,
+          "foil_winners": 0,
+          "n": 24
+        },
+        "1": {
+          "hits": 24,
+          "foil_winners": 0,
+          "n": 24
+        }
+      },
+      "by_family": {
+        "Collection record": {
+          "hits": 12,
+          "n": 12
+        },
+        "Delivery record": {
+          "hits": 12,
+          "n": 12
+        },
+        "Inventory ledger": {
+          "hits": 12,
+          "n": 12
+        },
+        "Visitor log": {
+          "hits": 12,
+          "n": 12
+        }
+      }
+    }
+  },
+  "status": "PASS"
+}

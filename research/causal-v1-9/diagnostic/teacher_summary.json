@@ -1,0 +1,11 @@
+{
+  "status": "BLOCKED",
+  "selected": null,
+  "sites": {},
+  "wiring": {
+    "L40.answer": true,
+    "L34.all": true
+  },
+  "synergy": {},
+  "reason": "teacher_budget_incomplete"
+}

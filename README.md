@@ -1,5 +1,7 @@
 # Interior Web Transformer
 
+**v1.9.0 · HOLD at human review.** Ordinary Qwen answered 24/24 single and 48/48 crossed development questions. Both privileged wiring controls recovered every answer. The L7 answer-position patch recovered 0/24 single and 0/40 observed crossed answers before the registered time cutoff. The four mathematical oracle cases exposed a shortfall in target-directed movement at the native head. A deployable interface remains unresolved. [Decision and costs](research/causal-v1-9/RESULTS.md) · [Raw evidence and replay](research/causal-v1-9/REPLAY.md)
+
 **v1.8.1 correction · HOLD.** Independent replay against the named person gives 5/32 unrestricted and 8/32 candidate-restricted intact crossed answers. All five single-position splice interventions failed the registered rule. [Correction](research/correction-v1-8-1/RESULTS.md) · [White paper](WHITEPAPER.md)
 
 This repository contains a parallel PyTorch toy and a review of a separate experiment that added persistent packet memory to a frozen local Qwen decoder. The toy and the local graft use different computation graphs. The paper describes both and identifies which one produced each result. [White paper](WHITEPAPER.md)
