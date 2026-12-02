@@ -1,5 +1,20 @@
 # Study review checkpoint
 
+## v2.2 human review
+
+**HOLD.** The first failed requirement was 80% immediate unrestricted native recall. A trainable four-direction readout improved crossed answers over the frozen v2.1 reader on the same unseen streams. Immediate crossed hits were 56/96 and 63/96 in A and 64/96 and 59/96 in B. After 32 competing writes, the same order gave 58/96, 63/96, 65/96 and 57/96, versus 35/96, 37/96, 38/96 and 35/96 for v2.1. All pointwise paired lower 95% bounds for these delayed gains exceeded 12 percentage points. The paired comparisons retain the 24 twin groups as the unit of uncertainty in each panel. [Results](research/expression-v2-2/RESULTS.md) · [Native and reference controls](research/expression-v2-2/QUALIFICATION.md)
+
+| Gate | Passing panel, seed and task combinations |
+|---|---:|
+| Immediate unrestricted accuracy ≥80% | 0/8 |
+| Correct-bank gain over swapped and zero | 56/56 |
+| Crossed binding including ≥80% both-key answers | 0/28 |
+| Relative delayed retention | 46/48 |
+| Delayed unrestricted accuracy ≥65% | 9/48 |
+| Ordinary language, fresh and carried state jointly | 4/4 |
+
+Both immediate native answers were correct for 14–20/48 assignments per panel and seed. Both were correct among the 32 candidates for 40–45/48. The two failures of the relative retention test occurred on panel B, seed 202, for single facts after 2 and 8 unrelated writes. The measured native advantage establishes a contribution from changing how the same state is read. Geometry on development contexts used answer labels to test what individual residual interventions could achieve. It supplies diagnostic ceilings. The bounded conditional extension received zero trials. Human review precedes any further optimization or independent study. [Geometry](research/expression-v2-2/GEOMETRY_RESULTS.md) · [Costs](research/expression-v2-2/COSTS.md) · [Reproduction](research/expression-v2-2/REPLAY.md)
+
 ## v2.1 human review
 
 **HOLD.** The first failed gate was exact full-vocabulary recall with zero intervening writes. For seeds 201 and 202, immediate single-fact accuracy was 19/48 and 16/48 in panel A and 19/48 and 18/48 in panel B. Immediate crossed hits were 35/96, 32/96, 39/96 and 41/96 in the same order. Only 7/48, 5/48, 9/48 and 10/48 assignments received both native answers correctly. Restricting the same logits to the 32 candidates yielded 42/48, 44/48, 44/48 and 44/48 fully correct assignments. A separate token-keyed audit verified the ground truth, donor permutations and sign of the crossed logit contrast. [Results](research/interference-v2-1/RESULTS.md) · [Independent joint-answer audit](research/interference-v2-1/JOINT_SEAL.md)

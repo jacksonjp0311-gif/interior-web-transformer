@@ -2,7 +2,22 @@
 
 **James Jackson**
 
-December 2026 · Research package v2.1.0 · Technical revision for human review
+December 2026 · Research package v2.2.0 · Technical revision for human review
+
+**v2.2.0 · HOLD at human review.** Can the same stored binding win against the whole native vocabulary if only its readout changes? Two v2.1 ridge writers, their address and value maps, the 523,280-byte carried state and all Qwen weights remained frozen. Development compared the unchanged readout, scalar gain, a low-rank direction and background correction, and a bounded four-direction readout. The latter was selected after 384 updates per fitted arm and seed. Its training combined native objectives, a hinge on the weaker of the two crossed answers, and imitation of validated interventions on training examples. At inference it received the carried numerical memory and current query. Each answer used the full frozen vocabulary head after a true context reset. [Study results](research/expression-v2-2/RESULTS.md) · [Measured costs](research/expression-v2-2/COSTS.md)
+
+| Held-out panel and seed | Single native, immediate | Crossed native, immediate | Matched v2.1 crossed, immediate | Both immediate keys, native | Both immediate keys, 32-way | Crossed native after 32 competing writes | Matched v2.1 after 32 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A · 201 | 28/48 | 56/96 | 38/96 | 14/48 | 43/48 | 58/96 | 35/96 |
+| A · 202 | 29/48 | 63/96 | 36/96 | 19/48 | 40/48 | 63/96 | 37/96 |
+| B · 201 | 32/48 | 64/96 | 39/96 | 20/48 | 45/48 | 65/96 | 38/96 |
+| B · 202 | 29/48 | 59/96 | 36/96 | 17/48 | 40/48 | 57/96 | 35/96 |
+
+Each panel contained 24 independent twin contexts and was shared by both training seeds. At 32 competing writes the paired 95% intervals for the unrestricted crossed gain over v2.1 were +12.50 to +35.42 and +14.58 to +39.58 percentage points in A, and +17.71 to +39.58 and +14.58 to +32.29 in B. Swapped and zero banks yielded zero native hits in these four cells. Both intact Qwen and equal-byte replay answered 11/16 immediate crossed reference questions in A and 13/16 in B. Those ordinary-context comparators used the prespecified four-group subset. [Native controls, intervals and gate ledger](research/expression-v2-2/QUALIFICATION.md)
+
+On the development monitor groups, the original readout produced 4/16 and 8/16 correct native answers. Target-aware scalar gain yielded 7/16 and 10/16. A validated four-direction intervention yielded 11/16 and 13/16. These per-query witnesses show that direction and gain can change the winner with the stored bank fixed. The deployable reader learned shared coefficients on separate identities. On the sealed crossed trials, every miss immediately and after 32 competing writes went to a word outside the candidate set. In A, seed 202 lost one immediate crossed 32-way hit relative to v2.1 even as unrestricted hits increased from 36/96 to 63/96. These observations locate a measurable output-competition problem and leave the cause of individual remaining misses open. [Geometry and upstream controls](research/expression-v2-2/GEOMETRY_RESULTS.md)
+
+All eight immediate accuracy cells missed 80% and all 28 crossed conditions missed the 80% both-key requirement. Correct versus swapped and zero passed in all 56 panel, seed and task combinations. Relative retention passed in 46/48 delayed combinations and the absolute 65% floor in 9/48. Both language conditions passed in all four panel-and-seed combinations on 32 authored prompts per panel. The highest upper 95% bound on carried-state excess NLL was +0.1102 nats, below the +0.25 tolerance. The varied-position and two-token extension remained closed. The archived native outcomes cover fixed-format synthetic single-token assignments. [Raw evidence and replay scope](research/expression-v2-2/REPLAY.md)
 
 **v2.1.0 · HOLD at human review.** A recursive ridge memory with a learned readout correction helped frozen Qwen recover unseen one-token bindings after 32 competing writes. It still missed the 80% unrestricted recall requirement immediately after storage. Each tested fact supplied its key at a known position and its value at the end of the statement. The query began from a true context reset. Only the 523,280-byte associative state carried information from the writes. [Study results](research/interference-v2-1/RESULTS.md) · [Resource measurements](research/interference-v2-1/COSTS.md)
 

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "tolerance": 0.001,
+  "attention_layers": 10,
+  "delta_and_convolution_layers": 30,
+  "full_vocabulary_size": 248320,
+  "reference_frames_valid": true,
+  "between_histories_max_logit_difference": 0.0,
+  "history_comparisons": [
+    {
+      "trace_valid": true,
+      "max_logit_error": 0.0,
+      "same_unrestricted_winner": true,
+      "attention_max_error": 0.0,
+      "convolution_max_error": 0.0
+    },
+    {
+      "trace_valid": true,
+      "max_logit_error": 0.0,
+      "same_unrestricted_winner": true,
+      "attention_max_error": 0.0,
+      "convolution_max_error": 0.0
+    }
+  ],
+  "reference_winner": 2236,
+  "query_positions": 10,
+  "history_positions": [
+    5,
+    5
+  ]
+}
