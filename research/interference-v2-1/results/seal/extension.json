@@ -1,0 +1,6 @@
+{
+  "status": "blocked",
+  "reason": "primary_gates_failed_or_unmeasured",
+  "primary_status": "HOLD",
+  "trials": 0
+}

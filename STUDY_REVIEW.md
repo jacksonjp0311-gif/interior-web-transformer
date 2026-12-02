@@ -1,5 +1,20 @@
 # Study review checkpoint
 
+## v2.1 human review
+
+**HOLD.** The first failed gate was exact full-vocabulary recall with zero intervening writes. For seeds 201 and 202, immediate single-fact accuracy was 19/48 and 16/48 in panel A and 19/48 and 18/48 in panel B. Immediate crossed hits were 35/96, 32/96, 39/96 and 41/96 in the same order. Only 7/48, 5/48, 9/48 and 10/48 assignments received both native answers correctly. Restricting the same logits to the 32 candidates yielded 42/48, 44/48, 44/48 and 44/48 fully correct assignments. A separate token-keyed audit verified the ground truth, donor permutations and sign of the crossed logit contrast. [Results](research/interference-v2-1/RESULTS.md) · [Independent joint-answer audit](research/interference-v2-1/JOINT_SEAL.md)
+
+| Panel and seed | Native crossed hits after 32 competing writes | Frozen v2.0 hits on the same questions | Delayed cells passing paired retention | Delayed cells reaching the 65% floor |
+| --- | ---: | ---: | ---: | ---: |
+| A · 201 | 33/96 | 3/96 | 10/12 | 0/12 |
+| A · 202 | 31/96 | 2/96 | 12/12 | 0/12 |
+| B · 201 | 39/96 | 3/96 | 12/12 | 0/12 |
+| B · 202 | 42/96 | 1/96 | 9/12 | 0/12 |
+
+The paired retention criterion compares delayed accuracy with 80% of immediate accuracy in the same groups. All four panel-and-seed combinations cleared this criterion on the crossed 32-competing task. The paired advantage over frozen v2.0 on that task ranged from +30.21 to +42.71 percentage points across the four comparisons, with positive lower 95% bounds throughout. Each panel had 24 independent groups shared across seeds. The whole-vocabulary winner on every selected immediate or 32-competing crossed miss was outside the 32-candidate pool. [Gate-by-gate decisions](research/interference-v2-1/QUALIFICATION_GATES.md) · [Readout and interference measurements](research/interference-v2-1/MECHANISMS.md)
+
+The two local supervised stages finished within budget and all four panel/seed combinations passed the 32-prompt ordinary-language check. The fixed-position one-token format limits the inference to these synthetic bindings. Broader grammar and two-token production received zero trials. The review branch remains at the human checkpoint before any extension or merge. [Measured costs](research/interference-v2-1/COSTS.md) · [Public offline replay](research/interference-v2-1/PUBLIC_REPLAY.md)
+
 ## v2.0 human review
 
 The two supervised stages finished and the independent scorer reproduced the **PARTIAL** decision from all 36 held-out numerical cells. Immediate bank-dependent unrestricted recall passed the initial criterion in both panels and seeds. The earliest unmet requirement was 80% unrestricted recall immediately after storage. The 32-chunk retention requirement also failed. The supplementary training audit reports every discrepancy in reconstruction of native cross-entropy. Development and qualification are closed. A new comparison would require human review and fresh data. [Decision and open questions](research/associative-v2/RESULTS.md) · [Training audit](research/associative-v2/TRAINING_RECONCILIATION.md)

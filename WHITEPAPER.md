@@ -2,7 +2,22 @@
 
 **James Jackson**
 
-December 2026 · Research package v2.0.0 · Technical revision for human review
+December 2026 · Research package v2.1.0 · Technical revision for human review
+
+**v2.1.0 · HOLD at human review.** A recursive ridge memory with a learned readout correction helped frozen Qwen recover unseen one-token bindings after 32 competing writes. It still missed the 80% unrestricted recall requirement immediately after storage. Each tested fact supplied its key at a known position and its value at the end of the statement. The query began from a true context reset. Only the 523,280-byte associative state carried information from the writes. [Study results](research/interference-v2-1/RESULTS.md) · [Resource measurements](research/interference-v2-1/COSTS.md)
+
+| Held-out panel and seed | Immediate single, full vocabulary | Immediate crossed, full vocabulary | Both immediate crossed answers, full vocabulary | Both immediate crossed answers, 32-way | Crossed after 32 competing writes, full vocabulary | Frozen v2.0 on the same delayed questions |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A · 201 | 19/48 | 35/96 | 7/48 | 42/48 | 33/96 | 3/96 |
+| A · 202 | 16/48 | 32/96 | 5/48 | 44/48 | 31/96 | 2/96 |
+| B · 201 | 19/48 | 39/96 | 9/48 | 44/48 | 39/96 | 3/96 |
+| B · 202 | 18/48 | 41/96 | 10/48 | 44/48 | 42/96 | 1/96 |
+
+Each panel had 24 independent context groups. Each group supplied two assignments and each crossed assignment supplied two questions. Both training seeds shared the panel contexts. After 32 competing writes, the paired 95% intervals for the unrestricted advantage over the frozen v2.0 checkpoints were +18.75 to +44.79 and +18.75 to +42.71 percentage points in A, and +25.00 to +51.04 and +30.21 to +56.25 in B. All four panel-and-seed combinations preserved at least 80% of immediate crossed accuracy under the registered paired lower-bound test in this condition. All four missed the separate 65% absolute floor. Swapped and zero states yielded zero unrestricted hits on the immediate single, immediate crossed and 32-competing crossed questions in each panel and seed. [Matched native comparisons](research/interference-v2-1/MECHANISMS.md) · [Qualification gates](research/interference-v2-1/QUALIFICATION_GATES.md)
+
+The 32-way scores rerank the same native logits over the registered alternatives. The unrestricted scores use Qwen’s global winner. On the selected immediate and 32-competing crossed tasks, every unrestricted miss went to a token outside the candidate set. The paired cue-logit interaction remained positive, while the full-vocabulary margin against the strongest rival was often negative. Across the four panel/seed samples, the median full margin after 32 competing writes was −0.85 logits. The corresponding frozen v2.0 median was −6.32. This identifies output competition in the measured decisions. A decomposition of these scores cannot uniquely assign the remaining error to storage or the readout. [Query-level joint audit](research/interference-v2-1/JOINT_SEAL.md) · [Margin and rank distributions](research/interference-v2-1/MECHANISMS.md)
+
+Each panel and seed passed the ordinary-language check on its 32 authored next-token prompts. The registered broader-grammar and two-token extension received zero trials after the primary gates failed. Qualification ends at human review. [Decision ledger](research/interference-v2-1/QUALIFICATION_GATES.md) · [Public verification and replay](research/interference-v2-1/PUBLIC_REPLAY.md)
 
 **v2.0.0 · PARTIAL.** Can an internal matrix make frozen Qwen produce a newly assigned word after its context resets? In two held-out synthetic grammars, the correct matrix gave **11/32 and 9/32** unrestricted single-fact answers in panel A and **14/32 and 15/32** in panel B across two training seeds. Swapping the matrix or zeroing it yielded **0/32** in each case. The lower 95% paired confidence bounds on the unrestricted gains were +18.75, +12.50, +31.25 and +31.25 percentage points, respectively. The initial bank-dependent native recall milestone passed. The 80% full-vocabulary criterion failed at zero delay. After 32 additional writes, unrestricted crossed recall fell to **0–3/64** across panels, seeds and both interference conditions. [Qualification and intervals](research/associative-v2/QUALIFICATION.md) · [Independent recount](research/associative-v2/results/seal_recount.json)
 

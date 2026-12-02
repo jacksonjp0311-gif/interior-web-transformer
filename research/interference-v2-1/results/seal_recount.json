@@ -1,0 +1,23 @@
+{
+  "status": "HOLD",
+  "raw_sha256": "0ce689c30b2b67b7bd99eff4a7544084935c94e3b38ff33647e354685cc95b2d",
+  "panels": {
+    "A": {
+      "201": false,
+      "202": false
+    },
+    "B": {
+      "201": false,
+      "202": false
+    }
+  },
+  "native_cells": 280,
+  "native_trials": 20160,
+  "language_rows": 1280,
+  "reference_rows": 120,
+  "timing_rows": {
+    "timing": 280,
+    "reference_timing": 40
+  },
+  "limitations": "Full-vocabulary argmax, strongest rival, rank and log partition are forward-time receipts. Replay checks their consistency and independently checks archived candidate logits."
+}

@@ -1,0 +1,21 @@
+{
+  "python": "3.12.10",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "platform": "Windows",
+  "arch": "AMD64",
+  "seeded_deterministic_algorithms": true,
+  "torch_intraop": 8,
+  "torch_interop": 1,
+  "stage_commit": "70efa70510f4a42b53b93287fb6c4eee80a544aa",
+  "previous_checkpoints": {
+    "201": {
+      "file": "additive-gated.201.pt",
+      "sha256": "a60e7c89a9670749a988a89dd843d38a8515f8028955ba0472d30ead62019050"
+    },
+    "202": {
+      "file": "additive-gated.202.pt",
+      "sha256": "c8295ece9631dc66a1d0b4089ec8d43312541cce75d28abe118d0864da079cc2"
+    }
+  }
+}
