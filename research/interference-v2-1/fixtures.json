@@ -1,0 +1,141 @@
+{
+  "base_commit": "a1d81273d68ecc4a0ad5ed2ce1139f2095c18879",
+  "checkpoints_sha256": {
+    "201": "a60e7c89a9670749a988a89dd843d38a8515f8028955ba0472d30ead62019050",
+    "202": "c8295ece9631dc66a1d0b4089ec8d43312541cce75d28abe118d0864da079cc2"
+  },
+  "cpu_threads": 1,
+  "generator_base_seed": 211937,
+  "limits": {
+    "attenuation_state": 0.0002,
+    "inverse_symmetry": 0.0,
+    "overlap_read": 0.0002,
+    "parity": 0.0,
+    "ridge_inverse": 0.001,
+    "ridge_state": 0.001
+  },
+  "parity": [
+    {
+      "address_width": 64,
+      "cap_events": 64,
+      "coefficient_state_max_abs": 5.268586695805766e-07,
+      "lanes": 2,
+      "minimum_global_alpha": 0.8195828795433044,
+      "original_query_max_abs": 0.0,
+      "overlap_read_max_abs": 7.223448843518554e-07,
+      "seed": 201,
+      "source": "fresh_initialization",
+      "state_max_abs": 0.0,
+      "value_width": 2048,
+      "writes_per_lane": 36,
+      "zero_bank_residual_max_abs": 0.0,
+      "zero_initialized_correction_query_max_abs": 0.0
+    },
+    {
+      "address_width": 64,
+      "cap_events": 62,
+      "coefficient_state_max_abs": 7.264624724001578e-07,
+      "lanes": 2,
+      "minimum_global_alpha": 0.8072718977928162,
+      "original_query_max_abs": 0.0,
+      "overlap_read_max_abs": 6.160633478913269e-07,
+      "seed": 201,
+      "source": "archived_selected",
+      "state_max_abs": 0.0,
+      "value_width": 2048,
+      "writes_per_lane": 36,
+      "zero_bank_residual_max_abs": 0.0,
+      "zero_initialized_correction_query_max_abs": 0.0
+    },
+    {
+      "address_width": 64,
+      "cap_events": 64,
+      "coefficient_state_max_abs": 8.443986292405725e-07,
+      "lanes": 2,
+      "minimum_global_alpha": 0.8201305270195007,
+      "original_query_max_abs": 0.0,
+      "overlap_read_max_abs": 5.340691782151907e-07,
+      "seed": 202,
+      "source": "fresh_initialization",
+      "state_max_abs": 0.0,
+      "value_width": 2048,
+      "writes_per_lane": 36,
+      "zero_bank_residual_max_abs": 0.0,
+      "zero_initialized_correction_query_max_abs": 0.0
+    },
+    {
+      "address_width": 64,
+      "cap_events": 63,
+      "coefficient_state_max_abs": 5.580588293696565e-07,
+      "lanes": 2,
+      "minimum_global_alpha": 0.8076555132865906,
+      "original_query_max_abs": 0.0,
+      "overlap_read_max_abs": 5.662216775448314e-07,
+      "seed": 202,
+      "source": "archived_selected",
+      "state_max_abs": 0.0,
+      "value_width": 2048,
+      "writes_per_lane": 36,
+      "zero_bank_residual_max_abs": 0.0,
+      "zero_initialized_correction_query_max_abs": 0.0
+    }
+  ],
+  "python": "3.12.10",
+  "ridge": [
+    {
+      "case": "full_width",
+      "direct_solves": 16,
+      "final_batch_S_error": 3.599125995012997e-07,
+      "final_ridge_gram_condition": 5.831594689524291,
+      "key_dimension": 62,
+      "maximum_P_error": 6.939441785647205e-07,
+      "maximum_P_skew": 0.0,
+      "maximum_S_error": 3.62476492377084e-07,
+      "minimum_P_eigenvalue": 0.6859187371846932,
+      "seed": 211938,
+      "steps": 16,
+      "value_width": 2048,
+      "zero_weight_writes": 1
+    },
+    {
+      "case": "overcomplete",
+      "direct_solves": 256,
+      "final_batch_S_error": 1.0620897528124118e-06,
+      "final_ridge_gram_condition": 8.009893380594034,
+      "key_dimension": 62,
+      "maximum_P_error": 1.2658293386813568e-06,
+      "maximum_P_skew": 0.0,
+      "maximum_S_error": 1.4283743217102796e-06,
+      "minimum_P_eigenvalue": 0.2013834988826505,
+      "seed": 211939,
+      "steps": 256,
+      "value_width": 31,
+      "zero_weight_writes": 16
+    },
+    {
+      "case": "long_near_collinear",
+      "direct_solves": 1536,
+      "final_batch_S_error": 7.318872659540566e-05,
+      "final_ridge_gram_condition": 2883.868556204654,
+      "key_dimension": 62,
+      "maximum_P_error": 3.1060993834763906e-05,
+      "maximum_P_skew": 0.0,
+      "maximum_S_error": 8.24188361439888e-05,
+      "minimum_P_eigenvalue": 0.0013992224667531694,
+      "seed": 211940,
+      "steps": 1536,
+      "value_width": 8,
+      "zero_weight_writes": 91
+    }
+  ],
+  "schema": "interference-equation-audit-1",
+  "source_hash_convention": "Python source normalized to LF; JSON and private checkpoints hashed as bytes",
+  "source_sha256": {
+    "audit_math21.py": "cd47d894163182c15f679ce2c834ed539b4fe7564de6ecb1f2cbec8fe7aaf1f6",
+    "freeze.json": "e2a1adaecdba93c353f7dcc340ec8c70c094f8eb9a14cb9be35df1b921511ae1",
+    "memory20.py": "8ba8a2bd0e4651b7b7595fd6fbb2e903bd5ab523515882b91df46888293027e6",
+    "memory21.py": "8a0f2a13b9e13e5ca9f487a8bfc8a5bd7af45e4d0a2c917326dbb223ce53bcd6"
+  },
+  "status": "PASS",
+  "torch": "2.15.0+cpu"
+}

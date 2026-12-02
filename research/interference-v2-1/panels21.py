@@ -1,0 +1,153 @@
+"""Generate prospective panels with the pinned native tokenizer, with no model inference."""
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import random
+import sys
+
+from language21 import LANG
+
+HERE = Path(__file__).resolve().parent
+RESEARCH = HERE.parent
+sys.path.insert(0, str(RESEARCH / "associative-v2"))
+import panels20 as old
+older = old.older
+
+SIZES = {"train":32, "dev":12, "A":24, "B":24}
+SEEDS = {"train":211071,"dev":212071,"A":213071,"B":214071}
+VERBS = {"train":("wrapped","kept"),"dev":("marked","found"),"A":("saved","selected"),"B":("listed","requested")}
+EVENTS = ("rested by the ferry","left before sunset","waited near the stairs","looked across the square")
+COLORS = ("amber","green","blue","white","red","black","gray","pink")
+
+def read(path):
+    return json.loads(path.read_bytes())
+
+def build(model, tokenizer, dest):
+    with model.open("rb") as stream:
+        if hashlib.file_digest(stream,"sha256").hexdigest()!=older.MODEL_SHA256:
+            raise ValueError("Incorrect tokenizer model")
+    tok=older.Tokenizer(tokenizer,model)
+    banned=older.prior_token_ids()
+    old_names=set()
+    for fname in older.FILENAMES.values():
+        banned.update(read(older.HERE/"panels"/fname)["candidates"])
+    for split in SIZES:
+        for folder in ("causal-v1-9","associative-v2"):
+            for group in read(RESEARCH/folder/"panels"/(split+".json"))["groups"]:
+                banned.update(group["candidates"])
+                if folder=="associative-v2":
+                    old_names.update(group["keys"])
+                    for chunk in group["competing"]:
+                        banned.add(chunk[-1])
+    fixed_text=[s for corpus in LANG.values() for s in corpus]
+    fixed_text.extend(" "+s for s in COLORS+EVENTS)
+    fixed_text.extend(" "+v+" the" for verbs in VERBS.values() for v in verbs)
+    fixed_text.extend((" which item?\nAnswer: the","In the register, ",".\nName the item: the"," item as a gift."))
+    tok.fill(fixed_text)
+    for s in fixed_text:
+        banned.update(tok[s])
+    words=older.eligible(tok,sorted(set(old.panels19.WORDS+old.EXTRA)),banned)
+    random.Random(210003).shuffle(words)
+    widths={s:max(32,2*n) for s,n in SIZES.items()}
+    total=sum(widths.values())+8*len(SIZES)
+    if len(words)<total:
+        raise ValueError(f"Insufficient unused item tokens: {len(words)} for {total}")
+    names=sorted((set(older.NAMES)|{w.capitalize() for w in words[total:]})-old_names)
+    tok.fill(names+["\n"+n for n in names]+["\n"])
+    names=[n for n in names if len(tok[n])==1 and tok["\n"+n]==tok["\n"]+tok[n]]
+    random.Random(210013).shuffle(names)
+    if len(names)<64:
+        raise ValueError(f"Insufficient fresh call signs: {len(names)}")
+    books={}
+    start=0
+    for i,(split,n) in enumerate(SIZES.items()):
+        rng=random.Random(SEEDS[split])
+        width=widths[split]
+        pool=words[start:start+width]
+        other=words[start+width:start+width+8]
+        start+=width+8
+        tags=names[16*i:16*i+8]
+        filler=names[16*i+8:16*i+16]
+        verbs=VERBS[split]
+        unrelated=["\n"+k+" "+event for k in filler for event in EVENTS]
+        competing=["\n"+k+" "+verbs[1]+" the "+other[(j+a)%8] for j,k in enumerate(filler) for a in range(4)]
+        tok.fill(unrelated+competing)
+        book={"split":split,"seed":SEEDS[split],"language":[{"text":s,"ids":tok[s]} for s in LANG[split]],"groups":[]}
+        pending=[]
+        texts=set()
+        for j in range(n):
+            keys=rng.sample(tags,4)
+            pair=pool[2*j:2*j+2]
+            values=pair+rng.sample([w for w in pool if w not in pair],2)
+            alphabet=values+rng.sample([w for w in pool if w not in values],28)
+            rng.shuffle(alphabet)
+            v=verbs[j%2]
+            forms={str(a):["\n"+k+" "+v+" the "+values[h^a if h<2 else h] for h,k in enumerate(keys)] for a in (0,1)}
+            questions=["\n"+k+" "+v+" which item?\nAnswer: the" for k in keys]
+            more={}
+            if split in ("A","B") and j<8:
+                more["position"]={"facts":{a:"\nIn the register, "+keys[0]+" "+v+" the "+values[int(a)]+" as a gift." for a in forms},
+                                  "question":"\nWhich item did "+keys[0]+" record?\nAnswer: the",
+                                  "targets":[[" "+w] for w in pair]}
+                colors=[COLORS[(2*j+h)%len(COLORS)] for h in (0,1)]
+                more["two_token"]={"facts":{a:"\n"+keys[0]+" "+v+" the "+colors[int(a)]+" "+values[int(a)] for a in forms},
+                                   "question":"\n"+keys[0]+" "+v+" which colored item?\nAnswer: the",
+                                   "targets":[[" "+c," "+w] for c,w in zip(colors,pair)]}
+            for spec in more.values():
+                texts.update(spec["facts"].values())
+                texts.add(spec["question"])
+                for answer in spec["targets"]:
+                    texts.update(answer)
+                    texts.add(spec["question"]+"".join(answer))
+            for row in forms.values():
+                texts.update(row)
+                texts.update(t+q for t in row for q in questions)
+                texts.update(a+b for a,b in zip(row,row[1:]))
+            texts.update(questions)
+            texts.update(q+" "+w for q in questions for w in values)
+            pending.append((keys,values,alphabet,forms,questions,rng.sample(range(4),4),
+                            rng.sample(unrelated,32),rng.sample(competing,32),more))
+        tok.fill(texts)
+        for j,(keys,values,alphabet,forms,asks,order,dist,comp,more) in enumerate(pending):
+            y=[tok[" "+w][0] for w in values]
+            cand=[tok[" "+w][0] for w in alphabet]
+            facts={a:[tok[t] for t in row] for a,row in forms.items()}
+            for a,row in forms.items():
+                for h,t in enumerate(row):
+                    assert tok[t][1]==tok[keys[h]][0] and tok[t][-1]==y[h^int(a) if h<2 else h]
+                    assert all(tok[t+q]==tok[t]+tok[q] for q in asks)
+                assert all(tok[t+u]==tok[t]+tok[u] for t,u in zip(row,row[1:]))
+            assert Counter(sum(facts["0"],[]))==Counter(sum(facts["1"],[]))
+            for h,q in enumerate(asks):
+                assert tok[q][1]==tok[keys[h]][0] and set(tok[q]).isdisjoint(cand)
+                assert all(tok[q+" "+w]==tok[q]+tok[" "+w] for w in values)
+            assert all(set(tok[t]).isdisjoint(cand) for t in dist+comp)
+            g={"group":j,"family":verbs[j%2],"keys":keys,"words":values,"values":y,"candidates":cand,"order":order,
+               "facts":facts,"questions":[tok[t] for t in asks],"unrelated":[tok[t] for t in dist],"competing":[tok[t] for t in comp]}
+            if more:
+                g["extension"]={}
+                for arm,spec in more.items():
+                    q=spec["question"]
+                    targets=[]
+                    for ans in spec["targets"]:
+                        ids=sum((tok[t] for t in ans),[])
+                        assert len(ids)==len(ans) and tok[q+"".join(ans)]==tok[q]+ids
+                        targets.append(ids)
+                    g["extension"][arm]={"facts":{a:tok[t] for a,t in spec["facts"].items()},"query":tok[q],"targets":targets}
+            book["groups"].append(g)
+        books[split]=book
+    target_sets={s:set(t for g in b["groups"] for t in g["candidates"]) for s,b in books.items()}
+    assert sum(map(len,target_sets.values()))==len(set.union(*target_sets.values()))
+    dest.mkdir(exist_ok=False,parents=True)
+    for s,b in books.items():
+        old.dump(dest/(s+".json"),b)
+    old.dump(dest/"sha256.json",{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(dest.glob("*.json"))})
+
+if __name__=="__main__":
+    ap=argparse.ArgumentParser(description=__doc__)
+    for opt in ("model","tokenizer","out"):
+        ap.add_argument("--"+opt,type=Path,required=True)
+    a=ap.parse_args()
+    build(a.model,a.tokenizer,a.out)
