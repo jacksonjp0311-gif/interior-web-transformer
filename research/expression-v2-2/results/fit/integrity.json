@@ -1,0 +1,24 @@
+{
+  "source_hashes": {
+    "201": "d54ac0e7907db4ce237c3fbd7a33deca0ca554318cf565467c9139d03254ed00",
+    "202": "4c0c53dfad0f64b71fdedb28cc36ad6b2c0a16f571c1f2ec03c46ba9a25382ff"
+  },
+  "source_digests_after": {
+    "A.201": "ea0904b5b9aeb8125c2c84f6f285248c8277cea7c0264cb2b24989c922e49404",
+    "B.201": "ea0904b5b9aeb8125c2c84f6f285248c8277cea7c0264cb2b24989c922e49404",
+    "C.201": "ea0904b5b9aeb8125c2c84f6f285248c8277cea7c0264cb2b24989c922e49404",
+    "D.201": "ea0904b5b9aeb8125c2c84f6f285248c8277cea7c0264cb2b24989c922e49404",
+    "A.202": "dda6e1d32880e09b5c612d75695b88585955988c5f1f02f110145b7c3ad4ea5b",
+    "B.202": "dda6e1d32880e09b5c612d75695b88585955988c5f1f02f110145b7c3ad4ea5b",
+    "C.202": "dda6e1d32880e09b5c612d75695b88585955988c5f1f02f110145b7c3ad4ea5b",
+    "D.202": "dda6e1d32880e09b5c612d75695b88585955988c5f1f02f110145b7c3ad4ea5b"
+  },
+  "train_cache_checked": {
+    "write": 192,
+    "query": 48,
+    "teacher": 192
+  },
+  "development_cache_calls_verified": 1553,
+  "zero_bank_residual_equality_checked_each_update": true,
+  "frozen_read_equal_historical_each_factual_and_language_training_batch": true
+}

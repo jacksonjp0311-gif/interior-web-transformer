@@ -1,0 +1,29 @@
+{
+  "training": {
+    "updates": 2304,
+    "by_model": {
+      "B.201": 384,
+      "C.201": 384,
+      "D.201": 384,
+      "B.202": 384,
+      "C.202": 384,
+      "D.202": 384
+    },
+    "training_decisions": 13824,
+    "teacher_case_uses_by_seed": {
+      "201": 1536,
+      "202": 1536
+    },
+    "worst_logged_ce_vs_log_partition_minus_logit": 0.00011219829320907593
+  },
+  "selection_status": "SELECTED",
+  "status": "reproduced",
+  "common_step": 384,
+  "selected_arm": "D",
+  "development_gates_met": false,
+  "validation_cells": 48,
+  "validation_observations": 1408,
+  "language_observations": 512,
+  "initialization_checks": 320,
+  "scope": "Native CE, both hinges, actual donor and weighted total recomputed; teacher KL, regularizers and unrestricted decisions use forward-time receipts. Development selection recomputed from grouped rows."
+}

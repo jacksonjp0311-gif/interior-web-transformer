@@ -1,0 +1,25 @@
+{
+  "geometry_rows": {
+    "dev": 32,
+    "train": 64
+  },
+  "accepted_training_teachers": {
+    "201": 26,
+    "202": 26
+  },
+  "training_teacher_uses": 3072,
+  "native_head_checks": {
+    "head_parity": 96,
+    "reset_parity": 96
+  },
+  "disjoint_panel_hashes": {
+    "train": "69bae4b52518397644c781664a1e109efe96fc3173f6a4fcfcb4609fc6d0b19c",
+    "dev": "ce7a475df6f345feb52fc55ebfd020a2772dbb2c13539b0bbfa687bba42fa752"
+  },
+  "geometry_status": "complete",
+  "v21_checkpoints_sha256": {
+    "201": "d54ac0e7907db4ce237c3fbd7a33deca0ca554318cf565467c9139d03254ed00",
+    "202": "4c0c53dfad0f64b71fdedb28cc36ad6b2c0a16f571c1f2ec03c46ba9a25382ff"
+  },
+  "scope": "Projected-head parity and admitted interventions are forward-time receipts. oracle22.py replays archived projected coefficients where available."
+}

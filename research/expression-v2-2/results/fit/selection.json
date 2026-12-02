@@ -1,0 +1,56 @@
+{
+  "status": "SELECTED",
+  "ready_for_seal": true,
+  "checkpoints": {
+    "201": {
+      "file": "winner.201.pt",
+      "sha256": "644ec7de7479bfcd9b34444234f1751a1f4e2f7af3a411f7b12a9dc9cc3f0278"
+    },
+    "202": {
+      "file": "winner.202.pt",
+      "sha256": "7a6f10d5b4e63998f5a4f5c599b5c8e8811fe847c9d2cc59880d97ad6218c302"
+    }
+  },
+  "source_checkpoints_sha256": {
+    "201": "d54ac0e7907db4ce237c3fbd7a33deca0ca554318cf565467c9139d03254ed00",
+    "202": "4c0c53dfad0f64b71fdedb28cc36ad6b2c0a16f571c1f2ec03c46ba9a25382ff"
+  },
+  "selected_arm": "D",
+  "selected_reader": "D",
+  "writer": "ridge62",
+  "readout": "D",
+  "selected_writer": "ridge62",
+  "selected_readout": "D",
+  "seeds": [
+    201,
+    202
+  ],
+  "teacher_counts": {
+    "201": 26,
+    "202": 26
+  },
+  "development_gates_met": false,
+  "validation_groups": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "common_step": 384,
+  "attempted_updates": {
+    "B.201": 384,
+    "C.201": 384,
+    "D.201": 384,
+    "B.202": 384,
+    "C.202": 384,
+    "D.202": 384
+  },
+  "stopping_rule": "384_step_ceiling",
+  "minimum_training_met": true,
+  "monitor_checkpoints_completed": 5,
+  "seconds": 2042.0149999999994
+}

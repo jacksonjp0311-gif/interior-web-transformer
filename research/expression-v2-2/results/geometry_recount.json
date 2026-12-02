@@ -1,0 +1,13 @@
+{
+  "cross_checked_dual_bounds": 221,
+  "full_vocabulary_scans": 2,
+  "native_head_error_max": 1.5497207641601562e-05,
+  "native_head_exact_winner_matches": 541,
+  "native_head_probes": 541,
+  "native_margin_receipts": 541,
+  "oracle_row_sha256": "6c1e23fc6cf199af7f3bcb0105c1d5a8c98d0842f9bfe2f8edb1f50dd1ef016d",
+  "rows": 96,
+  "scope": "All published dual bounds and native margins. Two complete projected-vocabulary examples; other full scans are forward-time receipts.",
+  "status": "complete",
+  "training_witnesses": 52
+}

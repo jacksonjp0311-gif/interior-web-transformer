@@ -1,0 +1,15 @@
+{
+  "checkpoints": {
+    "201": {
+      "file": "winner.201.pt",
+      "sha256": "644ec7de7479bfcd9b34444234f1751a1f4e2f7af3a411f7b12a9dc9cc3f0278"
+    },
+    "202": {
+      "file": "winner.202.pt",
+      "sha256": "7a6f10d5b4e63998f5a4f5c599b5c8e8811fe847c9d2cc59880d97ad6218c302"
+    }
+  },
+  "protocol_commit": "f0eee522d1a513cd785ca71734d39dc3fb2e002c",
+  "reset_sha256": "dcbbc70d3bbf5779ae39a9a73b6ac649e1442542f1bd569e1ecd32b844988c0b",
+  "selection_sha256": "1eee24ea531e4142a80b9335c6327f3013a2abac5419bd15fa40cef1c81afaf2"
+}

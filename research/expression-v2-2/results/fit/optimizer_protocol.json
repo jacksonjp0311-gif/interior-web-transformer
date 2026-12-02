@@ -1,0 +1,559 @@
+{
+  "parameters": {
+    "A.201": {
+      "trainable": 0,
+      "frozen": 300997,
+      "frozen_buffers": 126976,
+      "bytes_per_stream": 523280
+    },
+    "B.201": {
+      "trainable": 4,
+      "frozen": 300997,
+      "frozen_buffers": 126976,
+      "bytes_per_stream": 523280
+    },
+    "C.201": {
+      "trainable": 131155,
+      "frozen": 300997,
+      "frozen_buffers": 126976,
+      "bytes_per_stream": 523280
+    },
+    "D.201": {
+      "trainable": 98404,
+      "frozen": 300997,
+      "frozen_buffers": 126976,
+      "bytes_per_stream": 523280
+    },
+    "A.202": {
+      "trainable": 0,
+      "frozen": 300997,
+      "frozen_buffers": 126976,
+      "bytes_per_stream": 523280
+    },
+    "B.202": {
+      "trainable": 4,
+      "frozen": 300997,
+      "frozen_buffers": 126976,
+      "bytes_per_stream": 523280
+    },
+    "C.202": {
+      "trainable": 131155,
+      "frozen": 300997,
+      "frozen_buffers": 126976,
+      "bytes_per_stream": 523280
+    },
+    "D.202": {
+      "trainable": 98404,
+      "frozen": 300997,
+      "frozen_buffers": 126976,
+      "bytes_per_stream": 523280
+    }
+  },
+  "cached_teacher_checks": {
+    "201": [
+      {
+        "group": 0,
+        "assignment": 0,
+        "query": 0,
+        "target": 39029,
+        "cached_margin": 0.024282455444335938,
+        "rival": 64106,
+        "accepted": true
+      },
+      {
+        "group": 0,
+        "assignment": 0,
+        "query": 1,
+        "target": 11051,
+        "cached_margin": 0.02423095703125,
+        "rival": 1118,
+        "accepted": true
+      },
+      {
+        "group": 0,
+        "assignment": 1,
+        "query": 0,
+        "target": 11051,
+        "cached_margin": 0.024720191955566406,
+        "rival": 15775,
+        "accepted": true
+      },
+      {
+        "group": 0,
+        "assignment": 1,
+        "query": 1,
+        "target": 39029,
+        "cached_margin": 0.025026321411132812,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 1,
+        "assignment": 0,
+        "query": 0,
+        "target": 6700,
+        "cached_margin": 0.023317337036132812,
+        "rival": 1414,
+        "accepted": true
+      },
+      {
+        "group": 1,
+        "assignment": 0,
+        "query": 1,
+        "target": 30223,
+        "cached_margin": 0.02267169952392578,
+        "rival": 12177,
+        "accepted": true
+      },
+      {
+        "group": 1,
+        "assignment": 1,
+        "query": 0,
+        "target": 30223,
+        "cached_margin": 0.022703170776367188,
+        "rival": 12177,
+        "accepted": true
+      },
+      {
+        "group": 1,
+        "assignment": 1,
+        "query": 1,
+        "target": 6700,
+        "cached_margin": 0.022487640380859375,
+        "rival": 1328,
+        "accepted": true
+      },
+      {
+        "group": 2,
+        "assignment": 0,
+        "query": 1,
+        "target": 2015,
+        "cached_margin": 0.021862030029296875,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 2,
+        "assignment": 1,
+        "query": 0,
+        "target": 2015,
+        "cached_margin": 0.023039817810058594,
+        "rival": 5572,
+        "accepted": true
+      },
+      {
+        "group": 3,
+        "assignment": 0,
+        "query": 0,
+        "target": 14034,
+        "cached_margin": 0.02201557159423828,
+        "rival": 22544,
+        "accepted": true
+      },
+      {
+        "group": 3,
+        "assignment": 1,
+        "query": 1,
+        "target": 14034,
+        "cached_margin": 0.0220489501953125,
+        "rival": 10106,
+        "accepted": true
+      },
+      {
+        "group": 4,
+        "assignment": 0,
+        "query": 0,
+        "target": 3177,
+        "cached_margin": 0.021454811096191406,
+        "rival": 1118,
+        "accepted": true
+      },
+      {
+        "group": 4,
+        "assignment": 0,
+        "query": 1,
+        "target": 1576,
+        "cached_margin": 0.021791458129882812,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 4,
+        "assignment": 1,
+        "query": 0,
+        "target": 1576,
+        "cached_margin": 0.02167510986328125,
+        "rival": 220,
+        "accepted": true
+      },
+      {
+        "group": 4,
+        "assignment": 1,
+        "query": 1,
+        "target": 3177,
+        "cached_margin": 0.022123336791992188,
+        "rival": 22544,
+        "accepted": true
+      },
+      {
+        "group": 5,
+        "assignment": 0,
+        "query": 0,
+        "target": 3364,
+        "cached_margin": 0.021875381469726562,
+        "rival": 5016,
+        "accepted": true
+      },
+      {
+        "group": 5,
+        "assignment": 0,
+        "query": 1,
+        "target": 11639,
+        "cached_margin": 0.021427154541015625,
+        "rival": 5054,
+        "accepted": true
+      },
+      {
+        "group": 5,
+        "assignment": 1,
+        "query": 0,
+        "target": 11639,
+        "cached_margin": 0.021610260009765625,
+        "rival": 855,
+        "accepted": true
+      },
+      {
+        "group": 5,
+        "assignment": 1,
+        "query": 1,
+        "target": 3364,
+        "cached_margin": 0.020946502685546875,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 6,
+        "assignment": 0,
+        "query": 0,
+        "target": 25794,
+        "cached_margin": 0.026495933532714844,
+        "rival": 77238,
+        "accepted": true
+      },
+      {
+        "group": 6,
+        "assignment": 1,
+        "query": 1,
+        "target": 25794,
+        "cached_margin": 0.02621746063232422,
+        "rival": 1118,
+        "accepted": true
+      },
+      {
+        "group": 7,
+        "assignment": 0,
+        "query": 0,
+        "target": 7766,
+        "cached_margin": 0.021269798278808594,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 7,
+        "assignment": 0,
+        "query": 1,
+        "target": 2376,
+        "cached_margin": 0.023293495178222656,
+        "rival": 4593,
+        "accepted": true
+      },
+      {
+        "group": 7,
+        "assignment": 1,
+        "query": 0,
+        "target": 2376,
+        "cached_margin": 0.025659561157226562,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 7,
+        "assignment": 1,
+        "query": 1,
+        "target": 7766,
+        "cached_margin": 0.021951675415039062,
+        "rival": 1455,
+        "accepted": true
+      }
+    ],
+    "202": [
+      {
+        "group": 0,
+        "assignment": 0,
+        "query": 0,
+        "target": 39029,
+        "cached_margin": 0.02171611785888672,
+        "rival": 12293,
+        "accepted": true
+      },
+      {
+        "group": 0,
+        "assignment": 0,
+        "query": 1,
+        "target": 11051,
+        "cached_margin": 0.023557662963867188,
+        "rival": 1118,
+        "accepted": true
+      },
+      {
+        "group": 0,
+        "assignment": 1,
+        "query": 0,
+        "target": 11051,
+        "cached_margin": 0.02262592315673828,
+        "rival": 19242,
+        "accepted": true
+      },
+      {
+        "group": 0,
+        "assignment": 1,
+        "query": 1,
+        "target": 39029,
+        "cached_margin": 0.023242950439453125,
+        "rival": 2018,
+        "accepted": true
+      },
+      {
+        "group": 1,
+        "assignment": 0,
+        "query": 0,
+        "target": 6700,
+        "cached_margin": 0.023992538452148438,
+        "rival": 1414,
+        "accepted": true
+      },
+      {
+        "group": 1,
+        "assignment": 0,
+        "query": 1,
+        "target": 30223,
+        "cached_margin": 0.022897720336914062,
+        "rival": 3487,
+        "accepted": true
+      },
+      {
+        "group": 1,
+        "assignment": 1,
+        "query": 0,
+        "target": 30223,
+        "cached_margin": 0.02297687530517578,
+        "rival": 12177,
+        "accepted": true
+      },
+      {
+        "group": 1,
+        "assignment": 1,
+        "query": 1,
+        "target": 6700,
+        "cached_margin": 0.02563762664794922,
+        "rival": 26688,
+        "accepted": true
+      },
+      {
+        "group": 2,
+        "assignment": 0,
+        "query": 1,
+        "target": 2015,
+        "cached_margin": 0.02246570587158203,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 2,
+        "assignment": 1,
+        "query": 0,
+        "target": 2015,
+        "cached_margin": 0.024437904357910156,
+        "rival": 2609,
+        "accepted": true
+      },
+      {
+        "group": 3,
+        "assignment": 0,
+        "query": 0,
+        "target": 14034,
+        "cached_margin": 0.022060394287109375,
+        "rival": 2236,
+        "accepted": true
+      },
+      {
+        "group": 3,
+        "assignment": 1,
+        "query": 1,
+        "target": 14034,
+        "cached_margin": 0.023366928100585938,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 4,
+        "assignment": 0,
+        "query": 0,
+        "target": 3177,
+        "cached_margin": 0.022369384765625,
+        "rival": 1118,
+        "accepted": true
+      },
+      {
+        "group": 4,
+        "assignment": 0,
+        "query": 1,
+        "target": 1576,
+        "cached_margin": 0.021413803100585938,
+        "rival": 2236,
+        "accepted": true
+      },
+      {
+        "group": 4,
+        "assignment": 1,
+        "query": 0,
+        "target": 1576,
+        "cached_margin": 0.02102375030517578,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 4,
+        "assignment": 1,
+        "query": 1,
+        "target": 3177,
+        "cached_margin": 0.02277374267578125,
+        "rival": 5436,
+        "accepted": true
+      },
+      {
+        "group": 5,
+        "assignment": 0,
+        "query": 0,
+        "target": 3364,
+        "cached_margin": 0.021950721740722656,
+        "rival": 5016,
+        "accepted": true
+      },
+      {
+        "group": 5,
+        "assignment": 0,
+        "query": 1,
+        "target": 11639,
+        "cached_margin": 0.021808624267578125,
+        "rival": 855,
+        "accepted": true
+      },
+      {
+        "group": 5,
+        "assignment": 1,
+        "query": 0,
+        "target": 11639,
+        "cached_margin": 0.02188396453857422,
+        "rival": 855,
+        "accepted": true
+      },
+      {
+        "group": 5,
+        "assignment": 1,
+        "query": 1,
+        "target": 3364,
+        "cached_margin": 0.021097183227539062,
+        "rival": 220,
+        "accepted": true
+      },
+      {
+        "group": 6,
+        "assignment": 0,
+        "query": 0,
+        "target": 25794,
+        "cached_margin": 0.03161048889160156,
+        "rival": 24052,
+        "accepted": true
+      },
+      {
+        "group": 6,
+        "assignment": 1,
+        "query": 1,
+        "target": 25794,
+        "cached_margin": 0.027962684631347656,
+        "rival": 1118,
+        "accepted": true
+      },
+      {
+        "group": 7,
+        "assignment": 0,
+        "query": 0,
+        "target": 7766,
+        "cached_margin": 0.02110004425048828,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 7,
+        "assignment": 0,
+        "query": 1,
+        "target": 2376,
+        "cached_margin": 0.021264076232910156,
+        "rival": 1455,
+        "accepted": true
+      },
+      {
+        "group": 7,
+        "assignment": 1,
+        "query": 0,
+        "target": 2376,
+        "cached_margin": 0.0222320556640625,
+        "rival": 5253,
+        "accepted": true
+      },
+      {
+        "group": 7,
+        "assignment": 1,
+        "query": 1,
+        "target": 7766,
+        "cached_margin": 0.02193164825439453,
+        "rival": 1455,
+        "accepted": true
+      }
+    ]
+  },
+  "weights": {
+    "ce": 1.0,
+    "individual": 0.8,
+    "joint": 1.0,
+    "donor": 0.4,
+    "teacher": 0.15,
+    "language": 0.5,
+    "retention": 0.2,
+    "intervention": 0.01,
+    "distillation": 0.5
+  },
+  "teacher_counts": {
+    "201": 26,
+    "202": 26
+  },
+  "milestones": [
+    0,
+    96,
+    192,
+    288,
+    384
+  ],
+  "frozen_source_digests": {
+    "201": "ea0904b5b9aeb8125c2c84f6f285248c8277cea7c0264cb2b24989c922e49404",
+    "202": "dda6e1d32880e09b5c612d75695b88585955988c5f1f02f110145b7c3ad4ea5b"
+  },
+  "train_cache_checked": {
+    "write": 192,
+    "query": 48,
+    "teacher": 192
+  },
+  "teacher_limit_seconds": 2400,
+  "final_reserve_seconds": 2400
+}
