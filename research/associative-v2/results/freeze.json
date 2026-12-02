@@ -1,0 +1,15 @@
+{
+  "checkpoints": {
+    "201": {
+      "file": "additive-gated.201.pt",
+      "sha256": "a60e7c89a9670749a988a89dd843d38a8515f8028955ba0472d30ead62019050"
+    },
+    "202": {
+      "file": "additive-gated.202.pt",
+      "sha256": "c8295ece9631dc66a1d0b4089ec8d43312541cce75d28abe118d0864da079cc2"
+    }
+  },
+  "protocol_commit": "e1de99bd2e3beafb1bc88610db5567fcabe26a41",
+  "reset_sha256": "1964b748e37455a0521f8df163ea4d2e0644a1ee25e2cd1e85adba76f011576a",
+  "selection_sha256": "38191c30865b9783b43c7e781f37ff2d3e1cdc702b7a990ef6b6d2900ddd23c6"
+}

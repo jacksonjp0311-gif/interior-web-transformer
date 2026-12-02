@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "selected_kind": "additive-gated",
+  "initial_eligible": true,
+  "full_eligible": false,
+  "seeds": [
+    201,
+    202
+  ],
+  "checkpoints": {
+    "201": {
+      "file": "additive-gated.201.pt",
+      "sha256": "a60e7c89a9670749a988a89dd843d38a8515f8028955ba0472d30ead62019050"
+    },
+    "202": {
+      "file": "additive-gated.202.pt",
+      "sha256": "c8295ece9631dc66a1d0b4089ec8d43312541cce75d28abe118d0864da079cc2"
+    }
+  },
+  "ready_for_seal": true,
+  "steps_per_fit": 64,
+  "earlier_single_gates": {
+    "delta-linear": true,
+    "delta-gated": true,
+    "additive-gated": true,
+    "ungated-write": true
+  },
+  "earlier_crossed_gates": {
+    "delta-linear": true,
+    "delta-gated": true,
+    "additive-gated": true,
+    "ungated-write": true
+  }
+}

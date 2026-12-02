@@ -1,0 +1,13 @@
+{
+  "observations": {
+    "trial": 896,
+    "timing": 84,
+    "reference": 24,
+    "language": 128
+  },
+  "completed_dev_cells_verified": 40,
+  "status": "PASS",
+  "selected_kind": "additive-gated",
+  "raw_sha256": "177cd317b9aba8a4dc64a8b1ca6e50e562d473dac859a259ac537b06d09e92f0",
+  "decision_sha256": "38191c30865b9783b43c7e781f37ff2d3e1cdc702b7a990ef6b6d2900ddd23c6"
+}
