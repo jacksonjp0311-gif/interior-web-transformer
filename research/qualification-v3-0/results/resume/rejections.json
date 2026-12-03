@@ -1,0 +1,449 @@
+{
+  "pass": false,
+  "panels": {
+    "A/201": {
+      "rejected": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "unrelated": {
+        "n": 12,
+        "hits": 10,
+        "floor": 0.9,
+        "groups": 12,
+        "mean": 0.8333333333333334,
+        "ci95": [
+          0.5833333333333334,
+          1.0
+        ],
+        "pass": false
+      },
+      "recovered": {
+        "n": 12,
+        "hits": 10,
+        "floor": 0.9,
+        "groups": 12,
+        "mean": 0.8333333333333334,
+        "ci95": [
+          0.5833333333333334,
+          1.0
+        ],
+        "pass": false
+      },
+      "restore_ok": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "ambiguous": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "irrelevant": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "wrong_relation": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "selector_rejected": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "bank_unchanged": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "pass": false
+    },
+    "A/202": {
+      "rejected": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "unrelated": {
+        "n": 12,
+        "hits": 10,
+        "floor": 0.9,
+        "groups": 12,
+        "mean": 0.8333333333333334,
+        "ci95": [
+          0.5833333333333334,
+          1.0
+        ],
+        "pass": false
+      },
+      "recovered": {
+        "n": 12,
+        "hits": 10,
+        "floor": 0.9,
+        "groups": 12,
+        "mean": 0.8333333333333334,
+        "ci95": [
+          0.5833333333333334,
+          1.0
+        ],
+        "pass": false
+      },
+      "restore_ok": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "ambiguous": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "irrelevant": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "wrong_relation": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "selector_rejected": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "bank_unchanged": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "pass": false
+    },
+    "B/201": {
+      "rejected": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "unrelated": {
+        "n": 12,
+        "hits": 11,
+        "floor": 0.9,
+        "groups": 12,
+        "mean": 0.9166666666666666,
+        "ci95": [
+          0.75,
+          1.0
+        ],
+        "pass": true
+      },
+      "recovered": {
+        "n": 12,
+        "hits": 8,
+        "floor": 0.9,
+        "groups": 12,
+        "mean": 0.6666666666666666,
+        "ci95": [
+          0.4166666666666667,
+          0.9166666666666666
+        ],
+        "pass": false
+      },
+      "restore_ok": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "ambiguous": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "irrelevant": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "wrong_relation": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "selector_rejected": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "bank_unchanged": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "pass": false
+    },
+    "B/202": {
+      "rejected": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "unrelated": {
+        "n": 12,
+        "hits": 11,
+        "floor": 0.9,
+        "groups": 12,
+        "mean": 0.9166666666666666,
+        "ci95": [
+          0.75,
+          1.0
+        ],
+        "pass": true
+      },
+      "recovered": {
+        "n": 12,
+        "hits": 9,
+        "floor": 0.9,
+        "groups": 12,
+        "mean": 0.75,
+        "ci95": [
+          0.5,
+          1.0
+        ],
+        "pass": false
+      },
+      "restore_ok": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "ambiguous": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "irrelevant": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "wrong_relation": {
+        "n": 12,
+        "hits": 12,
+        "floor": 0.95,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "selector_rejected": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "bank_unchanged": {
+        "n": 12,
+        "hits": 12,
+        "floor": 1.0,
+        "groups": 12,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "pass": false
+    }
+  }
+}

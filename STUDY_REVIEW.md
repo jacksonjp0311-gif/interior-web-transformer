@@ -1,5 +1,11 @@
 # Study review checkpoint
 
+## v3.0 · HOLD at Stage 1
+
+The numerical raw read was exact on the primary fresh positives. The additive blend failed native expression on 344 of those sequences, and forced preservation failed in every stratum. All malformed replacements blocked stale reads. A subsequent valid commit did not guarantee the correct native answer. The same historical primary tasks also showed a substantial regression from v2.6. [Results](research/qualification-v3-0/RESULTS.md) · [Ledger](research/qualification-v3-0/QUALIFICATION.md)
+
+The published [pre-scoring correction](research/qualification-v3-0/CONTINUATION.md) preserved the original selector and controller choices. No refit or duplicate scored run occurred. Stages 2 and 3 remain blocked. The next decision is whether to authorize an independent study of the gain needed for a correct first token versus the maximum gain tolerated on irrelevant prose. No merge or additional cycle.
+
 ## v2.6.0 · Human review required
 
 **HOLD.** The preregistered revision, capacity, grammar and scripted composition criteria passed in both panels and both seeds. Forced active-injection preservation failed in each stratum. While ordinary routing produced no false activations on the tested prose, injecting an unrelated fact caused a large loss, exceeding even the earlier frozen system. The three positive primary errors first appeared at STORE selection. A rejected revision can leave a stale answer active.

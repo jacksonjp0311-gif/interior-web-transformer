@@ -1,8 +1,30 @@
 # Interior Web Transformers: Sparse Packet Memory as a First-Class Substrate
 
-**James Jackson**
+**James Paul Jackson**
 
-December 2026 · Research package v2.6.0 · Technical revision
+December 2026 · Research package v3.0 · Technical revision
+
+## v3.0 · When a correct memory read fails to become the answer
+
+**HOLD at the first qualification stage.** The prior version could revise a binding but sometimes exposed an obsolete value after rejecting a correction. It also damaged ordinary predictions when an irrelevant read was forced. This campaign measured both problems together. It retained the active-set ridge bank and fitted a small relevance and strength controller on a separate calibration split. The resulting system reliably suppressed the tested stale reads and regressed on native recall. [Preregistration](research/qualification-v3-0/PREREGISTRATION.md) · [Decision ledger](research/qualification-v3-0/QUALIFICATION.md)
+
+### Mechanism
+
+A unique full parse identifies the current key, relation and ordered value span using a fixed grammar. The v2.6 numerical bank persists across the reset. A failed identifiable correction leaves its numerical columns intact and marks that binding unavailable until a successful rewrite or deletion. The header, quarantine bits, checksum and bank occupy 515,684 bytes. A temporary one-byte cursor advances with actual native emissions. No historical text or answer table is available to the deployment path. [Architecture and derivation](research/qualification-v3-0/ARCHITECTURE.md)
+
+Given a retrieved vector $r$ and ordinary residual $h$, the system forms $h'=h+g\alpha r$. Relevance is zero for invalid reads. For eligible reads the controller uses features of the current residual, membership, read magnitude and continuation state. The displacement has norm at most $4\|h\|$. The ordinary frozen final normalization and full vocabulary head generate the next token. The fit used full-head cross-entropy, a true-versus-rival margin, relevance classification and distributional preservation on negative requests. Two seeds independently selected step 32 from the registered development schedule. No inherited weights changed.
+
+### Locating the failure
+
+Each fresh panel has 12 independent base contexts. Both seeds reuse each panel. The 1,632 positive primary questions include matched assignments and repeated interventions. All 4,080 intended positions had membership and an open route. Scoring the unblended vector with the frozen head recovered every target on the recorded paths. The blended output produced 1,288 correct sequences. All 344 misses began at ordinal zero, before any generated prefix could have introduced an error. This isolates a loss of winning logit order at the combination of read and residual. It does not identify the optimal gain or imply that every incorrect output in other regimes has this source.
+
+Latest answers were exact on 498/672 trials and unchanged answers on 790/960. The accumulated v2.5 comparator gave 250/672 and 960/960. Reciprocal swapped and empty controls each had zero exact hits on 1,632 positive questions. The candidate failed the required absolute floors. At 61 singletons the first raw winners were correct on 488/488 trials while only 146 complete sequences were correct. Separately, on the original v2.6 primary questions the candidate gave 1,092/1,632 against 1,629/1,632 in the archived system. All four context-clustered paired intervals for that difference lay below zero. [Analysis](research/qualification-v3-0/RESULTS.md) · [Reproducible evidence](research/qualification-v3-0/REPLAY.md)
+
+### Preserving ordinary behavior
+
+None of the 48 malformed replacement probes exposed a stale answer. All subsequent valid corrections committed, with 37/48 exact repaired answers. The automatic route remained closed on all 128 fresh ordinary checks. Forcing relevance open at a matched genuine request's strength changed every tested residual and 96 top tokens. Mean target NLL increased by 3.27–3.79 nats across fresh strata. All upper paired 95% limits exceeded 0.25 nats. Recomputing strength on the unrelated residual reduced the effect in a separate diagnostic. It does not pass the registered forced test.
+
+The two-cohort integration failure closed the sentence and practical stages. No claims follow about open-ended language, cross-process retention, equal-budget practical baselines or the second backbone. The pre-scoring startup failure and no-refit continuation are [archived](research/qualification-v3-0/CONTINUATION.md). The appropriate next diagnostic is a paired comparison of the gain thresholds for first-token expression and prose preservation on new contexts. This review includes no further fitting or qualification.
 
 ## v2.6.0 · Selective revision after a context reset
 

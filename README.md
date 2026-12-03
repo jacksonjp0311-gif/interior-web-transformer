@@ -1,5 +1,36 @@
 # Interior Web Transformer
 
+**James Paul Jackson** · **v3.0 qualification · HOLD**
+
+Interior Web Transformer studies whether a frozen language model can use a bounded numerical memory after its text context has been reset. The current system stores up to 61 ordered token slots, replaces whole bindings and suppresses stale answers after rejected updates.
+
+### What worked and where it failed
+
+On fresh synthetic records the raw numerical read recovered **1,632/1,632** positive primary sequences. The final native output recovered **1,288/1,632**. All 344 errors began on the first token after the read was added to the ordinary residual. All 48 malformed updates blocked stale access. Forcing unrelated reads into ordinary prompts still exceeded the language-loss threshold.
+
+On the same historical primary questions, native exact recall declined from 1,629/1,632 in v2.6 to 1,092/1,632. This regression, the fresh failures and the earlier startup interruption are preserved. Stage 1 failed. The sentence, restart, practical comparison and second-backbone stages stayed closed.
+
+| Start here | Contents |
+|---|---|
+| [Study results](research/qualification-v3-0/RESULTS.md) · [Decision ledger](research/qualification-v3-0/QUALIFICATION.md) | Measured outcomes, paired uncertainty and failures |
+| [White paper](WHITEPAPER.md) · [Architecture diagram](research/qualification-v3-0/ARCHITECTURE.md) | Model boundary, transaction and residual math |
+| [Preregistration](research/qualification-v3-0/PREREGISTRATION.md) · [Data](research/qualification-v3-0/DATA.md) | Frozen splits, controls and advancement criteria |
+| [Reproduction](research/qualification-v3-0/REPLAY.md) · [Costs](research/qualification-v3-0/COSTS.md) | Portable verification, local assets and resource limits |
+| [Raw evidence](research/qualification-v3-0/results/resume/) · [Hashes](research/qualification-v3-0/evidence_sha256.json) | Predictions, interventions and provenance |
+
+### Verify without model weights
+
+Use Python 3.11+ and NumPy from the repository root.
+
+```sh
+python -B research/qualification-v3-0/replay30.py --history
+python -B research/qualification-v3-0/ledger30.py
+```
+
+The 515,684-byte stream and frozen 35B Q4 backbone were assessed on controlled token grammars. Results do not establish general memory, model portability or compression. This review branch awaits a human decision.
+
+## v2.6 review
+
 **v2.6.0 · HOLD at human review.** On matched conflicting writes, the active numerical bank returned the latest value on **96/96** unrestricted queries after reset. Frozen v2.5 returned it on 32/96. Holding every chunk fixed and reversing only write order gave 96/96 versus 33/96. The new bank retained 959/960 unchanged answers across the primary tasks. These measurements reuse 24 base contexts under two frozen seeds.
 
 Ordinary prompts bypassed memory cleanly. Forcing unrelated memory into the same residuals increased mean target loss by 59.91–71.92 nats across panels and seeds, failing the registered 0.25-nat ceiling. The system also returned stale answers after rejected replacement inputs. The 515,636-byte bank holds at most 61 ordered token slots. It uses a frozen model and no historical text at READ. This release is limited to marked synthetic records.

@@ -1,0 +1,25 @@
+{
+  "stage": "resume",
+  "status": "complete",
+  "error_type": null,
+  "exit_code": 0,
+  "wall_seconds": 4972.2029999999795,
+  "aggregate_wall_seconds": 4972.2029999999795,
+  "cpu_seconds": 25570.59375,
+  "peak_bytes": 22270238720,
+  "logical_cpus": 8,
+  "windows_job": {
+    "worker_tree_cpu_seconds": 25153.390625,
+    "worker_processes_created": 6,
+    "worker_processes_active": 0
+  },
+  "campaign_bytes_before_receipt": 4953032,
+  "limits": {
+    "wall_seconds": 15826,
+    "aggregate_seconds": 15826,
+    "logical_cpus": 8,
+    "memory_bytes": 51539607552,
+    "campaign_bytes": 1073741824,
+    "reserve_seconds": 45
+  }
+}
