@@ -1,0 +1,15 @@
+"""Versioned, local-only dependencies. No changes to earlier packages."""
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+RESEARCH = HERE.parent
+V25 = RESEARCH / "ordered-v2-5"
+V24 = RESEARCH / "alignment-v2-4"
+V23 = RESEARCH / "reliable-v2-3"
+V22 = RESEARCH / "expression-v2-2"
+V21 = RESEARCH / "interference-v2-1"
+V20 = RESEARCH / "associative-v2"
+for path in (V25, V24, V23, V22, V21, V20):
+    if str(path) not in sys.path:
+        sys.path.append(str(path))
