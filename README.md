@@ -1,5 +1,11 @@
 # Interior Web Transformer
 
+**v2.5.0 · PARTIAL.** Shared ordinal addresses produced 9,216/9,216 exact native sequences after a context reset across 24 repeated twin groups, with zero exact hits from swapped or empty banks. The one-to-four-token synthetic records varied key position, value position and wording independently. The selected system passed every primary gate and failed selective replacement on the fresh challenge. It recalled the new value on **11/32** changed-key queries while preserving the other key on **32/32**. [Study](research/ordered-v2-5/RESULTS.md) · [White paper](WHITEPAPER.md)
+
+The frozen Qwen backbone carries no history between chunks. The packed numerical state occupies 515,964 bytes. A query-local cursor advances from actual generated tokens. This result is specific to the tested field grammar. It establishes neither unrestricted semantic memory nor a compression advantage. [Protocol](research/ordered-v2-5/PREREGISTRATION.md) · [Paired controls](research/ordered-v2-5/QUALIFICATION.md) · [Revision limit](research/ordered-v2-5/REVISION.md) · [Raw evidence and checks](research/ordered-v2-5/RELEASE_CHECKS.md) · [Replay](research/ordered-v2-5/REPLAY.md)
+
+## v2.4 review
+
 **v2.4.0 · PARTIAL at human review.** With a fixed one-token value position, the selected system gave 4,032/4,032 correct native answers after reset. The inherited system gave 2,211/4,032 on identical streams. Swapped and empty banks each gave zero. These are repeated measurements on 48 twin groups and 96 new answer tokens. Both required extensions failed. Varied wording and positions gave 32/64, and free-running two-token generation gave 0/64. [What changed and where it failed](research/alignment-v2-4/RESULTS.md) · [White paper](WHITEPAPER.md)
 
 The simplest successful encoder stored a normalized frozen output row when the word appeared in the input. The learned confidence gate preserved ordinary-language performance within the small registered test. The result is limited to structured synthetic recall. No general semantic-memory or compression claim follows. [Protocol](research/alignment-v2-4/PREREGISTRATION.md) · [Paired results](research/alignment-v2-4/QUALIFICATION.md) · [Geometry](research/alignment-v2-4/GEOMETRY_RESULTS.md) · [Resources](research/alignment-v2-4/COSTS.md) · [Replay](research/alignment-v2-4/REPLAY.md)

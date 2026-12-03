@@ -1,0 +1,2339 @@
+{
+  "absent": {
+    "A/201/partitioned/0": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/201/partitioned/32": {
+      "activated": 12,
+      "activated_first": 12,
+      "activated_tokens": 12,
+      "different": 12,
+      "different_first": 11,
+      "different_length": 10,
+      "emitted_tokens": 18,
+      "n": 12
+    },
+    "A/201/shared/0": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/201/shared/32": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/201/v24/0": {
+      "different": 1,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/201/v24/32": {
+      "different": 10,
+      "different_first": 8,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/202/partitioned/0": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/202/partitioned/32": {
+      "activated": 12,
+      "activated_first": 12,
+      "activated_tokens": 12,
+      "different": 12,
+      "different_first": 11,
+      "different_length": 8,
+      "emitted_tokens": 24,
+      "n": 12
+    },
+    "A/202/shared/0": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/202/shared/32": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/202/v24/0": {
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "A/202/v24/32": {
+      "different": 8,
+      "different_first": 5,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/201/partitioned/0": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/201/partitioned/32": {
+      "activated": 12,
+      "activated_first": 12,
+      "activated_tokens": 12,
+      "different": 12,
+      "different_first": 12,
+      "different_length": 7,
+      "emitted_tokens": 27,
+      "n": 12
+    },
+    "B/201/shared/0": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/201/shared/32": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/201/v24/0": {
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/201/v24/32": {
+      "different": 8,
+      "different_first": 7,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/202/partitioned/0": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/202/partitioned/32": {
+      "activated": 12,
+      "activated_first": 12,
+      "activated_tokens": 12,
+      "different": 12,
+      "different_first": 12,
+      "different_length": 4,
+      "emitted_tokens": 36,
+      "n": 12
+    },
+    "B/202/shared/0": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/202/shared/32": {
+      "activated": 0,
+      "activated_first": 0,
+      "activated_tokens": 0,
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/202/v24/0": {
+      "different": 0,
+      "different_first": 0,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    },
+    "B/202/v24/32": {
+      "different": 11,
+      "different_first": 10,
+      "different_length": 0,
+      "emitted_tokens": 48,
+      "n": 12
+    }
+  },
+  "challenge": {
+    "counts": {
+      "extraA/201/absent": {
+        "activated": 0,
+        "activated_first": 0,
+        "n": 8
+      },
+      "extraA/201/capacity1": {
+        "exact": 8,
+        "first": 8,
+        "n": 8,
+        "overrun": 0,
+        "prefix": 8,
+        "premature": 0,
+        "target_tokens": 20,
+        "tokens": 20
+      },
+      "extraA/201/capacity16": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/201/capacity2": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/201/capacity32": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/201/capacity4": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/201/capacity8": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/201/contradiction": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/201/relations": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/201/revision": {
+        "assignments": 8,
+        "exact": 10,
+        "first": 13,
+        "joint_exact": 2,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 10,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 31
+      },
+      "extraA/202/absent": {
+        "activated": 0,
+        "activated_first": 0,
+        "n": 8
+      },
+      "extraA/202/capacity1": {
+        "exact": 8,
+        "first": 8,
+        "n": 8,
+        "overrun": 0,
+        "prefix": 8,
+        "premature": 0,
+        "target_tokens": 20,
+        "tokens": 20
+      },
+      "extraA/202/capacity16": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/202/capacity2": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/202/capacity32": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/202/capacity4": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/202/capacity8": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/202/contradiction": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/202/relations": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraA/202/revision": {
+        "assignments": 8,
+        "exact": 11,
+        "first": 13,
+        "joint_exact": 3,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 11,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 32
+      },
+      "extraB/201/absent": {
+        "activated": 0,
+        "activated_first": 0,
+        "n": 8
+      },
+      "extraB/201/capacity1": {
+        "exact": 8,
+        "first": 8,
+        "n": 8,
+        "overrun": 0,
+        "prefix": 8,
+        "premature": 0,
+        "target_tokens": 20,
+        "tokens": 20
+      },
+      "extraB/201/capacity16": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/201/capacity2": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/201/capacity32": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/201/capacity4": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/201/capacity8": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/201/contradiction": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/201/relations": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/201/revision": {
+        "assignments": 8,
+        "exact": 11,
+        "first": 14,
+        "joint_exact": 3,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 11,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 31
+      },
+      "extraB/202/absent": {
+        "activated": 0,
+        "activated_first": 0,
+        "n": 8
+      },
+      "extraB/202/capacity1": {
+        "exact": 8,
+        "first": 8,
+        "n": 8,
+        "overrun": 0,
+        "prefix": 8,
+        "premature": 0,
+        "target_tokens": 20,
+        "tokens": 20
+      },
+      "extraB/202/capacity16": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/202/capacity2": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/202/capacity32": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/202/capacity4": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/202/capacity8": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/202/contradiction": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/202/relations": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "extraB/202/revision": {
+        "assignments": 8,
+        "exact": 11,
+        "first": 14,
+        "joint_exact": 3,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 11,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 31
+      }
+    },
+    "exact_intervals": {
+      "extraA/201/capacity1": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/201/capacity16": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/201/capacity2": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/201/capacity32": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/201/capacity4": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/201/capacity8": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/201/contradiction": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/201/relations": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/201/revision": {
+        "ci95": [
+          0.5,
+          0.8125
+        ],
+        "mean": 0.625,
+        "twins": 8
+      },
+      "extraA/202/capacity1": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/202/capacity16": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/202/capacity2": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/202/capacity32": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/202/capacity4": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/202/capacity8": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/202/contradiction": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/202/relations": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraA/202/revision": {
+        "ci95": [
+          0.5625,
+          0.875
+        ],
+        "mean": 0.6875,
+        "twins": 8
+      },
+      "extraB/201/capacity1": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/201/capacity16": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/201/capacity2": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/201/capacity32": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/201/capacity4": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/201/capacity8": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/201/contradiction": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/201/relations": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/201/revision": {
+        "ci95": [
+          0.5625,
+          0.875
+        ],
+        "mean": 0.6875,
+        "twins": 8
+      },
+      "extraB/202/capacity1": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/202/capacity16": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/202/capacity2": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/202/capacity32": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/202/capacity4": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/202/capacity8": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/202/contradiction": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/202/relations": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "twins": 8
+      },
+      "extraB/202/revision": {
+        "ci95": [
+          0.5625,
+          0.875
+        ],
+        "mean": 0.6875,
+        "twins": 8
+      }
+    },
+    "geometry": {
+      "extraA/201/absent": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 4.620337064057592,
+        "mean_written_ordinals": 5.0,
+        "pairs": 100
+      },
+      "extraA/201/capacity1": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 2.433588808006548,
+        "mean_written_ordinals": 2.5,
+        "pairs": 20
+      },
+      "extraA/201/capacity16": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 14.749805086390825,
+        "mean_written_ordinals": 19.0,
+        "pairs": 1388
+      },
+      "extraA/201/capacity2": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 4.620337064057592,
+        "mean_written_ordinals": 5.0,
+        "pairs": 100
+      },
+      "extraA/201/capacity32": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 22.119148011030028,
+        "mean_written_ordinals": 35.0,
+        "pairs": 4780
+      },
+      "extraA/201/capacity4": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 6.2451957272945,
+        "mean_written_ordinals": 7.0,
+        "pairs": 188
+      },
+      "extraA/201/capacity8": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 9.399523237786854,
+        "mean_written_ordinals": 11.0,
+        "pairs": 460
+      },
+      "extraA/201/contradiction": {
+        "collisions": 60,
+        "histories": 8,
+        "mean_effective_rank": 3.7728088716789574,
+        "mean_written_ordinals": 10.0,
+        "pairs": 440
+      },
+      "extraA/201/relations": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 6.649476467371079,
+        "mean_written_ordinals": 7.5,
+        "pairs": 240
+      },
+      "extraA/201/revision": {
+        "collisions": 20,
+        "histories": 8,
+        "mean_effective_rank": 4.201018137388159,
+        "mean_written_ordinals": 7.5,
+        "pairs": 240
+      },
+      "extraA/202/absent": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 4.595628680154077,
+        "mean_written_ordinals": 5.0,
+        "pairs": 100
+      },
+      "extraA/202/capacity1": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 2.4411493325600366,
+        "mean_written_ordinals": 2.5,
+        "pairs": 20
+      },
+      "extraA/202/capacity16": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 14.160234667615779,
+        "mean_written_ordinals": 19.0,
+        "pairs": 1388
+      },
+      "extraA/202/capacity2": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 4.595628680154077,
+        "mean_written_ordinals": 5.0,
+        "pairs": 100
+      },
+      "extraA/202/capacity32": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 21.1043434527153,
+        "mean_written_ordinals": 35.0,
+        "pairs": 4780
+      },
+      "extraA/202/capacity4": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 6.301132283701087,
+        "mean_written_ordinals": 7.0,
+        "pairs": 188
+      },
+      "extraA/202/capacity8": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 9.275979405697008,
+        "mean_written_ordinals": 11.0,
+        "pairs": 460
+      },
+      "extraA/202/contradiction": {
+        "collisions": 60,
+        "histories": 8,
+        "mean_effective_rank": 3.7772070165973344,
+        "mean_written_ordinals": 10.0,
+        "pairs": 440
+      },
+      "extraA/202/relations": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 6.630606793171071,
+        "mean_written_ordinals": 7.5,
+        "pairs": 240
+      },
+      "extraA/202/revision": {
+        "collisions": 20,
+        "histories": 8,
+        "mean_effective_rank": 4.198844313017992,
+        "mean_written_ordinals": 7.5,
+        "pairs": 240
+      },
+      "extraB/201/absent": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 4.598567570470077,
+        "mean_written_ordinals": 5.0,
+        "pairs": 100
+      },
+      "extraB/201/capacity1": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 2.4397855539354176,
+        "mean_written_ordinals": 2.5,
+        "pairs": 20
+      },
+      "extraB/201/capacity16": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 14.777849844475526,
+        "mean_written_ordinals": 19.0,
+        "pairs": 1388
+      },
+      "extraB/201/capacity2": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 4.598567570470077,
+        "mean_written_ordinals": 5.0,
+        "pairs": 100
+      },
+      "extraB/201/capacity32": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 22.800315968956287,
+        "mean_written_ordinals": 35.0,
+        "pairs": 4780
+      },
+      "extraB/201/capacity4": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 6.239881891783595,
+        "mean_written_ordinals": 7.0,
+        "pairs": 188
+      },
+      "extraB/201/capacity8": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 9.407448898222361,
+        "mean_written_ordinals": 11.0,
+        "pairs": 460
+      },
+      "extraB/201/contradiction": {
+        "collisions": 60,
+        "histories": 8,
+        "mean_effective_rank": 3.776548133158041,
+        "mean_written_ordinals": 10.0,
+        "pairs": 440
+      },
+      "extraB/201/relations": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 6.563877981349057,
+        "mean_written_ordinals": 7.5,
+        "pairs": 240
+      },
+      "extraB/201/revision": {
+        "collisions": 20,
+        "histories": 8,
+        "mean_effective_rank": 4.198919666735977,
+        "mean_written_ordinals": 7.5,
+        "pairs": 240
+      },
+      "extraB/202/absent": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 4.670186155171113,
+        "mean_written_ordinals": 5.0,
+        "pairs": 100
+      },
+      "extraB/202/capacity1": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 2.4433015590366187,
+        "mean_written_ordinals": 2.5,
+        "pairs": 20
+      },
+      "extraB/202/capacity16": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 14.79336904371295,
+        "mean_written_ordinals": 19.0,
+        "pairs": 1388
+      },
+      "extraB/202/capacity2": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 4.670186155171113,
+        "mean_written_ordinals": 5.0,
+        "pairs": 100
+      },
+      "extraB/202/capacity32": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 22.6525411995371,
+        "mean_written_ordinals": 35.0,
+        "pairs": 4780
+      },
+      "extraB/202/capacity4": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 6.351407704060835,
+        "mean_written_ordinals": 7.0,
+        "pairs": 188
+      },
+      "extraB/202/capacity8": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 9.358639904439,
+        "mean_written_ordinals": 11.0,
+        "pairs": 460
+      },
+      "extraB/202/contradiction": {
+        "collisions": 60,
+        "histories": 8,
+        "mean_effective_rank": 3.7969937123338924,
+        "mean_written_ordinals": 10.0,
+        "pairs": 440
+      },
+      "extraB/202/relations": {
+        "collisions": 0,
+        "histories": 8,
+        "mean_effective_rank": 6.649424187422376,
+        "mean_written_ordinals": 7.5,
+        "pairs": 240
+      },
+      "extraB/202/revision": {
+        "collisions": 20,
+        "histories": 8,
+        "mean_effective_rank": 4.233799202514941,
+        "mean_written_ordinals": 7.5,
+        "pairs": 240
+      }
+    },
+    "passes": {
+      "extraA/201/absent": true,
+      "extraA/201/capacity1": true,
+      "extraA/201/capacity16": true,
+      "extraA/201/capacity2": true,
+      "extraA/201/capacity32": true,
+      "extraA/201/capacity4": true,
+      "extraA/201/capacity8": true,
+      "extraA/201/contradiction": true,
+      "extraA/201/relations": true,
+      "extraA/201/revision": false,
+      "extraA/202/absent": true,
+      "extraA/202/capacity1": true,
+      "extraA/202/capacity16": true,
+      "extraA/202/capacity2": true,
+      "extraA/202/capacity32": true,
+      "extraA/202/capacity4": true,
+      "extraA/202/capacity8": true,
+      "extraA/202/contradiction": true,
+      "extraA/202/relations": true,
+      "extraA/202/revision": false,
+      "extraB/201/absent": true,
+      "extraB/201/capacity1": true,
+      "extraB/201/capacity16": true,
+      "extraB/201/capacity2": true,
+      "extraB/201/capacity32": true,
+      "extraB/201/capacity4": true,
+      "extraB/201/capacity8": true,
+      "extraB/201/contradiction": true,
+      "extraB/201/relations": true,
+      "extraB/201/revision": false,
+      "extraB/202/absent": true,
+      "extraB/202/capacity1": true,
+      "extraB/202/capacity16": true,
+      "extraB/202/capacity2": true,
+      "extraB/202/capacity32": true,
+      "extraB/202/capacity4": true,
+      "extraB/202/capacity8": true,
+      "extraB/202/contradiction": true,
+      "extraB/202/relations": true,
+      "extraB/202/revision": false
+    },
+    "qualified": false,
+    "rows": 576,
+    "status": "measured"
+  },
+  "checked_predictions": 27648,
+  "disabled_prompts": 192,
+  "matched": {
+    "counts": {
+      "A/0/201/partitioned": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "joint_prefix": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "A/0/201/shared": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "joint_prefix": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "A/0/201/v24": {
+        "assignments": 8,
+        "exact": 0,
+        "first": 4,
+        "joint_exact": 0,
+        "joint_prefix": 2,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 8
+      },
+      "A/0/202/partitioned": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "joint_prefix": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "A/0/202/shared": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "joint_prefix": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "A/0/202/v24": {
+        "assignments": 8,
+        "exact": 0,
+        "first": 4,
+        "joint_exact": 0,
+        "joint_prefix": 2,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 8
+      },
+      "A/0/intact": {
+        "assignments": 8,
+        "exact": 3,
+        "first": 12,
+        "joint_exact": 1,
+        "joint_prefix": 4,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 10,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 32
+      },
+      "A/0/replay": {
+        "assignments": 8,
+        "exact": 3,
+        "first": 12,
+        "joint_exact": 1,
+        "joint_prefix": 4,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 10,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 32
+      },
+      "A/0/zero": {
+        "assignments": 8,
+        "exact": 0,
+        "first": 0,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 0,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 0
+      },
+      "A/32/201/partitioned": {
+        "assignments": 2,
+        "exact": 4,
+        "first": 4,
+        "joint_exact": 2,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 0,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "A/32/201/shared": {
+        "assignments": 2,
+        "exact": 4,
+        "first": 4,
+        "joint_exact": 2,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 0,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "A/32/201/v24": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 4,
+        "joint_exact": 0,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "A/32/202/partitioned": {
+        "assignments": 2,
+        "exact": 2,
+        "first": 4,
+        "joint_exact": 0,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 2,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "A/32/202/shared": {
+        "assignments": 2,
+        "exact": 4,
+        "first": 4,
+        "joint_exact": 2,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 0,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "A/32/202/v24": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 4,
+        "joint_exact": 0,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "A/32/intact": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 1,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 1,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 1
+      },
+      "A/32/replay": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 1,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 1,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 1
+      },
+      "A/32/zero": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 0,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 0,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 0
+      },
+      "B/0/201/partitioned": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "joint_prefix": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "B/0/201/shared": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "joint_prefix": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "B/0/201/v24": {
+        "assignments": 8,
+        "exact": 0,
+        "first": 2,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 2,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 4
+      },
+      "B/0/202/partitioned": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "joint_prefix": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "B/0/202/shared": {
+        "assignments": 8,
+        "exact": 16,
+        "first": 16,
+        "joint_exact": 8,
+        "joint_prefix": 8,
+        "n": 16,
+        "overrun": 0,
+        "prefix": 16,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 40
+      },
+      "B/0/202/v24": {
+        "assignments": 8,
+        "exact": 0,
+        "first": 2,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 2,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 4
+      },
+      "B/0/intact": {
+        "assignments": 8,
+        "exact": 4,
+        "first": 12,
+        "joint_exact": 2,
+        "joint_prefix": 5,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 11,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 35
+      },
+      "B/0/replay": {
+        "assignments": 8,
+        "exact": 4,
+        "first": 12,
+        "joint_exact": 2,
+        "joint_prefix": 5,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 11,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 35
+      },
+      "B/0/zero": {
+        "assignments": 8,
+        "exact": 0,
+        "first": 0,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 16,
+        "overrun": 12,
+        "prefix": 0,
+        "premature": 0,
+        "target_tokens": 40,
+        "tokens": 0
+      },
+      "B/32/201/partitioned": {
+        "assignments": 2,
+        "exact": 4,
+        "first": 4,
+        "joint_exact": 2,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 0,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "B/32/201/shared": {
+        "assignments": 2,
+        "exact": 4,
+        "first": 4,
+        "joint_exact": 2,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 0,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "B/32/201/v24": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 0,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 0,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 0
+      },
+      "B/32/202/partitioned": {
+        "assignments": 2,
+        "exact": 2,
+        "first": 2,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 0,
+        "prefix": 2,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 2
+      },
+      "B/32/202/shared": {
+        "assignments": 2,
+        "exact": 4,
+        "first": 4,
+        "joint_exact": 2,
+        "joint_prefix": 2,
+        "n": 4,
+        "overrun": 0,
+        "prefix": 4,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 4
+      },
+      "B/32/202/v24": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 0,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 0,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 0
+      },
+      "B/32/intact": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 1,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 1,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 1
+      },
+      "B/32/replay": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 1,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 1,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 1
+      },
+      "B/32/zero": {
+        "assignments": 2,
+        "exact": 0,
+        "first": 0,
+        "joint_exact": 0,
+        "joint_prefix": 0,
+        "n": 4,
+        "overrun": 4,
+        "prefix": 0,
+        "premature": 0,
+        "target_tokens": 4,
+        "tokens": 0
+      }
+    },
+    "versus_intact": {
+      "A/0/201/partitioned/exact": {
+        "ci95": [
+          0.4375,
+          1.0
+        ],
+        "mean": 0.8125,
+        "twins": 4
+      },
+      "A/0/201/partitioned/first": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.25,
+        "twins": 4
+      },
+      "A/0/201/partitioned/prefix": {
+        "ci95": [
+          0.0625,
+          0.8125
+        ],
+        "mean": 0.375,
+        "twins": 4
+      },
+      "A/0/201/shared/exact": {
+        "ci95": [
+          0.4375,
+          1.0
+        ],
+        "mean": 0.8125,
+        "twins": 4
+      },
+      "A/0/201/shared/first": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.25,
+        "twins": 4
+      },
+      "A/0/201/shared/prefix": {
+        "ci95": [
+          0.0625,
+          0.8125
+        ],
+        "mean": 0.375,
+        "twins": 4
+      },
+      "A/0/201/v24/exact": {
+        "ci95": [
+          -0.5625,
+          0.0
+        ],
+        "mean": -0.1875,
+        "twins": 4
+      },
+      "A/0/201/v24/first": {
+        "ci95": [
+          -1.0,
+          0.5
+        ],
+        "mean": -0.5,
+        "twins": 4
+      },
+      "A/0/201/v24/prefix": {
+        "ci95": [
+          -0.9375,
+          0.5625
+        ],
+        "mean": -0.375,
+        "twins": 4
+      },
+      "A/0/202/partitioned/exact": {
+        "ci95": [
+          0.4375,
+          1.0
+        ],
+        "mean": 0.8125,
+        "twins": 4
+      },
+      "A/0/202/partitioned/first": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.25,
+        "twins": 4
+      },
+      "A/0/202/partitioned/prefix": {
+        "ci95": [
+          0.0625,
+          0.8125
+        ],
+        "mean": 0.375,
+        "twins": 4
+      },
+      "A/0/202/shared/exact": {
+        "ci95": [
+          0.4375,
+          1.0
+        ],
+        "mean": 0.8125,
+        "twins": 4
+      },
+      "A/0/202/shared/first": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.25,
+        "twins": 4
+      },
+      "A/0/202/shared/prefix": {
+        "ci95": [
+          0.0625,
+          0.8125
+        ],
+        "mean": 0.375,
+        "twins": 4
+      },
+      "A/0/202/v24/exact": {
+        "ci95": [
+          -0.5625,
+          0.0
+        ],
+        "mean": -0.1875,
+        "twins": 4
+      },
+      "A/0/202/v24/first": {
+        "ci95": [
+          -1.0,
+          0.5
+        ],
+        "mean": -0.5,
+        "twins": 4
+      },
+      "A/0/202/v24/prefix": {
+        "ci95": [
+          -0.9375,
+          0.5625
+        ],
+        "mean": -0.375,
+        "twins": 4
+      },
+      "A/32/201/partitioned/exact": {
+        "ci95": null,
+        "mean": 1.0,
+        "twins": 1
+      },
+      "A/32/201/partitioned/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/201/partitioned/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/201/shared/exact": {
+        "ci95": null,
+        "mean": 1.0,
+        "twins": 1
+      },
+      "A/32/201/shared/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/201/shared/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/201/v24/exact": {
+        "ci95": null,
+        "mean": 0.0,
+        "twins": 1
+      },
+      "A/32/201/v24/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/201/v24/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/202/partitioned/exact": {
+        "ci95": null,
+        "mean": 0.5,
+        "twins": 1
+      },
+      "A/32/202/partitioned/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/202/partitioned/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/202/shared/exact": {
+        "ci95": null,
+        "mean": 1.0,
+        "twins": 1
+      },
+      "A/32/202/shared/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/202/shared/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/202/v24/exact": {
+        "ci95": null,
+        "mean": 0.0,
+        "twins": 1
+      },
+      "A/32/202/v24/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "A/32/202/v24/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "B/0/201/partitioned/exact": {
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "mean": 0.75,
+        "twins": 4
+      },
+      "B/0/201/partitioned/first": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.25,
+        "twins": 4
+      },
+      "B/0/201/partitioned/prefix": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.3125,
+        "twins": 4
+      },
+      "B/0/201/shared/exact": {
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "mean": 0.75,
+        "twins": 4
+      },
+      "B/0/201/shared/first": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.25,
+        "twins": 4
+      },
+      "B/0/201/shared/prefix": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.3125,
+        "twins": 4
+      },
+      "B/0/201/v24/exact": {
+        "ci95": [
+          -0.75,
+          0.0
+        ],
+        "mean": -0.25,
+        "twins": 4
+      },
+      "B/0/201/v24/first": {
+        "ci95": [
+          -1.0,
+          0.125
+        ],
+        "mean": -0.625,
+        "twins": 4
+      },
+      "B/0/201/v24/prefix": {
+        "ci95": [
+          -1.0,
+          0.125
+        ],
+        "mean": -0.5625,
+        "twins": 4
+      },
+      "B/0/202/partitioned/exact": {
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "mean": 0.75,
+        "twins": 4
+      },
+      "B/0/202/partitioned/first": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.25,
+        "twins": 4
+      },
+      "B/0/202/partitioned/prefix": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.3125,
+        "twins": 4
+      },
+      "B/0/202/shared/exact": {
+        "ci95": [
+          0.25,
+          1.0
+        ],
+        "mean": 0.75,
+        "twins": 4
+      },
+      "B/0/202/shared/first": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.25,
+        "twins": 4
+      },
+      "B/0/202/shared/prefix": {
+        "ci95": [
+          0.0,
+          0.75
+        ],
+        "mean": 0.3125,
+        "twins": 4
+      },
+      "B/0/202/v24/exact": {
+        "ci95": [
+          -0.75,
+          0.0
+        ],
+        "mean": -0.25,
+        "twins": 4
+      },
+      "B/0/202/v24/first": {
+        "ci95": [
+          -1.0,
+          0.125
+        ],
+        "mean": -0.625,
+        "twins": 4
+      },
+      "B/0/202/v24/prefix": {
+        "ci95": [
+          -1.0,
+          0.125
+        ],
+        "mean": -0.5625,
+        "twins": 4
+      },
+      "B/32/201/partitioned/exact": {
+        "ci95": null,
+        "mean": 1.0,
+        "twins": 1
+      },
+      "B/32/201/partitioned/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "B/32/201/partitioned/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "B/32/201/shared/exact": {
+        "ci95": null,
+        "mean": 1.0,
+        "twins": 1
+      },
+      "B/32/201/shared/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "B/32/201/shared/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "B/32/201/v24/exact": {
+        "ci95": null,
+        "mean": 0.0,
+        "twins": 1
+      },
+      "B/32/201/v24/first": {
+        "ci95": null,
+        "mean": -0.25,
+        "twins": 1
+      },
+      "B/32/201/v24/prefix": {
+        "ci95": null,
+        "mean": -0.25,
+        "twins": 1
+      },
+      "B/32/202/partitioned/exact": {
+        "ci95": null,
+        "mean": 0.5,
+        "twins": 1
+      },
+      "B/32/202/partitioned/first": {
+        "ci95": null,
+        "mean": 0.25,
+        "twins": 1
+      },
+      "B/32/202/partitioned/prefix": {
+        "ci95": null,
+        "mean": 0.25,
+        "twins": 1
+      },
+      "B/32/202/shared/exact": {
+        "ci95": null,
+        "mean": 1.0,
+        "twins": 1
+      },
+      "B/32/202/shared/first": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "B/32/202/shared/prefix": {
+        "ci95": null,
+        "mean": 0.75,
+        "twins": 1
+      },
+      "B/32/202/v24/exact": {
+        "ci95": null,
+        "mean": 0.0,
+        "twins": 1
+      },
+      "B/32/202/v24/first": {
+        "ci95": null,
+        "mean": -0.25,
+        "twins": 1
+      },
+      "B/32/202/v24/prefix": {
+        "ci95": null,
+        "mean": -0.25,
+        "twins": 1
+      }
+    }
+  },
+  "reference_pairs": 40,
+  "release": "PARTIAL",
+  "scope": "Keys identify panel, delay, then method in matched counts. Paired differences subtract intact, within each panel, seed and delay. Intervals use 10,000 PCG64 draws with seed 210901 on whole twin groups. One delayed reference cluster per panel gives no interval. Each matched history contributes once to each reference, shared across fitted seeds. Both references use the same frozen forward after token equality. Exact includes output length. Prefix ignores extra tokens. First compares position one. Token counts exclude excess positions and count missing positions as misses. Disabled, intact, replay and v24 emit four tokens by design. Absent rates refer to unintended routing on at least one step or the first step. No presence test exists for v24. Compare output changes against disabled instead. Forward winners, history equality, timing, geometry and unchanged bank flags are native receipts. This audit does not recompute hidden states or alter any registered gate.",
+  "selected": "shared",
+  "timing": {
+    "A": {
+      "matched_cached": [
+        [
+          83812,
+          4108
+        ],
+        [
+          83812,
+          31111
+        ],
+        [
+          83812,
+          4108
+        ]
+      ],
+      "references": {
+        "rows": 20,
+        "seconds": 463.23399999999674,
+        "shared_equal_prefixes": true
+      },
+      "same_generation_as_cached": true,
+      "uncached": {
+        "assignment": 0,
+        "cursor_reset": true,
+        "generated": [
+          [
+            83812,
+            4108
+          ],
+          [
+            83812,
+            31111
+          ],
+          [
+            83812,
+            4108
+          ]
+        ],
+        "group": 1,
+        "order": [
+          0,
+          1,
+          0
+        ],
+        "seed": 201,
+        "state_bytes": 515964,
+        "store_seconds": 0.01600000000325963,
+        "three_query_seconds": 35.687000000005355,
+        "unchanged_bank": true,
+        "variant": 7
+      }
+    },
+    "B": {
+      "matched_cached": [
+        [
+          73574,
+          8214
+        ],
+        [
+          73574,
+          32837
+        ],
+        [
+          73574,
+          8214
+        ]
+      ],
+      "references": {
+        "rows": 20,
+        "seconds": 451.48399999999674,
+        "shared_equal_prefixes": true
+      },
+      "same_generation_as_cached": true,
+      "uncached": {
+        "assignment": 0,
+        "cursor_reset": true,
+        "generated": [
+          [
+            73574,
+            8214
+          ],
+          [
+            73574,
+            32837
+          ],
+          [
+            73574,
+            8214
+          ]
+        ],
+        "group": 1,
+        "order": [
+          0,
+          1,
+          0
+        ],
+        "seed": 201,
+        "state_bytes": 515964,
+        "store_seconds": 0.01600000000325963,
+        "three_query_seconds": 36.23399999999674,
+        "unchanged_bank": true,
+        "variant": 7
+      }
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # Study review checkpoint
 
+## v2.5 research checkpoint
+
+**PARTIAL.** All four panel–seed comparisons passed the structural and ordered sequence requirements. That opened the frozen conditional tests. All four failed replacement, even though the other key was always preserved. Equal-weight ridge loses the order of conflicting repeated-address writes in exact arithmetic. Restoration confounds recency with a two-to-one majority. [Evidence](research/ordered-v2-5/RESULTS.md) · [Derivation](research/ordered-v2-5/REVISION.md)
+
+The owner requested publication to main after verification. The research decision stays PARTIAL. No further fitting or qualification took place. A future study should first counterbalance A then B against B then A at identical addresses and hold unrelated keys fixed. Use fresh contexts and retain this frozen baseline.
+
 ## v2.4 human review
 
 **PARTIAL.** The registered B_gate passed the primary fixed-position test in both panels and seeds. The same bank and frozen reader failed both required follow-ups. Every correct-bank two-token answer repeated the item. The varied-grammar failures coincided with moving a selector away from the relevant token. Template and identity differences prevent a unique causal attribution. [Decision and boundaries](research/alignment-v2-4/RESULTS.md) · [Release checks](research/alignment-v2-4/RELEASE_CHECKS.md)

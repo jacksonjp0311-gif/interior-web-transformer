@@ -2,7 +2,38 @@
 
 **James Jackson**
 
-December 2026 · Research package v2.4.0 · Technical revision for human review
+December 2026 · Research package v2.5.0 · Technical revision
+
+## v2.5.0 · Ordered native recall after reset
+
+**PARTIAL.** A role selector and shared ordinal addresses recovered all 9,216 sequences in the primary marked-record experiment. The first failed operation in the conditional challenge was replacing an existing binding. Only 11 of 32 changed-key answers used the new value. All 32 unchanged-key answers remained correct. [Full study](research/ordered-v2-5/RESULTS.md) · [Registered protocol](research/ordered-v2-5/PREREGISTRATION.md)
+
+### Separating address selection from output order
+
+The preceding study changed syntax, location and identities together. Here each of 24 twin groups appears in all eight combinations of key position, value position and wording. Two seeds and four delays reuse those groups. The field markers come from two trained vocabularies. The experiment tests movement within a controlled record grammar. It does not establish unconstrained language understanding.
+
+Two small supervised selectors learned from 64 training groups and used frozen embeddings and their neighbors to identify the key, relation and contiguous value span. Sixteen separate groups selected the shared address family before qualification. At STORE, ordinal $p$ receives the frozen output-row direction for the observed token at that position, including the final RMS multiplier and the established value scale. The write adds one scalar end target, positive on the last token and negative before it. The unit address $u_p$ combines projected key features, a relation-dependent sign and an ordinal-specific projection. The two families use all 62 channels or separate ordinal subsets. Packing one triangle of the symmetric inverse leaves room for the end row in **515,964 bytes**. [Derivation](research/ordered-v2-5/MATH.md) · [Selector](research/ordered-v2-5/SELECTOR.md)
+
+At READ a one-byte local cursor advances after each actual greedy emission. It is discarded at the query boundary. When the address is accepted, the inherited B_gate injects the retrieved value before the ordinary frozen final normalization and vocabulary head. A positive active end score stops generation after the current word. Four tokens is a hard ceiling. No answer IDs, oracle roles or historical text enter deployed reads. The archived reset probe matched the full fresh logits after both prior histories. [Implementation](research/ordered-v2-5/ordered25.py) · [Measurement](research/ordered-v2-5/QUALIFICATION.md)
+
+| New task, repeated observations | Shared | Partitioned | Unchanged v2.4 |
+|---|---:|---:|---:|
+| Complete exact sequence | 9,216/9,216 | 8,558/9,216 | 0/9,216 |
+| Correct through the intended length | 9,216/9,216 | 8,638/9,216 | 759/9,216 |
+| Both keys in one assignment | 3,072/3,072 | 2,650/3,072 | 0/3,072 |
+| Correct target positions | 23,040/23,040 | 22,190/23,040 | 3,225/23,040 |
+
+The selected arm gave zero exact and zero complete-prefix hits under swapped and empty banks. It passed every registered cell in each panel and seed. Each panel contained only 12 independent twins, three per length. Agreement across every resampled twin collapses the empirical interval without eliminating population uncertainty. The historical system cannot terminate before four tokens in this test. Its earlier fixed-position result remains a different endpoint. Intact Qwen and equal-byte replay each produced the correct content on 23/40 matched questions. They shared identical input prefixes. [Paired diagnostics](research/ordered-v2-5/DIAGNOSTICS.md)
+
+Shared and partitioned addresses both worked through eight competing chunks. With 32 presented, partitioned addresses made 658 sequence errors, including 432 early endings and 80 overruns. Both selectors rejected one competing chunk in panel B, leaving 31 committed competitors there. On absent keys, shared addresses stayed inactive in all 96 probes. On all 128 carried ordinary-language checks they also stayed inactive, giving zero measured excess NLL. This leaves language quality under active injection unresolved. [Resources and scope](research/ordered-v2-5/COSTS.md)
+
+### Why replacement remains unresolved
+
+The primary gates opened 576 fresh challenge trials. The original targets remained readable with up to 32 associations present. Only the initial keys were queried. The additional relation and prefix-wording checks passed. Replacement scored 43/64 when counting unchanged keys, including only 11/32 on the key actually changed. At the raw read, only 13/32 retrieved sequences encoded the new winner throughout. Returning to the original answer succeeded, but the original then had two writes against one.
+
+For equal-weight ridge with column matrices of addresses $U$ and values $V$, the exact fitted state satisfies $S=VU^\top(0.25I+UU^\top)^{-1}$. Two conflicting writes to the same address contribute $(v_A+v_B)u^\top$ to the numerator in either order and $2uu^\top$ to the Gram matrix. Recency cannot be recovered in general from these order-invariant statistics. The observed replacement sequence tested one direction. A counterbalanced reverse-order intervention on fresh data is the next informative test. [Revision analysis](research/ordered-v2-5/REVISION.md) · [Reproduction](research/ordered-v2-5/REPLAY.md)
+
+The sections below retain the findings and decisions of their original releases.
 
 ## v2.4.0 · Write-time alignment for native recall
 
