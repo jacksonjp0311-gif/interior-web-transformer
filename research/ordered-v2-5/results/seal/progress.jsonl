@@ -1,0 +1,14 @@
+{"key":"A/201/shared","rows":2304,"remaining_seconds":18765.656000000017}
+{"key":"A/201/partitioned","rows":2304,"remaining_seconds":18563.390000000014}
+{"key":"A/201/v24","rows":2304,"remaining_seconds":17420.79700000002}
+{"key":"A/202/shared","rows":2304,"remaining_seconds":17263.359000000026}
+{"key":"A/202/partitioned","rows":2304,"remaining_seconds":16983.765000000014}
+{"key":"A/202/v24","rows":2304,"remaining_seconds":16621.656000000017}
+{"key":"A/references","remaining_seconds":16158.42200000002}
+{"key":"B/201/shared","rows":2304,"remaining_seconds":15252.015000000014}
+{"key":"B/201/partitioned","rows":2304,"remaining_seconds":15057.609000000026}
+{"key":"B/201/v24","rows":2304,"remaining_seconds":13910.937000000005}
+{"key":"B/202/shared","rows":2304,"remaining_seconds":13753.969000000012}
+{"key":"B/202/partitioned","rows":2304,"remaining_seconds":13454.0}
+{"key":"B/202/v24","rows":2304,"remaining_seconds":13082.578000000009}
+{"key":"B/references","remaining_seconds":12631.078000000009}

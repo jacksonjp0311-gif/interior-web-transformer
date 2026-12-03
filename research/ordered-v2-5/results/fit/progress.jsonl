@@ -1,0 +1,14 @@
+{"key":"dev/201/shared","rows":192,"remaining_seconds":4985.7179999999935}
+{"key":"dev/201/partitioned","rows":192,"remaining_seconds":4909.937000000005}
+{"key":"dev/201/v24","rows":192,"remaining_seconds":4710.375}
+{"key":"dev/201/oracle_shared","rows":192,"remaining_seconds":4671.765000000014}
+{"key":"dev/201/oracle_partitioned","rows":192,"remaining_seconds":4657.25}
+{"key":"dev/201/fixed_shared","rows":192,"remaining_seconds":4650.453000000009}
+{"key":"dev/201/fixed_partitioned","rows":192,"remaining_seconds":4625.030999999988}
+{"key":"dev/202/shared","rows":192,"remaining_seconds":4608.9679999999935}
+{"key":"dev/202/partitioned","rows":192,"remaining_seconds":4561.203000000009}
+{"key":"dev/202/v24","rows":192,"remaining_seconds":4483.8429999999935}
+{"key":"dev/202/oracle_shared","rows":192,"remaining_seconds":4468.5}
+{"key":"dev/202/oracle_partitioned","rows":192,"remaining_seconds":4454.171000000002}
+{"key":"dev/202/fixed_shared","rows":192,"remaining_seconds":4446.530999999988}
+{"key":"dev/202/fixed_partitioned","rows":192,"remaining_seconds":4411.562000000005}

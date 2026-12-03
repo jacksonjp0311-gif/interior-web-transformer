@@ -1,0 +1,1488 @@
+{
+  "stage": "fit",
+  "role_rows": 1376,
+  "sha256": "2a4c427d01377fc549777d226967865e3bbd688df578233a0fbe1b7570795e2e",
+  "structural": {
+    "dev/201": true,
+    "dev/202": true
+  },
+  "results": {
+    "dev/201": {
+      "unique": {
+        "store": {
+          "n": 544,
+          "exact": 528,
+          "rejected": 16,
+          "key": 528,
+          "relation": 528,
+          "span": 528,
+          "accuracy": 0.9705882352941176
+        },
+        "query": {
+          "n": 144,
+          "exact": 140,
+          "rejected": 4,
+          "key": 140,
+          "relation": 140,
+          "accuracy": 0.9722222222222222
+        }
+      },
+      "twin_groups": 16,
+      "repeated_variant_strata": {
+        "query/k0_v0_w0/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w0/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w0/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w0/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k0_v0_w1/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w1/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w1/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w1/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k0_v1_w0/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w0/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w0/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w0/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k0_v1_w1/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w1/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w1/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w1/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k1_v0_w0/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w0/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w0/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w0/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k1_v0_w1/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w1/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w1/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w1/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k1_v1_w0/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w0/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w0/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w0/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k1_v1_w1/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w1/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w1/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w1/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/key_pos/0": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/key_pos/1": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/length/1": {
+          "n": 64,
+          "exact": 64,
+          "rejected": 0,
+          "key": 64,
+          "relation": 64,
+          "accuracy": 1.0
+        },
+        "query/length/2": {
+          "n": 64,
+          "exact": 64,
+          "rejected": 0,
+          "key": 64,
+          "relation": 64,
+          "accuracy": 1.0
+        },
+        "query/length/3": {
+          "n": 64,
+          "exact": 64,
+          "rejected": 0,
+          "key": 64,
+          "relation": 64,
+          "accuracy": 1.0
+        },
+        "query/length/4": {
+          "n": 64,
+          "exact": 56,
+          "rejected": 8,
+          "key": 56,
+          "relation": 56,
+          "accuracy": 0.875
+        },
+        "query/value_pos/0": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/value_pos/1": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/wording/0": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/wording/1": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "store/k0_v0_w0/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w0/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w0/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w0/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k0_v0_w1/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w1/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w1/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w1/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k0_v1_w0/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w0/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w0/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w0/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k0_v1_w1/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w1/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w1/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w1/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k1_v0_w0/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w0/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w0/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w0/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k1_v0_w1/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w1/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w1/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w1/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k1_v1_w0/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w0/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w0/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w0/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k1_v1_w1/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w1/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w1/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w1/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/key_pos/0": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/key_pos/1": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/length/1": {
+          "n": 128,
+          "exact": 128,
+          "rejected": 0,
+          "key": 128,
+          "relation": 128,
+          "span": 128,
+          "accuracy": 1.0
+        },
+        "store/length/2": {
+          "n": 128,
+          "exact": 128,
+          "rejected": 0,
+          "key": 128,
+          "relation": 128,
+          "span": 128,
+          "accuracy": 1.0
+        },
+        "store/length/3": {
+          "n": 128,
+          "exact": 128,
+          "rejected": 0,
+          "key": 128,
+          "relation": 128,
+          "span": 128,
+          "accuracy": 1.0
+        },
+        "store/length/4": {
+          "n": 128,
+          "exact": 112,
+          "rejected": 16,
+          "key": 112,
+          "relation": 112,
+          "span": 112,
+          "accuracy": 0.875
+        },
+        "store/value_pos/0": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/value_pos/1": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/wording/0": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/wording/1": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        }
+      }
+    },
+    "dev/202": {
+      "unique": {
+        "store": {
+          "n": 544,
+          "exact": 528,
+          "rejected": 16,
+          "key": 528,
+          "relation": 528,
+          "span": 528,
+          "accuracy": 0.9705882352941176
+        },
+        "query": {
+          "n": 144,
+          "exact": 140,
+          "rejected": 4,
+          "key": 140,
+          "relation": 140,
+          "accuracy": 0.9722222222222222
+        }
+      },
+      "twin_groups": 16,
+      "repeated_variant_strata": {
+        "query/k0_v0_w0/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w0/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w0/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w0/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k0_v0_w1/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w1/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w1/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v0_w1/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k0_v1_w0/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w0/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w0/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w0/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k0_v1_w1/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w1/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w1/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k0_v1_w1/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k1_v0_w0/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w0/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w0/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w0/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k1_v0_w1/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w1/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w1/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v0_w1/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k1_v1_w0/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w0/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w0/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w0/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/k1_v1_w1/l1": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w1/l2": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w1/l3": {
+          "n": 8,
+          "exact": 8,
+          "rejected": 0,
+          "key": 8,
+          "relation": 8,
+          "accuracy": 1.0
+        },
+        "query/k1_v1_w1/l4": {
+          "n": 8,
+          "exact": 7,
+          "rejected": 1,
+          "key": 7,
+          "relation": 7,
+          "accuracy": 0.875
+        },
+        "query/key_pos/0": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/key_pos/1": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/length/1": {
+          "n": 64,
+          "exact": 64,
+          "rejected": 0,
+          "key": 64,
+          "relation": 64,
+          "accuracy": 1.0
+        },
+        "query/length/2": {
+          "n": 64,
+          "exact": 64,
+          "rejected": 0,
+          "key": 64,
+          "relation": 64,
+          "accuracy": 1.0
+        },
+        "query/length/3": {
+          "n": 64,
+          "exact": 64,
+          "rejected": 0,
+          "key": 64,
+          "relation": 64,
+          "accuracy": 1.0
+        },
+        "query/length/4": {
+          "n": 64,
+          "exact": 56,
+          "rejected": 8,
+          "key": 56,
+          "relation": 56,
+          "accuracy": 0.875
+        },
+        "query/value_pos/0": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/value_pos/1": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/wording/0": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "query/wording/1": {
+          "n": 128,
+          "exact": 124,
+          "rejected": 4,
+          "key": 124,
+          "relation": 124,
+          "accuracy": 0.96875
+        },
+        "store/k0_v0_w0/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w0/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w0/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w0/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k0_v0_w1/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w1/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w1/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v0_w1/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k0_v1_w0/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w0/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w0/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w0/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k0_v1_w1/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w1/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w1/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k0_v1_w1/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k1_v0_w0/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w0/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w0/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w0/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k1_v0_w1/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w1/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w1/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v0_w1/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k1_v1_w0/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w0/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w0/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w0/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/k1_v1_w1/l1": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w1/l2": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w1/l3": {
+          "n": 16,
+          "exact": 16,
+          "rejected": 0,
+          "key": 16,
+          "relation": 16,
+          "span": 16,
+          "accuracy": 1.0
+        },
+        "store/k1_v1_w1/l4": {
+          "n": 16,
+          "exact": 14,
+          "rejected": 2,
+          "key": 14,
+          "relation": 14,
+          "span": 14,
+          "accuracy": 0.875
+        },
+        "store/key_pos/0": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/key_pos/1": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/length/1": {
+          "n": 128,
+          "exact": 128,
+          "rejected": 0,
+          "key": 128,
+          "relation": 128,
+          "span": 128,
+          "accuracy": 1.0
+        },
+        "store/length/2": {
+          "n": 128,
+          "exact": 128,
+          "rejected": 0,
+          "key": 128,
+          "relation": 128,
+          "span": 128,
+          "accuracy": 1.0
+        },
+        "store/length/3": {
+          "n": 128,
+          "exact": 128,
+          "rejected": 0,
+          "key": 128,
+          "relation": 128,
+          "span": 128,
+          "accuracy": 1.0
+        },
+        "store/length/4": {
+          "n": 128,
+          "exact": 112,
+          "rejected": 16,
+          "key": 112,
+          "relation": 112,
+          "span": 112,
+          "accuracy": 0.875
+        },
+        "store/value_pos/0": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/value_pos/1": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/wording/0": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        },
+        "store/wording/1": {
+          "n": 256,
+          "exact": 248,
+          "rejected": 8,
+          "key": 248,
+          "relation": 248,
+          "span": 248,
+          "accuracy": 0.96875
+        }
+      }
+    }
+  },
+  "scope": "Unique query and STORE gates include absent queries and competing writes. Variant strata include only factorial twin stimuli, with repeated question inputs retained in their matched interventions. Length means associated value length. These are descriptive counts, not independent observations."
+}

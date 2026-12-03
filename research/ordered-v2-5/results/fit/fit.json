@@ -1,0 +1,72 @@
+{
+  "201": {
+    "version": "iwt-selector-v2.5",
+    "seed": 201,
+    "source_split": "train",
+    "train_groups": 64,
+    "store_records": 2080,
+    "query_records": 1088,
+    "language_records": 32,
+    "samples_by_class": {
+      "other": 11673,
+      "key": 3168,
+      "relation": 3168,
+      "value": 3168,
+      "boundary": 2080
+    },
+    "features": 256,
+    "width": 2048,
+    "trainable_scalars": 1024,
+    "shared_bytes": 28672,
+    "state_bytes": 0,
+    "ridge": 0.015,
+    "threshold": 0.55,
+    "per_class_correct": {
+      "other": 11673,
+      "key": 3168,
+      "relation": 3168,
+      "value": 3168,
+      "boundary": 2080
+    },
+    "train_store_exact": 2080,
+    "train_query_exact": 1088,
+    "train_language_rejected": 32,
+    "coefficients_sha256": "308f080f7662a7bc6d4f14efa6cdb686c7e856e652777eb43d77d038c5edf6f3",
+    "fit_seconds": 0.42199999999138527
+  },
+  "202": {
+    "version": "iwt-selector-v2.5",
+    "seed": 202,
+    "source_split": "train",
+    "train_groups": 64,
+    "store_records": 2080,
+    "query_records": 1088,
+    "language_records": 32,
+    "samples_by_class": {
+      "other": 11673,
+      "key": 3168,
+      "relation": 3168,
+      "value": 3168,
+      "boundary": 2080
+    },
+    "features": 256,
+    "width": 2048,
+    "trainable_scalars": 1024,
+    "shared_bytes": 28672,
+    "state_bytes": 0,
+    "ridge": 0.015,
+    "threshold": 0.55,
+    "per_class_correct": {
+      "other": 11673,
+      "key": 3168,
+      "relation": 3168,
+      "value": 3168,
+      "boundary": 2080
+    },
+    "train_store_exact": 2080,
+    "train_query_exact": 1088,
+    "train_language_rejected": 32,
+    "coefficients_sha256": "725844342a6b08a9c487d59179585fc8863a7e6722d005c09e20a34eb8897d73",
+    "fit_seconds": 0.4220000000204891
+  }
+}

@@ -1,0 +1,3387 @@
+{
+  "status": "reproduced",
+  "selected_arm": "shared",
+  "ranking": {
+    "shared": [
+      true,
+      0.9375,
+      0.9583333333333334,
+      true
+    ],
+    "partitioned": [
+      true,
+      0.4375,
+      0.7890625,
+      false
+    ]
+  },
+  "native_rows": 2688,
+  "language_rows": 192,
+  "predictions_sha256": "501d94b3efdc370aad9775298ee3a7f710deba78931cedbaf144926cce3aec90",
+  "selection_sha256": "e7d9b200a10f7b24def6312e39aa8402872957ebe87c12da2f1cefb259f9d458",
+  "checkpoint_references": {
+    "201": {
+      "file": "selector.201.pt",
+      "sha256": "99be5e0044f80540637382958341094cd44e3a35d1722da00a4916a983f47e4b"
+    },
+    "202": {
+      "file": "selector.202.pt",
+      "sha256": "b6dda7add0da70e4f36d9705b801624750eccde07e7c568cb09b41a452e2fd11"
+    }
+  },
+  "structural": {
+    "dev/201": true,
+    "dev/202": true
+  },
+  "disabled_queries": 32,
+  "timed_jobs": 14,
+  "language": {
+    "201/shared": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "201/partitioned": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "201/v24": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": -0.007256363984197378,
+        "ci95": [
+          -0.01460897633805871,
+          -0.001440162071958186
+        ]
+      }
+    },
+    "202/shared": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "202/partitioned": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "202/v24": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": -0.0041154702157655265,
+        "ci95": [
+          -0.009224318968881562,
+          -0.0006029304313415199
+        ]
+      }
+    }
+  },
+  "cells": {
+    "201/shared/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 30,
+        "native_tokens": 72,
+        "raw_tokens": 72,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/shared/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 30,
+        "native_tokens": 72,
+        "raw_tokens": 72,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/shared/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 62,
+        "native_tokens": 152,
+        "raw_tokens": 152,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/shared/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 62,
+        "native_tokens": 152,
+        "raw_tokens": 152,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/partitioned/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 30,
+        "native_tokens": 72,
+        "raw_tokens": 72,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/partitioned/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 24,
+        "native_tokens": 64,
+        "raw_tokens": 64,
+        "target_tokens": 80,
+        "short": 4,
+        "long": 2,
+        "joint": 24,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.75,
+          "ci95": [
+            0.5,
+            0.9375
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.75,
+          "ci95": [
+            0.5,
+            0.9375
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.75,
+          "ci95": [
+            0.5,
+            0.9375
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.75,
+          "ci95": [
+            0.5,
+            0.9375
+          ]
+        }
+      }
+    },
+    "201/partitioned/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 62,
+        "native_tokens": 152,
+        "raw_tokens": 152,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/partitioned/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 44,
+        "native_tokens": 128,
+        "raw_tokens": 130,
+        "target_tokens": 160,
+        "short": 12,
+        "long": 6,
+        "joint": 18,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.6875,
+          "ci95": [
+            0.5,
+            0.875
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.5625,
+          "ci95": [
+            0.3125,
+            0.8125
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.6875,
+          "ci95": [
+            0.5,
+            0.875
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.6875,
+          "ci95": [
+            0.5,
+            0.875
+          ]
+        }
+      }
+    },
+    "201/v24/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 0,
+        "native_tokens": 16,
+        "raw_tokens": 16,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 24,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "201/v24/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 0,
+        "native_tokens": 8,
+        "raw_tokens": 9,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 24,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "201/v24/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 0,
+        "native_tokens": 24,
+        "raw_tokens": 24,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 48,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "201/v24/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 0,
+        "native_tokens": 16,
+        "raw_tokens": 18,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 48,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "201/oracle_shared/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 32,
+        "native_tokens": 80,
+        "raw_tokens": 80,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/oracle_shared/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 32,
+        "native_tokens": 80,
+        "raw_tokens": 80,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/oracle_shared/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 64,
+        "native_tokens": 160,
+        "raw_tokens": 160,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/oracle_shared/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 64,
+        "native_tokens": 160,
+        "raw_tokens": 160,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/oracle_partitioned/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 32,
+        "native_tokens": 80,
+        "raw_tokens": 80,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/oracle_partitioned/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 26,
+        "native_tokens": 72,
+        "raw_tokens": 72,
+        "target_tokens": 80,
+        "short": 4,
+        "long": 2,
+        "joint": 26,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.8125,
+          "ci95": [
+            0.625,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.8125,
+          "ci95": [
+            0.625,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.8125,
+          "ci95": [
+            0.625,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.8125,
+          "ci95": [
+            0.625,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/oracle_partitioned/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 64,
+        "native_tokens": 160,
+        "raw_tokens": 160,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "201/oracle_partitioned/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 46,
+        "native_tokens": 136,
+        "raw_tokens": 138,
+        "target_tokens": 160,
+        "short": 12,
+        "long": 6,
+        "joint": 20,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.71875,
+          "ci95": [
+            0.5,
+            0.90625
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.71875,
+          "ci95": [
+            0.5,
+            0.90625
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.71875,
+          "ci95": [
+            0.5,
+            0.90625
+          ]
+        }
+      }
+    },
+    "201/fixed_shared/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 8,
+        "native_tokens": 8,
+        "raw_tokens": 8,
+        "target_tokens": 80,
+        "short": 24,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "201/fixed_shared/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 8,
+        "native_tokens": 8,
+        "raw_tokens": 8,
+        "target_tokens": 80,
+        "short": 24,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "201/fixed_shared/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 16,
+        "native_tokens": 16,
+        "raw_tokens": 16,
+        "target_tokens": 160,
+        "short": 48,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "201/fixed_shared/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 16,
+        "native_tokens": 16,
+        "raw_tokens": 16,
+        "target_tokens": 160,
+        "short": 48,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "201/fixed_partitioned/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 8,
+        "native_tokens": 8,
+        "raw_tokens": 8,
+        "target_tokens": 80,
+        "short": 24,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "201/fixed_partitioned/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 1,
+        "native_tokens": 4,
+        "raw_tokens": 6,
+        "target_tokens": 80,
+        "short": 20,
+        "long": 6,
+        "joint": 1,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.03125,
+          "ci95": [
+            0.0,
+            0.09375
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.03125,
+          "ci95": [
+            0.0,
+            0.09375
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.03125,
+          "ci95": [
+            0.0,
+            0.09375
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.03125,
+          "ci95": [
+            0.0,
+            0.09375
+          ]
+        }
+      }
+    },
+    "201/fixed_partitioned/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 16,
+        "native_tokens": 16,
+        "raw_tokens": 16,
+        "target_tokens": 160,
+        "short": 48,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "201/fixed_partitioned/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 1,
+        "native_tokens": 8,
+        "raw_tokens": 15,
+        "target_tokens": 160,
+        "short": 44,
+        "long": 12,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        }
+      }
+    },
+    "202/shared/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 30,
+        "native_tokens": 72,
+        "raw_tokens": 72,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/shared/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 30,
+        "native_tokens": 72,
+        "raw_tokens": 72,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/shared/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 62,
+        "native_tokens": 152,
+        "raw_tokens": 152,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/shared/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 62,
+        "native_tokens": 152,
+        "raw_tokens": 152,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/partitioned/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 30,
+        "native_tokens": 72,
+        "raw_tokens": 72,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/partitioned/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 20,
+        "native_tokens": 54,
+        "raw_tokens": 58,
+        "target_tokens": 80,
+        "short": 6,
+        "long": 0,
+        "joint": 20,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        }
+      }
+    },
+    "202/partitioned/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 62,
+        "native_tokens": 152,
+        "raw_tokens": 152,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 30,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.96875,
+          "ci95": [
+            0.90625,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/partitioned/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 31,
+        "native_tokens": 93,
+        "raw_tokens": 106,
+        "target_tokens": 160,
+        "short": 22,
+        "long": 0,
+        "joint": 14,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.484375,
+          "ci95": [
+            0.265625,
+            0.71875
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.4375,
+          "ci95": [
+            0.1875,
+            0.6875
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.484375,
+          "ci95": [
+            0.265625,
+            0.71875
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.484375,
+          "ci95": [
+            0.265625,
+            0.71875
+          ]
+        }
+      }
+    },
+    "202/v24/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 0,
+        "native_tokens": 16,
+        "raw_tokens": 16,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 24,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "202/v24/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 0,
+        "native_tokens": 9,
+        "raw_tokens": 8,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 24,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "202/v24/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 0,
+        "native_tokens": 24,
+        "raw_tokens": 24,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 48,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "202/v24/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 0,
+        "native_tokens": 16,
+        "raw_tokens": 18,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 48,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "202/oracle_shared/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 32,
+        "native_tokens": 80,
+        "raw_tokens": 80,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/oracle_shared/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 32,
+        "native_tokens": 80,
+        "raw_tokens": 80,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/oracle_shared/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 64,
+        "native_tokens": 160,
+        "raw_tokens": 160,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/oracle_shared/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 64,
+        "native_tokens": 160,
+        "raw_tokens": 160,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/oracle_partitioned/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 32,
+        "native_tokens": 80,
+        "raw_tokens": 80,
+        "target_tokens": 80,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/oracle_partitioned/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 20,
+        "native_tokens": 56,
+        "raw_tokens": 60,
+        "target_tokens": 80,
+        "short": 8,
+        "long": 0,
+        "joint": 20,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.625,
+          "ci95": [
+            0.375,
+            0.875
+          ]
+        }
+      }
+    },
+    "202/oracle_partitioned/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 64,
+        "native_tokens": 160,
+        "raw_tokens": 160,
+        "target_tokens": 160,
+        "short": 0,
+        "long": 0,
+        "joint": 32,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "zero_gain": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "202/oracle_partitioned/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 31,
+        "native_tokens": 95,
+        "raw_tokens": 108,
+        "target_tokens": 160,
+        "short": 24,
+        "long": 0,
+        "joint": 14,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.484375,
+          "ci95": [
+            0.265625,
+            0.71875
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.4375,
+          "ci95": [
+            0.1875,
+            0.6875
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.484375,
+          "ci95": [
+            0.265625,
+            0.71875
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.484375,
+          "ci95": [
+            0.265625,
+            0.71875
+          ]
+        }
+      }
+    },
+    "202/fixed_shared/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 8,
+        "native_tokens": 8,
+        "raw_tokens": 8,
+        "target_tokens": 80,
+        "short": 24,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "202/fixed_shared/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 8,
+        "native_tokens": 8,
+        "raw_tokens": 8,
+        "target_tokens": 80,
+        "short": 24,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "202/fixed_shared/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 16,
+        "native_tokens": 16,
+        "raw_tokens": 16,
+        "target_tokens": 160,
+        "short": 48,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "202/fixed_shared/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 16,
+        "native_tokens": 16,
+        "raw_tokens": 16,
+        "target_tokens": 160,
+        "short": 48,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "202/fixed_partitioned/1/0": {
+      "counts": {
+        "questions": 32,
+        "exact": 8,
+        "native_tokens": 8,
+        "raw_tokens": 8,
+        "target_tokens": 80,
+        "short": 24,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "202/fixed_partitioned/1/32": {
+      "counts": {
+        "questions": 32,
+        "exact": 4,
+        "native_tokens": 4,
+        "raw_tokens": 6,
+        "target_tokens": 80,
+        "short": 20,
+        "long": 2,
+        "joint": 4,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.3125
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.3125
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.3125
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.3125
+          ]
+        }
+      }
+    },
+    "202/fixed_partitioned/2/0": {
+      "counts": {
+        "questions": 64,
+        "exact": 16,
+        "native_tokens": 16,
+        "raw_tokens": 16,
+        "target_tokens": 160,
+        "short": 48,
+        "long": 0,
+        "joint": 8,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.25,
+          "ci95": [
+            0.0625,
+            0.5
+          ]
+        }
+      }
+    },
+    "202/fixed_partitioned/2/32": {
+      "counts": {
+        "questions": 64,
+        "exact": 4,
+        "native_tokens": 6,
+        "raw_tokens": 14,
+        "target_tokens": 160,
+        "short": 44,
+        "long": 4,
+        "joint": 0,
+        "assignments": 32
+      },
+      "clusters": 16,
+      "estimates": {
+        "exact": {
+          "mean": 0.0625,
+          "ci95": [
+            0.0,
+            0.15625
+          ]
+        },
+        "swapped": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swap_gain": {
+          "mean": 0.0625,
+          "ci95": [
+            0.0,
+            0.15625
+          ]
+        },
+        "zero_gain": {
+          "mean": 0.0625,
+          "ci95": [
+            0.0,
+            0.15625
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Per-seed development statistics resample all 16 whole twins. Each group uses only variant group modulo eight. A variant comparison would confound group, length and syntax. Pointwise 95% paired intervals condition on the fitted model and omit selection uncertainty. Recorded winners, rivals, physical resets and timings require original native assets for regeneration."
+}

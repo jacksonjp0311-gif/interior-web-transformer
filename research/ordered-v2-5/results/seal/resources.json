@@ -1,0 +1,168 @@
+{
+  "A/201/shared": {
+    "seconds": 397.7190000000119,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "A/201/partitioned": {
+    "seconds": 167.28100000001723,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "A/201/v24": {
+    "seconds": 1064.3589999999967,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 523280,
+    "cursor_bytes": 0
+  },
+  "A/202/shared": {
+    "seconds": 148.57800000000861,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "A/202/partitioned": {
+    "seconds": 234.26500000001397,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "A/202/v24": {
+    "seconds": 312.76500000001397,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 523280,
+    "cursor_bytes": 0
+  },
+  "A": {
+    "distinct_query_prefixes": 1763,
+    "distinct_legacy_store_chunks": 416,
+    "current_query_requests": 45066,
+    "distinct_role_calls": 1112,
+    "references": {
+      "seconds": 463.23399999999674,
+      "rows": 20,
+      "shared_equal_prefixes": true
+    },
+    "uncached": {
+      "group": 1,
+      "variant": 7,
+      "assignment": 0,
+      "seed": 201,
+      "order": [
+        0,
+        1,
+        0
+      ],
+      "generated": [
+        [
+          83812,
+          4108
+        ],
+        [
+          83812,
+          31111
+        ],
+        [
+          83812,
+          4108
+        ]
+      ],
+      "store_seconds": 0.01600000000325963,
+      "three_query_seconds": 35.687000000005355,
+      "state_bytes": 515964,
+      "cursor_reset": true,
+      "unchanged_bank": true
+    }
+  },
+  "B/201/shared": {
+    "seconds": 384.25,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "B/201/partitioned": {
+    "seconds": 144.625,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "B/201/v24": {
+    "seconds": 1094.3590000000258,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 523280,
+    "cursor_bytes": 0
+  },
+  "B/202/shared": {
+    "seconds": 148.125,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "B/202/partitioned": {
+    "seconds": 242.73399999999674,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "B/202/v24": {
+    "seconds": 319.0309999999881,
+    "rows": 2304,
+    "zero_prefixes": 384,
+    "state_bytes": 523280,
+    "cursor_bytes": 0
+  },
+  "B": {
+    "distinct_query_prefixes": 1847,
+    "distinct_legacy_store_chunks": 416,
+    "current_query_requests": 45391,
+    "distinct_role_calls": 1112,
+    "references": {
+      "seconds": 451.48399999999674,
+      "rows": 20,
+      "shared_equal_prefixes": true
+    },
+    "uncached": {
+      "group": 1,
+      "variant": 7,
+      "assignment": 0,
+      "seed": 201,
+      "order": [
+        0,
+        1,
+        0
+      ],
+      "generated": [
+        [
+          73574,
+          8214
+        ],
+        [
+          73574,
+          32837
+        ],
+        [
+          73574,
+          8214
+        ]
+      ],
+      "store_seconds": 0.01600000000325963,
+      "three_query_seconds": 36.23399999999674,
+      "state_bytes": 515964,
+      "cursor_reset": true,
+      "unchanged_bank": true
+    }
+  }
+}
