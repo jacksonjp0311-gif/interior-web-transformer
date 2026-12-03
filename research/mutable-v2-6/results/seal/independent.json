@@ -1,0 +1,9 @@
+{
+  "predictions": 3152,
+  "roles": 1500,
+  "language": 256,
+  "unique_disabled": 218,
+  "primary": true,
+  "capacity": true,
+  "forced": false
+}

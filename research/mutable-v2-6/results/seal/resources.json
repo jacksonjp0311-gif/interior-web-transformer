@@ -1,0 +1,172 @@
+{
+  "A/201": {
+    "paired": {
+      "build_and_audit": 18.296999999991385,
+      "active": 387.2030000000086,
+      "frozen": 71.09400000001187,
+      "empty_and_disabled": 306.43799999999464
+    },
+    "order": {
+      "build_and_audit": 0.8909999999741558,
+      "active": 3.875,
+      "frozen": 3.4060000000172295,
+      "empty_and_disabled": 3.9059999999881256
+    },
+    "uncached": {
+      "store_seconds": 0.0,
+      "three_query_seconds": 17.328000000008615,
+      "generated": [
+        [
+          17603
+        ],
+        [
+          59711
+        ],
+        [
+          17603
+        ]
+      ],
+      "statuses": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "state_bytes": 515636,
+      "cursor_bytes": 1,
+      "selector_bytes": 28672,
+      "address_shared_bytes": 2571016
+    }
+  },
+  "A/202": {
+    "paired": {
+      "build_and_audit": 16.671999999991385,
+      "active": 40.796999999991385,
+      "frozen": 60.453000000008615,
+      "empty_and_disabled": 16.89100000000326
+    },
+    "order": {
+      "build_and_audit": 1.0,
+      "active": 3.7190000000118744,
+      "frozen": 3.812000000005355,
+      "empty_and_disabled": 4.015999999974156
+    },
+    "uncached": {
+      "store_seconds": 0.01600000000325963,
+      "three_query_seconds": 13.0,
+      "generated": [
+        [
+          17603
+        ],
+        [
+          59711
+        ],
+        [
+          17603
+        ]
+      ],
+      "statuses": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "state_bytes": 515636,
+      "cursor_bytes": 1,
+      "selector_bytes": 28672,
+      "address_shared_bytes": 2571016
+    }
+  },
+  "A": {
+    "reference_seconds": 495.7969999999914,
+    "scratch": {
+      "distinct_query_prefixes": 632,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 9184,
+      "distinct_role_calls": 826
+    }
+  },
+  "B/201": {
+    "paired": {
+      "build_and_audit": 16.42200000002049,
+      "active": 373.0469999999914,
+      "frozen": 71.46799999999348,
+      "empty_and_disabled": 309.0
+    },
+    "order": {
+      "build_and_audit": 0.7349999999860302,
+      "active": 3.812000000005355,
+      "frozen": 3.375,
+      "empty_and_disabled": 3.7339999999967404
+    },
+    "uncached": {
+      "store_seconds": 0.01600000000325963,
+      "three_query_seconds": 16.64100000000326,
+      "generated": [
+        [
+          30864
+        ],
+        [
+          13696
+        ],
+        [
+          30864
+        ]
+      ],
+      "statuses": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "state_bytes": 515636,
+      "cursor_bytes": 1,
+      "selector_bytes": 28672,
+      "address_shared_bytes": 2571016
+    }
+  },
+  "B/202": {
+    "paired": {
+      "build_and_audit": 15.546000000002095,
+      "active": 45.60999999998603,
+      "frozen": 53.219000000011874,
+      "empty_and_disabled": 18.062000000005355
+    },
+    "order": {
+      "build_and_audit": 0.8129999999946449,
+      "active": 3.4530000000086147,
+      "frozen": 3.1410000000032596,
+      "empty_and_disabled": 3.5460000000020955
+    },
+    "uncached": {
+      "store_seconds": 0.0159999999741558,
+      "three_query_seconds": 16.719000000011874,
+      "generated": [
+        [
+          30864
+        ],
+        [
+          13696
+        ],
+        [
+          30864
+        ]
+      ],
+      "statuses": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "state_bytes": 515636,
+      "cursor_bytes": 1,
+      "selector_bytes": 28672,
+      "address_shared_bytes": 2571016
+    }
+  },
+  "B": {
+    "reference_seconds": 508.0309999999881,
+    "scratch": {
+      "distinct_query_prefixes": 627,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 9060,
+      "distinct_role_calls": 818
+    }
+  }
+}

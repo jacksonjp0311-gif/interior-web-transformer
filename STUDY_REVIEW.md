@@ -1,5 +1,13 @@
 # Study review checkpoint
 
+## v2.6.0 · Human review required
+
+**HOLD.** The preregistered revision, capacity, grammar and scripted composition criteria passed in both panels and both seeds. Forced active-injection preservation failed in each stratum. While ordinary routing produced no false activations on the tested prose, injecting an unrelated fact caused a large loss, exceeding even the earlier frozen system. The three positive primary errors first appeared at STORE selection. A rejected revision can leave a stale answer active.
+
+[Decision ledger](research/mutable-v2-6/QUALIFICATION.md) · [Raw measurements](research/mutable-v2-6/results/seal/) · [Independent recount](research/mutable-v2-6/results/recount.json) · [Resource report](research/mutable-v2-6/COSTS.md)
+
+This package remains on the review branch. No merge, tuning against these panels or additional study. A future human decision should address how to surface a failed update and how to limit injection on ambiguous requests without sacrificing valid recall.
+
 ## v2.5 research checkpoint
 
 **PARTIAL.** All four panel–seed comparisons passed the structural and ordered sequence requirements. That opened the frozen conditional tests. All four failed replacement, even though the other key was always preserved. Equal-weight ridge loses the order of conflicting repeated-address writes in exact arithmetic. Restoration confounds recency with a two-to-one majority. [Evidence](research/ordered-v2-5/RESULTS.md) · [Derivation](research/ordered-v2-5/REVISION.md)

@@ -2,7 +2,27 @@
 
 **James Jackson**
 
-December 2026 · Research package v2.5.0 · Technical revision
+December 2026 · Research package v2.6.0 · Technical revision
+
+## v2.6.0 · Selective revision after a context reset
+
+**HOLD.** Equal-weight ridge cannot distinguish conflicting histories that differ only in order. A bank of active numerical columns resolves that ambiguity in the tested synthetic records. Severe language degradation under deliberately misrouted recall prevents overall qualification. [Protocol](research/mutable-v2-6/PREREGISTRATION.md) · [Full results](research/mutable-v2-6/RESULTS.md) · [Decisions and uncertainty](research/mutable-v2-6/QUALIFICATION.md)
+
+### A current set of associations
+
+The deployed selector, shared ordinal addresses, scaled observed output rows, signed end coordinate, confidence blend, Qwen3.6-35B-A3B Q4 parameters and native head all remain frozen. For each selected key and relation, STORE prepares an entire ordered replacement, removes any obsolete suffix and publishes the candidate only after validation. DELETE requires an explicit current request. Ambiguous addresses and full-bank growth are rejected without mutation. A separate numerical fingerprint of the selected embedding pair, the ordinal and exact address agreement establish operational membership. This finite check cannot rule out all collisions. It is independent of covariance coverage.
+
+With $N\le61$, $U\in\mathbb R^{62\times N}$ and $V\in\mathbb R^{2049\times N}$, solve $(U^\top U+0.25I)w=U^\top q$ by transient Cholesky and read $Vw$. For fixed active columns this equals the original batch ridge solution. The coverage quadratic is $(q^\top q-q^\top Uw)/0.25$. The answer is generated from the regression output and the current residual through the ordinary vocabulary head, using only actual emitted prefixes. The system retains 515,636 bytes per stream including membership metadata and padding. One query-local byte tracks generation. Unchanged stored columns do not guarantee unchanged predictions because the fit couples them. [Proof and mechanism tests](research/mutable-v2-6/MATH.md) · [Costs](research/mutable-v2-6/COSTS.md)
+
+### Two order interventions
+
+The matched reciprocal task gave 96/96 latest answers versus 32/96 for frozen v2.5. With the unrelated binding and complete STORE multiset held fixed, changing only the order gave 96/96 versus 33/96. In that cleaner contrast the candidate answered both orders correctly for 48/48 context–seed pairs, compared with 0/48 for accumulated ridge. The smallest lower limit on the paired gain was 50 percentage points. The contexts were 12 new groups in each of two disjoint panels, reused across two fitted seeds and within-group interventions. Intervals resample groups separately in each stratum. These figures do not replace the historical 11/32 result on a different task.
+
+Across primary tasks, latest recall was 670/672 and unchanged recall 959/960. Swapped and empty banks each had zero exact hits across the 1,632 positive questions. All three candidate failures began with a rejected STORE. Two evaluations of the same shorter replacement retained the outdated four-token sequence. A second relation was never admitted in one seed. On the separate saturation check the bank preserved 61/61 admitted singletons in each stratum after rejecting a new binding. In the original matched 61-attempt sweep, panel A admitted only 59. The limited conditional extension gave 64/64 on prefixed grammar and 60/64 on scripted two-hop questions using an actual generated intermediate token. These tests retain familiar field markers. [Measurements](research/mutable-v2-6/results/seal/) · [Independent replay](research/mutable-v2-6/REPLAY.md)
+
+### Cost of an inappropriate read
+
+All 128 ordinary carried-prompt checks bypassed memory and matched disabled Qwen. To test the consequence of a false route, the experiment applied a known memory address at the ordinary residual. Every injected residual changed. Mean excess next-token loss ranged from 59.91 to 71.92 nats across the four strata. The registered upper limit was 0.25 nats. This intervention establishes vulnerability to an inappropriate read while leaving its natural incidence uncertain. A held-out study of near-matching requests would help separate address rejection, appropriate use and interference with ordinary language. These results establish neither open-domain knowledge revision nor a compression or efficiency advantage.
 
 ## v2.5.0 · Ordered native recall after reset
 

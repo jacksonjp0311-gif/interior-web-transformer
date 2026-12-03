@@ -1,5 +1,13 @@
 # Interior Web Transformer
 
+**v2.6.0 · HOLD at human review.** On matched conflicting writes, the active numerical bank returned the latest value on **96/96** unrestricted queries after reset. Frozen v2.5 returned it on 32/96. Holding every chunk fixed and reversing only write order gave 96/96 versus 33/96. The new bank retained 959/960 unchanged answers across the primary tasks. These measurements reuse 24 base contexts under two frozen seeds.
+
+Ordinary prompts bypassed memory cleanly. Forcing unrelated memory into the same residuals increased mean target loss by 59.91–71.92 nats across panels and seeds, failing the registered 0.25-nat ceiling. The system also returned stale answers after rejected replacement inputs. The 515,636-byte bank holds at most 61 ordered token slots. It uses a frozen model and no historical text at READ. This release is limited to marked synthetic records.
+
+[Results](research/mutable-v2-6/RESULTS.md) · [Decision ledger](research/mutable-v2-6/QUALIFICATION.md) · [Preregistration](research/mutable-v2-6/PREREGISTRATION.md) · [Math and byte budget](research/mutable-v2-6/MATH.md) · [Evidence and replay](research/mutable-v2-6/REPLAY.md) · [White paper](WHITEPAPER.md)
+
+## v2.5 review
+
 **v2.5.0 · PARTIAL.** Shared ordinal addresses produced 9,216/9,216 exact native sequences after a context reset across 24 repeated twin groups, with zero exact hits from swapped or empty banks. The one-to-four-token synthetic records varied key position, value position and wording independently. The selected system passed every primary gate and failed selective replacement on the fresh challenge. It recalled the new value on **11/32** changed-key queries while preserving the other key on **32/32**. [Study](research/ordered-v2-5/RESULTS.md) · [White paper](WHITEPAPER.md)
 
 The frozen Qwen backbone carries no history between chunks. The packed numerical state occupies 515,964 bytes. A query-local cursor advances from actual generated tokens. This result is specific to the tested field grammar. It establishes neither unrestricted semantic memory nor a compression advantage. [Protocol](research/ordered-v2-5/PREREGISTRATION.md) · [Paired controls](research/ordered-v2-5/QUALIFICATION.md) · [Revision limit](research/ordered-v2-5/REVISION.md) · [Raw evidence and checks](research/ordered-v2-5/RELEASE_CHECKS.md) · [Replay](research/ordered-v2-5/REPLAY.md)
