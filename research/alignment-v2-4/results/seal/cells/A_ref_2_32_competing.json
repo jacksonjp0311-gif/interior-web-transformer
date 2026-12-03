@@ -1,0 +1,12 @@
+{
+  "intact": {
+    "hits": 5,
+    "restricted_hits": 9,
+    "n": 16
+  },
+  "replay": {
+    "hits": 5,
+    "restricted_hits": 9,
+    "n": 16
+  }
+}

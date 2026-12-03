@@ -1,0 +1,161 @@
+{
+  "status": "complete",
+  "trials": 384,
+  "hits": {
+    "A/201/position/correct": 8,
+    "A/201/position/swapped": 0,
+    "A/201/position/zero": 0,
+    "A/202/position/correct": 8,
+    "A/202/position/swapped": 0,
+    "A/202/position/zero": 0,
+    "B/201/position/correct": 8,
+    "B/201/position/swapped": 0,
+    "B/201/position/zero": 0,
+    "B/202/position/correct": 8,
+    "B/202/position/swapped": 0,
+    "B/202/position/zero": 0,
+    "A/201/two_token/correct": 0,
+    "A/201/two_token/swapped": 0,
+    "A/201/two_token/zero": 0,
+    "A/202/two_token/correct": 0,
+    "A/202/two_token/swapped": 0,
+    "A/202/two_token/zero": 0,
+    "B/201/two_token/correct": 0,
+    "B/201/two_token/swapped": 0,
+    "B/201/two_token/zero": 0,
+    "B/202/two_token/correct": 0,
+    "B/202/two_token/swapped": 0,
+    "B/202/two_token/zero": 0
+  },
+  "contrasts": {
+    "A/201/position": {
+      "swapped": {
+        "mean": 0.5,
+        "ci95": [
+          0.125,
+          0.875
+        ]
+      },
+      "zero": {
+        "mean": 0.5,
+        "ci95": [
+          0.125,
+          0.875
+        ]
+      }
+    },
+    "A/202/position": {
+      "swapped": {
+        "mean": 0.5,
+        "ci95": [
+          0.125,
+          0.875
+        ]
+      },
+      "zero": {
+        "mean": 0.5,
+        "ci95": [
+          0.125,
+          0.875
+        ]
+      }
+    },
+    "B/201/position": {
+      "swapped": {
+        "mean": 0.5,
+        "ci95": [
+          0.125,
+          0.875
+        ]
+      },
+      "zero": {
+        "mean": 0.5,
+        "ci95": [
+          0.125,
+          0.875
+        ]
+      }
+    },
+    "B/202/position": {
+      "swapped": {
+        "mean": 0.5,
+        "ci95": [
+          0.125,
+          0.875
+        ]
+      },
+      "zero": {
+        "mean": 0.5,
+        "ci95": [
+          0.125,
+          0.875
+        ]
+      }
+    },
+    "A/201/two_token": {
+      "swapped": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "A/202/two_token": {
+      "swapped": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "B/201/two_token": {
+      "swapped": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "B/202/two_token": {
+      "swapped": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "qualified": false
+}

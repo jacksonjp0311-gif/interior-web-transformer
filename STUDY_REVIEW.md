@@ -1,5 +1,11 @@
 # Study review checkpoint
 
+## v2.4 human review
+
+**PARTIAL.** The registered B_gate passed the primary fixed-position test in both panels and seeds. The same bank and frozen reader failed both required follow-ups. Every correct-bank two-token answer repeated the item. The varied-grammar failures coincided with moving a selector away from the relevant token. Template and identity differences prevent a unique causal attribution. [Decision and boundaries](research/alignment-v2-4/RESULTS.md) · [Release checks](research/alignment-v2-4/RELEASE_CHECKS.md)
+
+Stop before any merge, retuning or further study. The next question for human review is whether to isolate key position, value position and wording independently on fresh matched contexts. Capacity, revision and composition remain blocked. The earlier v2.3 HOLD below refers to its own protocol. The separate v2.4 write-time intervention was commissioned after that review.
+
 ## v2.3 human review
 
 **HOLD.** The one preregistered development run and the one sealed qualification are complete. Both fitted seeds and both panels failed the immediate native accuracy and joint-answer gates. Region supervision produced no replicated individual-accuracy advantage over its equal-width control. The true-reset bank effect was positive in all 56 measured cells. On the sealed crossed task, a right answer often already outranked all listed candidates but was outranked by another vocabulary token. On monitored development cases wider native expression was reachable with informed coefficients. The trained controllers missed many of those reachable answers. [Evidence and decision](research/reliable-v2-3/RESULTS.md) · [Paired controls](research/reliable-v2-3/QUALIFICATION.md)
