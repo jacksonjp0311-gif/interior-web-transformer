@@ -2,7 +2,26 @@
 
 **James Jackson**
 
-December 2026 · Research package v2.2.0 · Technical revision for human review
+December 2026 · Research package v2.3.0 · Technical revision for human review
+
+## v2.3.0 · Native recall and bounded output geometry
+
+**HOLD.** A numerical bank can affect Qwen’s native answer after a true reset, yet the stored answer still frequently loses to an unrelated vocabulary token. The selected read controller and the direct v2.2 checkpoint each gave 181/384 correct immediate crossed answers and 44/192 correct two-key assignments on the same new streams. The selected reader ranked the target first among 32 candidates on 382/384. Swapped and zero banks each scored 0/384 unrestricted. The original v2.2 result below describes its own held-out identities. [Study and paired error transitions](research/reliable-v2-3/RESULTS.md)
+
+| Fresh panel and seed | Immediate individual, v2.3 / direct v2.2 (of 96) | Immediate both keys, v2.3 / direct v2.2 (of 48) | After 32 competing writes, v2.3 / direct v2.2 (of 96) |
+|---|---:|---:|---:|
+| A · 201 | 36 / 36 | 8 / 6 | 36 / 35 |
+| A · 202 | 41 / 41 | 12 / 8 | 42 / 38 |
+| B · 201 | 52 / 55 | 13 / 16 | 51 / 55 |
+| B · 202 | 52 / 49 | 11 / 14 | 52 / 49 |
+
+The two seeds share each panel’s 24 contexts. All 56 paired correct-bank advantages over swapped and zero states had positive lower confidence bounds. None of the 56 paired individual-accuracy intervals favored the selected reader over v2.2 with a strictly positive lower bound. Two favored the historical reader, both for single facts after eight distractor associations at seed 201. The delayed absolute floor failed in all 48 comparisons. Relative retention passed in 45/48 and ordinary-language preservation in 4/4. All 203 unrestricted errors immediately and all 203 after 32 competing writes went to tokens outside the candidate set. The matched plain controller scored 180/384 immediately and 181/384 after those writes. [All controls, uncertainty and regressions](research/reliable-v2-3/QUALIFICATION.md)
+
+The study fixed the Qwen backbone, ridge writer, address maps, value encoder and 523,280-byte per-stream state. Development matched plain and region-supervised controllers at widths 4, 8, 16 and 32. Both inherited the same earlier supervision in v2.2 D. We required the target logit to exceed each rival by at least one unit after the actual final RMS normalization. At fixed read basis, the inequalities define second-order cones. Full-vocabulary separation and a forward pass through the native head validated witnesses inside a coefficient box, a bounded displacement and a halfspace limiting near-cancellation. Unresolved searches supply no infeasibility certificate. Sparse rival cuts from verified training cases supplied region supervision. No target IDs or privileged coefficients entered the deployed reader. [Derivation](research/reliable-v2-3/MATH.md) · [Training and selection](research/reliable-v2-3/DEVELOPMENT_RESULTS.md)
+
+At width 32, the target-aware solver reached the required margin on 32/32 monitoring queries and both questions in 16/16 assignments in each seed. On those same questions the width-32 plain controllers produced 19/32 unrestricted wins for each seed and the region-supervised controllers produced 11/32 and 18/32. This identifies a coefficient-prediction limitation on those monitored contexts. On the sealed panels the first demonstrated failure is immediate unrestricted answer selection. Its precise cause on every unseen item remains open. The grammar and multi-token extension received zero trials. Capacity, revision, compositional transfer, cross-backbone deployment and comparative benchmark utility remain unqualified. Development and qualification took 141.03 wall minutes in total, with a sampled peak of 19.615 GiB. [Geometry results](research/reliable-v2-3/GEOMETRY_RESULTS.md) · [Measured costs](research/reliable-v2-3/COSTS.md) · [Related memory and output-head research](research/reliable-v2-3/PRIOR_WORK.md) · [Reproduction](research/reliable-v2-3/REPLAY.md)
+
+## v2.2.0 · Historical native expression study
 
 **v2.2.0 · HOLD at human review.** Can the same stored binding win against the whole native vocabulary if only its readout changes? Two v2.1 ridge writers, their address and value maps, the 523,280-byte carried state and all Qwen weights remained frozen. Development compared the unchanged readout, scalar gain, a low-rank direction and background correction, and a bounded four-direction readout. The latter was selected after 384 updates per fitted arm and seed. Its training combined native objectives, a hinge on the weaker of the two crossed answers, and imitation of validated interventions on training examples. At inference it received the carried numerical memory and current query. Each answer used the full frozen vocabulary head after a true context reset. [Study results](research/expression-v2-2/RESULTS.md) · [Measured costs](research/expression-v2-2/COSTS.md)
 

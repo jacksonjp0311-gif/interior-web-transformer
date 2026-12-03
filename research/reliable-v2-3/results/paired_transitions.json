@@ -1,0 +1,1798 @@
+{
+  "definition": "Paired, descriptive correct-bank responses. Candidate subsets are determined by the matched v2.2 D prediction. No parameter or gate is selected from this analysis.",
+  "qualification_sha256": "8a0ce2f291b9bd532f55019e4d4734fc7e810c44dae236f14a8a830641d99897",
+  "cells": {
+    "A/201/1/0/immediate": {
+      "n": 48,
+      "retained": 15,
+      "rescued": 2,
+      "regressed": 4,
+      "both_missed": 27,
+      "baseline_hits": 19,
+      "selected_hits": 17,
+      "baseline_miss_to_outside": 29,
+      "selected_miss_to_outside": 31,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 29,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          1
+        ],
+        [
+          803,
+          1
+        ],
+        [
+          1652,
+          1
+        ],
+        [
+          2104,
+          1
+        ]
+      ]
+    },
+    "A/201/1/2/competing": {
+      "n": 48,
+      "retained": 15,
+      "rescued": 2,
+      "regressed": 5,
+      "both_missed": 26,
+      "baseline_hits": 20,
+      "selected_hits": 17,
+      "baseline_miss_to_outside": 28,
+      "selected_miss_to_outside": 31,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 28,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          1
+        ],
+        [
+          1415,
+          1
+        ],
+        [
+          1652,
+          1
+        ],
+        [
+          2104,
+          1
+        ]
+      ]
+    },
+    "A/201/1/2/unrelated": {
+      "n": 48,
+      "retained": 15,
+      "rescued": 2,
+      "regressed": 4,
+      "both_missed": 27,
+      "baseline_hits": 19,
+      "selected_hits": 17,
+      "baseline_miss_to_outside": 29,
+      "selected_miss_to_outside": 31,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 29,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          1
+        ],
+        [
+          803,
+          1
+        ],
+        [
+          1415,
+          1
+        ],
+        [
+          1652,
+          1
+        ]
+      ]
+    },
+    "A/201/1/8/competing": {
+      "n": 48,
+      "retained": 15,
+      "rescued": 1,
+      "regressed": 5,
+      "both_missed": 27,
+      "baseline_hits": 20,
+      "selected_hits": 16,
+      "baseline_miss_to_outside": 28,
+      "selected_miss_to_outside": 32,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 28,
+      "rescued_from_that_subset": 1,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          1
+        ],
+        [
+          1652,
+          1
+        ],
+        [
+          2104,
+          1
+        ],
+        [
+          2424,
+          1
+        ]
+      ]
+    },
+    "A/201/1/8/unrelated": {
+      "n": 48,
+      "retained": 15,
+      "rescued": 2,
+      "regressed": 4,
+      "both_missed": 27,
+      "baseline_hits": 19,
+      "selected_hits": 17,
+      "baseline_miss_to_outside": 29,
+      "selected_miss_to_outside": 31,
+      "selected_restricted_hit": 47,
+      "old_restricted_right_outside_won": 29,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          1
+        ],
+        [
+          803,
+          1
+        ],
+        [
+          1652,
+          1
+        ],
+        [
+          2104,
+          1
+        ]
+      ]
+    },
+    "A/201/1/32/competing": {
+      "n": 48,
+      "retained": 15,
+      "rescued": 3,
+      "regressed": 4,
+      "both_missed": 26,
+      "baseline_hits": 19,
+      "selected_hits": 18,
+      "baseline_miss_to_outside": 29,
+      "selected_miss_to_outside": 30,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 29,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          1
+        ],
+        [
+          803,
+          1
+        ],
+        [
+          2104,
+          1
+        ],
+        [
+          2424,
+          1
+        ]
+      ]
+    },
+    "A/201/1/32/unrelated": {
+      "n": 48,
+      "retained": 16,
+      "rescued": 2,
+      "regressed": 4,
+      "both_missed": 26,
+      "baseline_hits": 20,
+      "selected_hits": 18,
+      "baseline_miss_to_outside": 28,
+      "selected_miss_to_outside": 30,
+      "selected_restricted_hit": 47,
+      "old_restricted_right_outside_won": 28,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          1
+        ],
+        [
+          803,
+          1
+        ],
+        [
+          1652,
+          1
+        ],
+        [
+          2104,
+          1
+        ]
+      ]
+    },
+    "A/201/2/0/immediate": {
+      "n": 96,
+      "retained": 30,
+      "rescued": 6,
+      "regressed": 6,
+      "both_missed": 54,
+      "baseline_hits": 36,
+      "selected_hits": 36,
+      "baseline_miss_to_outside": 60,
+      "selected_miss_to_outside": 60,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 59,
+      "rescued_from_that_subset": 6,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          2
+        ],
+        [
+          1652,
+          2
+        ],
+        [
+          2424,
+          2
+        ],
+        [
+          3662,
+          2
+        ]
+      ]
+    },
+    "A/201/2/2/competing": {
+      "n": 96,
+      "retained": 29,
+      "rescued": 6,
+      "regressed": 8,
+      "both_missed": 53,
+      "baseline_hits": 37,
+      "selected_hits": 35,
+      "baseline_miss_to_outside": 59,
+      "selected_miss_to_outside": 61,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 59,
+      "rescued_from_that_subset": 6,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          2
+        ],
+        [
+          1652,
+          2
+        ],
+        [
+          2424,
+          2
+        ],
+        [
+          3662,
+          2
+        ]
+      ]
+    },
+    "A/201/2/2/unrelated": {
+      "n": 96,
+      "retained": 29,
+      "rescued": 8,
+      "regressed": 6,
+      "both_missed": 53,
+      "baseline_hits": 35,
+      "selected_hits": 37,
+      "baseline_miss_to_outside": 61,
+      "selected_miss_to_outside": 59,
+      "selected_restricted_hit": 95,
+      "old_restricted_right_outside_won": 61,
+      "rescued_from_that_subset": 8,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          2
+        ],
+        [
+          1652,
+          2
+        ],
+        [
+          2424,
+          2
+        ],
+        [
+          8005,
+          2
+        ]
+      ]
+    },
+    "A/201/2/8/competing": {
+      "n": 96,
+      "retained": 28,
+      "rescued": 7,
+      "regressed": 9,
+      "both_missed": 52,
+      "baseline_hits": 37,
+      "selected_hits": 35,
+      "baseline_miss_to_outside": 59,
+      "selected_miss_to_outside": 61,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 59,
+      "rescued_from_that_subset": 7,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          2
+        ],
+        [
+          1652,
+          2
+        ],
+        [
+          2424,
+          2
+        ],
+        [
+          3662,
+          2
+        ]
+      ]
+    },
+    "A/201/2/8/unrelated": {
+      "n": 96,
+      "retained": 28,
+      "rescued": 7,
+      "regressed": 7,
+      "both_missed": 54,
+      "baseline_hits": 35,
+      "selected_hits": 35,
+      "baseline_miss_to_outside": 61,
+      "selected_miss_to_outside": 61,
+      "selected_restricted_hit": 94,
+      "old_restricted_right_outside_won": 61,
+      "rescued_from_that_subset": 7,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          2
+        ],
+        [
+          1652,
+          2
+        ],
+        [
+          2424,
+          2
+        ],
+        [
+          3662,
+          2
+        ]
+      ]
+    },
+    "A/201/2/32/competing": {
+      "n": 96,
+      "retained": 27,
+      "rescued": 9,
+      "regressed": 8,
+      "both_missed": 52,
+      "baseline_hits": 35,
+      "selected_hits": 36,
+      "baseline_miss_to_outside": 61,
+      "selected_miss_to_outside": 60,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 60,
+      "rescued_from_that_subset": 9,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          2
+        ],
+        [
+          1652,
+          2
+        ],
+        [
+          2424,
+          2
+        ],
+        [
+          3662,
+          2
+        ]
+      ]
+    },
+    "A/201/2/32/unrelated": {
+      "n": 96,
+      "retained": 30,
+      "rescued": 7,
+      "regressed": 6,
+      "both_missed": 53,
+      "baseline_hits": 36,
+      "selected_hits": 37,
+      "baseline_miss_to_outside": 60,
+      "selected_miss_to_outside": 59,
+      "selected_restricted_hit": 95,
+      "old_restricted_right_outside_won": 59,
+      "rescued_from_that_subset": 7,
+      "top_native_rivals_on_misses": [
+        [
+          82,
+          2
+        ],
+        [
+          1652,
+          2
+        ],
+        [
+          2424,
+          2
+        ],
+        [
+          3662,
+          2
+        ]
+      ]
+    },
+    "A/202/1/0/immediate": {
+      "n": 48,
+      "retained": 19,
+      "rescued": 3,
+      "regressed": 3,
+      "both_missed": 23,
+      "baseline_hits": 22,
+      "selected_hits": 22,
+      "baseline_miss_to_outside": 26,
+      "selected_miss_to_outside": 26,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 26,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          1415,
+          1
+        ],
+        [
+          1806,
+          1
+        ],
+        [
+          2424,
+          1
+        ],
+        [
+          8005,
+          1
+        ]
+      ]
+    },
+    "A/202/1/2/competing": {
+      "n": 48,
+      "retained": 17,
+      "rescued": 3,
+      "regressed": 5,
+      "both_missed": 23,
+      "baseline_hits": 22,
+      "selected_hits": 20,
+      "baseline_miss_to_outside": 26,
+      "selected_miss_to_outside": 28,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 25,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          1415,
+          1
+        ],
+        [
+          1806,
+          1
+        ],
+        [
+          2424,
+          1
+        ],
+        [
+          6603,
+          1
+        ]
+      ]
+    },
+    "A/202/1/2/unrelated": {
+      "n": 48,
+      "retained": 20,
+      "rescued": 2,
+      "regressed": 2,
+      "both_missed": 24,
+      "baseline_hits": 22,
+      "selected_hits": 22,
+      "baseline_miss_to_outside": 26,
+      "selected_miss_to_outside": 26,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 26,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          1415,
+          1
+        ],
+        [
+          1806,
+          1
+        ],
+        [
+          2424,
+          1
+        ],
+        [
+          7151,
+          1
+        ]
+      ]
+    },
+    "A/202/1/8/competing": {
+      "n": 48,
+      "retained": 21,
+      "rescued": 2,
+      "regressed": 2,
+      "both_missed": 23,
+      "baseline_hits": 23,
+      "selected_hits": 23,
+      "baseline_miss_to_outside": 25,
+      "selected_miss_to_outside": 25,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 24,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          1134,
+          1
+        ],
+        [
+          1415,
+          1
+        ],
+        [
+          1806,
+          1
+        ],
+        [
+          2424,
+          1
+        ]
+      ]
+    },
+    "A/202/1/8/unrelated": {
+      "n": 48,
+      "retained": 20,
+      "rescued": 2,
+      "regressed": 3,
+      "both_missed": 23,
+      "baseline_hits": 23,
+      "selected_hits": 22,
+      "baseline_miss_to_outside": 25,
+      "selected_miss_to_outside": 26,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 25,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          1415,
+          1
+        ],
+        [
+          1806,
+          1
+        ],
+        [
+          2424,
+          1
+        ],
+        [
+          8005,
+          1
+        ]
+      ]
+    },
+    "A/202/1/32/competing": {
+      "n": 48,
+      "retained": 20,
+      "rescued": 2,
+      "regressed": 3,
+      "both_missed": 23,
+      "baseline_hits": 23,
+      "selected_hits": 22,
+      "baseline_miss_to_outside": 25,
+      "selected_miss_to_outside": 26,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 25,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          1415,
+          1
+        ],
+        [
+          1806,
+          1
+        ],
+        [
+          2424,
+          1
+        ],
+        [
+          8005,
+          1
+        ]
+      ]
+    },
+    "A/202/1/32/unrelated": {
+      "n": 48,
+      "retained": 20,
+      "rescued": 2,
+      "regressed": 3,
+      "both_missed": 23,
+      "baseline_hits": 23,
+      "selected_hits": 22,
+      "baseline_miss_to_outside": 25,
+      "selected_miss_to_outside": 26,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 25,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          1415,
+          1
+        ],
+        [
+          1806,
+          1
+        ],
+        [
+          2424,
+          1
+        ],
+        [
+          8005,
+          1
+        ]
+      ]
+    },
+    "A/202/2/0/immediate": {
+      "n": 96,
+      "retained": 37,
+      "rescued": 4,
+      "regressed": 4,
+      "both_missed": 51,
+      "baseline_hits": 41,
+      "selected_hits": 41,
+      "baseline_miss_to_outside": 55,
+      "selected_miss_to_outside": 55,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 55,
+      "rescued_from_that_subset": 4,
+      "top_native_rivals_on_misses": [
+        [
+          2424,
+          2
+        ],
+        [
+          7151,
+          2
+        ],
+        [
+          8005,
+          2
+        ],
+        [
+          9829,
+          2
+        ]
+      ]
+    },
+    "A/202/2/2/competing": {
+      "n": 96,
+      "retained": 34,
+      "rescued": 5,
+      "regressed": 6,
+      "both_missed": 51,
+      "baseline_hits": 40,
+      "selected_hits": 39,
+      "baseline_miss_to_outside": 56,
+      "selected_miss_to_outside": 57,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 56,
+      "rescued_from_that_subset": 5,
+      "top_native_rivals_on_misses": [
+        [
+          2424,
+          2
+        ],
+        [
+          8005,
+          2
+        ],
+        [
+          9829,
+          2
+        ],
+        [
+          15806,
+          2
+        ]
+      ]
+    },
+    "A/202/2/2/unrelated": {
+      "n": 96,
+      "retained": 37,
+      "rescued": 5,
+      "regressed": 3,
+      "both_missed": 51,
+      "baseline_hits": 40,
+      "selected_hits": 42,
+      "baseline_miss_to_outside": 56,
+      "selected_miss_to_outside": 54,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 56,
+      "rescued_from_that_subset": 5,
+      "top_native_rivals_on_misses": [
+        [
+          2424,
+          2
+        ],
+        [
+          7151,
+          2
+        ],
+        [
+          8005,
+          2
+        ],
+        [
+          13255,
+          2
+        ]
+      ]
+    },
+    "A/202/2/8/competing": {
+      "n": 96,
+      "retained": 36,
+      "rescued": 5,
+      "regressed": 4,
+      "both_missed": 51,
+      "baseline_hits": 40,
+      "selected_hits": 41,
+      "baseline_miss_to_outside": 56,
+      "selected_miss_to_outside": 55,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 53,
+      "rescued_from_that_subset": 5,
+      "top_native_rivals_on_misses": [
+        [
+          2424,
+          2
+        ],
+        [
+          8005,
+          2
+        ],
+        [
+          12070,
+          2
+        ],
+        [
+          13255,
+          2
+        ]
+      ]
+    },
+    "A/202/2/8/unrelated": {
+      "n": 96,
+      "retained": 37,
+      "rescued": 4,
+      "regressed": 3,
+      "both_missed": 52,
+      "baseline_hits": 40,
+      "selected_hits": 41,
+      "baseline_miss_to_outside": 56,
+      "selected_miss_to_outside": 55,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 55,
+      "rescued_from_that_subset": 4,
+      "top_native_rivals_on_misses": [
+        [
+          2424,
+          2
+        ],
+        [
+          8005,
+          2
+        ],
+        [
+          12070,
+          2
+        ],
+        [
+          15806,
+          2
+        ]
+      ]
+    },
+    "A/202/2/32/competing": {
+      "n": 96,
+      "retained": 35,
+      "rescued": 7,
+      "regressed": 3,
+      "both_missed": 51,
+      "baseline_hits": 38,
+      "selected_hits": 42,
+      "baseline_miss_to_outside": 58,
+      "selected_miss_to_outside": 54,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 56,
+      "rescued_from_that_subset": 7,
+      "top_native_rivals_on_misses": [
+        [
+          2424,
+          2
+        ],
+        [
+          8005,
+          2
+        ],
+        [
+          12070,
+          2
+        ],
+        [
+          15806,
+          2
+        ]
+      ]
+    },
+    "A/202/2/32/unrelated": {
+      "n": 96,
+      "retained": 37,
+      "rescued": 4,
+      "regressed": 3,
+      "both_missed": 52,
+      "baseline_hits": 40,
+      "selected_hits": 41,
+      "baseline_miss_to_outside": 56,
+      "selected_miss_to_outside": 55,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 56,
+      "rescued_from_that_subset": 4,
+      "top_native_rivals_on_misses": [
+        [
+          2424,
+          2
+        ],
+        [
+          8005,
+          2
+        ],
+        [
+          9829,
+          2
+        ],
+        [
+          15806,
+          2
+        ]
+      ]
+    },
+    "B/201/1/0/immediate": {
+      "n": 48,
+      "retained": 27,
+      "rescued": 1,
+      "regressed": 2,
+      "both_missed": 18,
+      "baseline_hits": 29,
+      "selected_hits": 28,
+      "baseline_miss_to_outside": 19,
+      "selected_miss_to_outside": 20,
+      "selected_restricted_hit": 47,
+      "old_restricted_right_outside_won": 19,
+      "rescued_from_that_subset": 1,
+      "top_native_rivals_on_misses": [
+        [
+          554,
+          1
+        ],
+        [
+          1379,
+          1
+        ],
+        [
+          2313,
+          1
+        ],
+        [
+          2463,
+          1
+        ]
+      ]
+    },
+    "B/201/1/2/competing": {
+      "n": 48,
+      "retained": 27,
+      "rescued": 1,
+      "regressed": 2,
+      "both_missed": 18,
+      "baseline_hits": 29,
+      "selected_hits": 28,
+      "baseline_miss_to_outside": 19,
+      "selected_miss_to_outside": 20,
+      "selected_restricted_hit": 47,
+      "old_restricted_right_outside_won": 19,
+      "rescued_from_that_subset": 1,
+      "top_native_rivals_on_misses": [
+        [
+          554,
+          1
+        ],
+        [
+          1379,
+          1
+        ],
+        [
+          2313,
+          1
+        ],
+        [
+          2463,
+          1
+        ]
+      ]
+    },
+    "B/201/1/2/unrelated": {
+      "n": 48,
+      "retained": 26,
+      "rescued": 1,
+      "regressed": 3,
+      "both_missed": 18,
+      "baseline_hits": 29,
+      "selected_hits": 27,
+      "baseline_miss_to_outside": 19,
+      "selected_miss_to_outside": 21,
+      "selected_restricted_hit": 47,
+      "old_restricted_right_outside_won": 19,
+      "rescued_from_that_subset": 1,
+      "top_native_rivals_on_misses": [
+        [
+          554,
+          1
+        ],
+        [
+          1379,
+          1
+        ],
+        [
+          2313,
+          1
+        ],
+        [
+          2463,
+          1
+        ]
+      ]
+    },
+    "B/201/1/8/competing": {
+      "n": 48,
+      "retained": 26,
+      "rescued": 0,
+      "regressed": 4,
+      "both_missed": 18,
+      "baseline_hits": 30,
+      "selected_hits": 26,
+      "baseline_miss_to_outside": 18,
+      "selected_miss_to_outside": 22,
+      "selected_restricted_hit": 47,
+      "old_restricted_right_outside_won": 18,
+      "rescued_from_that_subset": 0,
+      "top_native_rivals_on_misses": [
+        [
+          554,
+          1
+        ],
+        [
+          1379,
+          1
+        ],
+        [
+          2313,
+          1
+        ],
+        [
+          2463,
+          1
+        ]
+      ]
+    },
+    "B/201/1/8/unrelated": {
+      "n": 48,
+      "retained": 26,
+      "rescued": 1,
+      "regressed": 3,
+      "both_missed": 18,
+      "baseline_hits": 29,
+      "selected_hits": 27,
+      "baseline_miss_to_outside": 19,
+      "selected_miss_to_outside": 21,
+      "selected_restricted_hit": 47,
+      "old_restricted_right_outside_won": 19,
+      "rescued_from_that_subset": 1,
+      "top_native_rivals_on_misses": [
+        [
+          554,
+          1
+        ],
+        [
+          1379,
+          1
+        ],
+        [
+          2313,
+          1
+        ],
+        [
+          2463,
+          1
+        ]
+      ]
+    },
+    "B/201/1/32/competing": {
+      "n": 48,
+      "retained": 26,
+      "rescued": 1,
+      "regressed": 3,
+      "both_missed": 18,
+      "baseline_hits": 29,
+      "selected_hits": 27,
+      "baseline_miss_to_outside": 19,
+      "selected_miss_to_outside": 21,
+      "selected_restricted_hit": 47,
+      "old_restricted_right_outside_won": 19,
+      "rescued_from_that_subset": 1,
+      "top_native_rivals_on_misses": [
+        [
+          16,
+          1
+        ],
+        [
+          1379,
+          1
+        ],
+        [
+          2313,
+          1
+        ],
+        [
+          2463,
+          1
+        ]
+      ]
+    },
+    "B/201/1/32/unrelated": {
+      "n": 48,
+      "retained": 27,
+      "rescued": 1,
+      "regressed": 2,
+      "both_missed": 18,
+      "baseline_hits": 29,
+      "selected_hits": 28,
+      "baseline_miss_to_outside": 19,
+      "selected_miss_to_outside": 20,
+      "selected_restricted_hit": 46,
+      "old_restricted_right_outside_won": 19,
+      "rescued_from_that_subset": 1,
+      "top_native_rivals_on_misses": [
+        [
+          554,
+          1
+        ],
+        [
+          1379,
+          1
+        ],
+        [
+          2313,
+          1
+        ],
+        [
+          2463,
+          1
+        ]
+      ]
+    },
+    "B/201/2/0/immediate": {
+      "n": 96,
+      "retained": 49,
+      "rescued": 3,
+      "regressed": 6,
+      "both_missed": 38,
+      "baseline_hits": 55,
+      "selected_hits": 52,
+      "baseline_miss_to_outside": 41,
+      "selected_miss_to_outside": 44,
+      "selected_restricted_hit": 94,
+      "old_restricted_right_outside_won": 41,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          2313,
+          2
+        ],
+        [
+          2463,
+          2
+        ],
+        [
+          7535,
+          2
+        ],
+        [
+          9013,
+          2
+        ]
+      ]
+    },
+    "B/201/2/2/competing": {
+      "n": 96,
+      "retained": 49,
+      "rescued": 3,
+      "regressed": 7,
+      "both_missed": 37,
+      "baseline_hits": 56,
+      "selected_hits": 52,
+      "baseline_miss_to_outside": 40,
+      "selected_miss_to_outside": 44,
+      "selected_restricted_hit": 94,
+      "old_restricted_right_outside_won": 40,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          2313,
+          2
+        ],
+        [
+          2463,
+          2
+        ],
+        [
+          3822,
+          2
+        ],
+        [
+          7535,
+          2
+        ]
+      ]
+    },
+    "B/201/2/2/unrelated": {
+      "n": 96,
+      "retained": 49,
+      "rescued": 3,
+      "regressed": 6,
+      "both_missed": 38,
+      "baseline_hits": 55,
+      "selected_hits": 52,
+      "baseline_miss_to_outside": 41,
+      "selected_miss_to_outside": 44,
+      "selected_restricted_hit": 94,
+      "old_restricted_right_outside_won": 41,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          2313,
+          2
+        ],
+        [
+          2463,
+          2
+        ],
+        [
+          4779,
+          2
+        ],
+        [
+          7535,
+          2
+        ]
+      ]
+    },
+    "B/201/2/8/competing": {
+      "n": 96,
+      "retained": 49,
+      "rescued": 3,
+      "regressed": 7,
+      "both_missed": 37,
+      "baseline_hits": 56,
+      "selected_hits": 52,
+      "baseline_miss_to_outside": 40,
+      "selected_miss_to_outside": 44,
+      "selected_restricted_hit": 94,
+      "old_restricted_right_outside_won": 40,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          554,
+          2
+        ],
+        [
+          2313,
+          2
+        ],
+        [
+          2463,
+          2
+        ],
+        [
+          4779,
+          2
+        ]
+      ]
+    },
+    "B/201/2/8/unrelated": {
+      "n": 96,
+      "retained": 48,
+      "rescued": 5,
+      "regressed": 7,
+      "both_missed": 36,
+      "baseline_hits": 55,
+      "selected_hits": 53,
+      "baseline_miss_to_outside": 41,
+      "selected_miss_to_outside": 43,
+      "selected_restricted_hit": 94,
+      "old_restricted_right_outside_won": 41,
+      "rescued_from_that_subset": 5,
+      "top_native_rivals_on_misses": [
+        [
+          2313,
+          2
+        ],
+        [
+          2463,
+          2
+        ],
+        [
+          4779,
+          2
+        ],
+        [
+          7535,
+          2
+        ]
+      ]
+    },
+    "B/201/2/32/competing": {
+      "n": 96,
+      "retained": 47,
+      "rescued": 4,
+      "regressed": 8,
+      "both_missed": 37,
+      "baseline_hits": 55,
+      "selected_hits": 51,
+      "baseline_miss_to_outside": 41,
+      "selected_miss_to_outside": 45,
+      "selected_restricted_hit": 94,
+      "old_restricted_right_outside_won": 41,
+      "rescued_from_that_subset": 4,
+      "top_native_rivals_on_misses": [
+        [
+          16,
+          2
+        ],
+        [
+          2313,
+          2
+        ],
+        [
+          2463,
+          2
+        ],
+        [
+          3822,
+          2
+        ]
+      ]
+    },
+    "B/201/2/32/unrelated": {
+      "n": 96,
+      "retained": 49,
+      "rescued": 5,
+      "regressed": 6,
+      "both_missed": 36,
+      "baseline_hits": 55,
+      "selected_hits": 54,
+      "baseline_miss_to_outside": 41,
+      "selected_miss_to_outside": 42,
+      "selected_restricted_hit": 94,
+      "old_restricted_right_outside_won": 41,
+      "rescued_from_that_subset": 5,
+      "top_native_rivals_on_misses": [
+        [
+          2313,
+          2
+        ],
+        [
+          2463,
+          2
+        ],
+        [
+          2609,
+          2
+        ],
+        [
+          4779,
+          2
+        ]
+      ]
+    },
+    "B/202/1/0/immediate": {
+      "n": 48,
+      "retained": 23,
+      "rescued": 2,
+      "regressed": 4,
+      "both_missed": 19,
+      "baseline_hits": 27,
+      "selected_hits": 25,
+      "baseline_miss_to_outside": 21,
+      "selected_miss_to_outside": 23,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 20,
+      "rescued_from_that_subset": 2,
+      "top_native_rivals_on_misses": [
+        [
+          49475,
+          3
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          4766,
+          1
+        ],
+        [
+          5934,
+          1
+        ]
+      ]
+    },
+    "B/202/1/2/competing": {
+      "n": 48,
+      "retained": 22,
+      "rescued": 5,
+      "regressed": 2,
+      "both_missed": 19,
+      "baseline_hits": 24,
+      "selected_hits": 27,
+      "baseline_miss_to_outside": 24,
+      "selected_miss_to_outside": 21,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 22,
+      "rescued_from_that_subset": 5,
+      "top_native_rivals_on_misses": [
+        [
+          16,
+          1
+        ],
+        [
+          5934,
+          1
+        ],
+        [
+          6541,
+          1
+        ],
+        [
+          7535,
+          1
+        ]
+      ]
+    },
+    "B/202/1/2/unrelated": {
+      "n": 48,
+      "retained": 19,
+      "rescued": 4,
+      "regressed": 5,
+      "both_missed": 20,
+      "baseline_hits": 24,
+      "selected_hits": 23,
+      "baseline_miss_to_outside": 24,
+      "selected_miss_to_outside": 25,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 23,
+      "rescued_from_that_subset": 4,
+      "top_native_rivals_on_misses": [
+        [
+          49475,
+          2
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          4766,
+          1
+        ],
+        [
+          5934,
+          1
+        ]
+      ]
+    },
+    "B/202/1/8/competing": {
+      "n": 48,
+      "retained": 23,
+      "rescued": 4,
+      "regressed": 3,
+      "both_missed": 18,
+      "baseline_hits": 26,
+      "selected_hits": 27,
+      "baseline_miss_to_outside": 22,
+      "selected_miss_to_outside": 21,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 20,
+      "rescued_from_that_subset": 4,
+      "top_native_rivals_on_misses": [
+        [
+          16,
+          1
+        ],
+        [
+          5709,
+          1
+        ],
+        [
+          5934,
+          1
+        ],
+        [
+          6541,
+          1
+        ]
+      ]
+    },
+    "B/202/1/8/unrelated": {
+      "n": 48,
+      "retained": 21,
+      "rescued": 4,
+      "regressed": 4,
+      "both_missed": 19,
+      "baseline_hits": 25,
+      "selected_hits": 25,
+      "baseline_miss_to_outside": 23,
+      "selected_miss_to_outside": 23,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 22,
+      "rescued_from_that_subset": 4,
+      "top_native_rivals_on_misses": [
+        [
+          16,
+          1
+        ],
+        [
+          4766,
+          1
+        ],
+        [
+          5934,
+          1
+        ],
+        [
+          6541,
+          1
+        ]
+      ]
+    },
+    "B/202/1/32/competing": {
+      "n": 48,
+      "retained": 24,
+      "rescued": 3,
+      "regressed": 2,
+      "both_missed": 19,
+      "baseline_hits": 26,
+      "selected_hits": 27,
+      "baseline_miss_to_outside": 22,
+      "selected_miss_to_outside": 21,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 20,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          16,
+          1
+        ],
+        [
+          4766,
+          1
+        ],
+        [
+          5934,
+          1
+        ],
+        [
+          6541,
+          1
+        ]
+      ]
+    },
+    "B/202/1/32/unrelated": {
+      "n": 48,
+      "retained": 26,
+      "rescued": 3,
+      "regressed": 1,
+      "both_missed": 18,
+      "baseline_hits": 27,
+      "selected_hits": 29,
+      "baseline_miss_to_outside": 21,
+      "selected_miss_to_outside": 19,
+      "selected_restricted_hit": 48,
+      "old_restricted_right_outside_won": 19,
+      "rescued_from_that_subset": 3,
+      "top_native_rivals_on_misses": [
+        [
+          16,
+          1
+        ],
+        [
+          4766,
+          1
+        ],
+        [
+          5934,
+          1
+        ],
+        [
+          6541,
+          1
+        ]
+      ]
+    },
+    "B/202/2/0/immediate": {
+      "n": 96,
+      "retained": 42,
+      "rescued": 10,
+      "regressed": 7,
+      "both_missed": 37,
+      "baseline_hits": 49,
+      "selected_hits": 52,
+      "baseline_miss_to_outside": 47,
+      "selected_miss_to_outside": 44,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 45,
+      "rescued_from_that_subset": 10,
+      "top_native_rivals_on_misses": [
+        [
+          49475,
+          4
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          13311,
+          2
+        ],
+        [
+          16115,
+          2
+        ]
+      ]
+    },
+    "B/202/2/2/competing": {
+      "n": 96,
+      "retained": 39,
+      "rescued": 13,
+      "regressed": 6,
+      "both_missed": 38,
+      "baseline_hits": 45,
+      "selected_hits": 52,
+      "baseline_miss_to_outside": 51,
+      "selected_miss_to_outside": 44,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 49,
+      "rescued_from_that_subset": 13,
+      "top_native_rivals_on_misses": [
+        [
+          49475,
+          4
+        ],
+        [
+          13311,
+          2
+        ],
+        [
+          16115,
+          2
+        ],
+        [
+          29321,
+          2
+        ]
+      ]
+    },
+    "B/202/2/2/unrelated": {
+      "n": 96,
+      "retained": 35,
+      "rescued": 10,
+      "regressed": 12,
+      "both_missed": 39,
+      "baseline_hits": 47,
+      "selected_hits": 45,
+      "baseline_miss_to_outside": 49,
+      "selected_miss_to_outside": 51,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 48,
+      "rescued_from_that_subset": 10,
+      "top_native_rivals_on_misses": [
+        [
+          49475,
+          5
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          11140,
+          2
+        ],
+        [
+          13311,
+          2
+        ]
+      ]
+    },
+    "B/202/2/8/competing": {
+      "n": 96,
+      "retained": 42,
+      "rescued": 11,
+      "regressed": 8,
+      "both_missed": 35,
+      "baseline_hits": 50,
+      "selected_hits": 53,
+      "baseline_miss_to_outside": 46,
+      "selected_miss_to_outside": 43,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 44,
+      "rescued_from_that_subset": 11,
+      "top_native_rivals_on_misses": [
+        [
+          49475,
+          4
+        ],
+        [
+          6541,
+          2
+        ],
+        [
+          13311,
+          2
+        ],
+        [
+          29321,
+          2
+        ]
+      ]
+    },
+    "B/202/2/8/unrelated": {
+      "n": 96,
+      "retained": 38,
+      "rescued": 10,
+      "regressed": 10,
+      "both_missed": 38,
+      "baseline_hits": 48,
+      "selected_hits": 48,
+      "baseline_miss_to_outside": 48,
+      "selected_miss_to_outside": 48,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 47,
+      "rescued_from_that_subset": 10,
+      "top_native_rivals_on_misses": [
+        [
+          16,
+          2
+        ],
+        [
+          11140,
+          2
+        ],
+        [
+          13311,
+          2
+        ],
+        [
+          29321,
+          2
+        ]
+      ]
+    },
+    "B/202/2/32/competing": {
+      "n": 96,
+      "retained": 41,
+      "rescued": 11,
+      "regressed": 8,
+      "both_missed": 36,
+      "baseline_hits": 49,
+      "selected_hits": 52,
+      "baseline_miss_to_outside": 47,
+      "selected_miss_to_outside": 44,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 45,
+      "rescued_from_that_subset": 11,
+      "top_native_rivals_on_misses": [
+        [
+          49475,
+          4
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          6541,
+          2
+        ],
+        [
+          13311,
+          2
+        ]
+      ]
+    },
+    "B/202/2/32/unrelated": {
+      "n": 96,
+      "retained": 44,
+      "rescued": 10,
+      "regressed": 8,
+      "both_missed": 34,
+      "baseline_hits": 52,
+      "selected_hits": 54,
+      "baseline_miss_to_outside": 44,
+      "selected_miss_to_outside": 42,
+      "selected_restricted_hit": 96,
+      "old_restricted_right_outside_won": 42,
+      "rescued_from_that_subset": 10,
+      "top_native_rivals_on_misses": [
+        [
+          49475,
+          3
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          11140,
+          2
+        ],
+        [
+          13311,
+          2
+        ]
+      ]
+    }
+  }
+}

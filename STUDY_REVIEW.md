@@ -1,5 +1,11 @@
 # Study review checkpoint
 
+## v2.3 human review
+
+**HOLD.** The one preregistered development run and the one sealed qualification are complete. Both fitted seeds and both panels failed the immediate native accuracy and joint-answer gates. Region supervision produced no replicated individual-accuracy advantage over its equal-width control. The true-reset bank effect was positive in all 56 measured cells. On the sealed crossed task, a right answer often already outranked all listed candidates but was outranked by another vocabulary token. On monitored development cases wider native expression was reachable with informed coefficients. The trained controllers missed many of those reachable answers. [Evidence and decision](research/reliable-v2-3/RESULTS.md) · [Paired controls](research/reliable-v2-3/QUALIFICATION.md)
+
+No varied-grammar or free-running extension trials were eligible. v2.4 functional-memory evaluation and v3.0 architecture validation were not opened. Further intervention requires human review and fresh data. The original checkpoints and negative evidence through v2.2 are preserved. [Preregistration](research/reliable-v2-3/PREREGISTRATION.md) · [Reproducibility](research/reliable-v2-3/REPLAY.md)
+
 ## v2.2 human review
 
 **HOLD.** The first failed requirement was 80% immediate unrestricted native recall. A trainable four-direction readout improved crossed answers over the frozen v2.1 reader on the same unseen streams. Immediate crossed hits were 56/96 and 63/96 in A and 64/96 and 59/96 in B. After 32 competing writes, the same order gave 58/96, 63/96, 65/96 and 57/96, versus 35/96, 37/96, 38/96 and 35/96 for v2.1. All pointwise paired lower 95% bounds for these delayed gains exceeded 12 percentage points. The paired comparisons retain the 24 twin groups as the unit of uncertainty in each panel. [Results](research/expression-v2-2/RESULTS.md) · [Native and reference controls](research/expression-v2-2/QUALIFICATION.md)
