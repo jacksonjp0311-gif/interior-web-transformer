@@ -1,0 +1,28 @@
+{
+  "geometry": {
+    "setup_seconds": 0.7567589999816846,
+    "shared_bytes": 4070461440,
+    "calls": 75,
+    "observed_values": 332,
+    "encode_seconds": 224.36816309997812,
+    "diagnostic_seconds": 25.697745799989207
+  },
+  "splits": {
+    "A": {
+      "repeated_feature_checks": 6325,
+      "store_lanes": 91360,
+      "unique_query_chunks": 47,
+      "unique_store_chunks": 160,
+      "observed_geometry_chunks": 160,
+      "store_encoding_seconds": 98.8760000000475
+    },
+    "B": {
+      "repeated_feature_checks": 6325,
+      "store_lanes": 91360,
+      "unique_query_chunks": 48,
+      "unique_store_chunks": 160,
+      "observed_geometry_chunks": 160,
+      "store_encoding_seconds": 97.44399999995949
+    }
+  }
+}

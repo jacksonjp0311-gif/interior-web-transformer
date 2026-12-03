@@ -2,7 +2,55 @@
 
 **James Jackson**
 
-December 2026 · Research package v2.2.0 · Technical revision for human review
+December 2026 · Research package v2.4.0 · Technical revision for human review
+
+## v2.4.0 · Write-time alignment for native recall
+
+**PARTIAL.** Frozen Qwen recovered every stored one-token answer in the fixed-position experiment after a true reset. Moving key or value positions broke recall. On two-token answers the system repeated the item instead of generating its color first. The primary score qualifies a narrow form of associative copying. The two required extensions failed. [Results and limitations](research/alignment-v2-4/RESULTS.md) · [Preregistration](research/alignment-v2-4/PREREGISTRATION.md)
+
+### Intervention
+
+The previous study found that an answer often ranked first among 32 candidates while losing to a different vocabulary token. This experiment changed the value at the moment the fact was visible. With frozen vocabulary row $w_y$ and diagonal RMS scale $D$, let $a_y=Dw_y$. The shared positive RMS denominator preserves the ranking. Encoder B uses the unit direction of $a_y$. Encoder C maximizes the minimum normalized separation from other rows under a unit norm constraint. For distinct rows the optimal radius is the distance from the origin to the convex hull of normalized differences $(a_y-a_j)/\|a_y-a_j\|_2$. A duplicate target row rules out a strict winner. Exhaustive rival scans, numerical safeguards and actual native logits check the constructed directions. [Proof and numerical limits](research/alignment-v2-4/MATH.md)
+
+The same recursive ridge update stores the scaled direction in 523,280 carried bytes. The deployed query uses only current features and numerical state. For retrieval $r=cv_y+e$, a positive $c$ and $\|e\|_2<c\gamma$ suffice to keep the target ahead. With $z=bh+\alpha r$ and positive $\alpha$, the corresponding conservative test is $\|bh+\alpha e\|_2<\alpha c\gamma$, allowing also for measured reconstruction error. It certified none of the selected system's blended wins. Direct head evaluation is therefore essential. This experiment builds on work on [output attainability](https://aclanthology.org/2022.acl-long.465/) and [recursive associative updates](https://arxiv.org/html/2610.15185v1). It makes no claim of priority.
+
+### Evidence and counterfactuals
+
+The two development-fitted scalars controlled read confidence and query attenuation. The registered rule chose the simpler gated row encoder before qualification. The local Q4 backbone, vocabulary weights, adapter and address maps stayed frozen. Two disjoint panels supplied 48 twin groups and 96 new answer tokens. Both fits reused each panel. The same groups recurred over delays, so counts below represent repeated outcomes. Each panel and seed passed independently under the registered criteria. [Selection](research/alignment-v2-4/SELECTION.md) · [Paired intervals and gate ledger](research/alignment-v2-4/QUALIFICATION.md)
+
+| Matched endpoint | Inherited v2.2 D on new streams | Selected B_gate |
+|---|---:|---:|
+| Immediate crossed unrestricted | 209/384 | 384/384 |
+| Immediate both keys correct | 48/192 | 192/192 |
+| Both keys after 32 competing writes | 43/192 | 192/192 |
+| Unrestricted across the grid | 2,211/4,032 | 4,032/4,032 |
+| Restricted to 32 across the grid | 3,844/4,032 | 4,032/4,032 |
+| Swapped or empty, unrestricted | 0/4,032 each | 0/4,032 each |
+
+Holding the inherited readout fixed while changing the stored value to B raised immediate one- and two-fact recall from 312/576 to 576/576. The supplementary paired improvement was 45.83 percentage points [37.67, 53.99]. C increased geometric clearance without adding a top-1 win. Its median gated one-fact STORE took 2.217 seconds against 0.164 for B on two paired measurements. Both direct blends also achieved perfect primary recall, but both failed ordinary-language preservation. B_gate's worst upper 95% bound on excess target NLL was 0.0057 nats on the small prompt panels. This separates the gate's observed preservation benefit from the recall gain. Intact Qwen and equal-byte replay each scored 236/432 on the matched subset. All those histories fit in the replay ring. [Transitions](research/alignment-v2-4/TRANSITIONS.md) · [Costs](research/alignment-v2-4/COSTS.md)
+
+### Boundary of the evidence
+
+Each panel and seed produced 8/16 exact answers on varied grammar and 0/16 on two-token generation. Across fits, changing wording while preserving the structural positions gave 32/32. Moving at least one selector away from the intended token gave 0/32. These templates also differ in identities and syntax. The breakdown is descriptive. In all 64 free-running two-token cases the model generated the noun twice. The first unresolved problem is locating the correct key and value under structural variation, followed by expressing an ordered sequence. Additional capacity, revision and composition studies remain blocked. The older sections below preserve the decisions and tests of their respective releases. [Raw extension predictions](research/alignment-v2-4/results/seal/extended_predictions.jsonl) · [Reproduction](research/alignment-v2-4/REPLAY.md)
+
+## v2.3.0 · Native recall and bounded output geometry
+
+**HOLD.** A numerical bank can affect Qwen’s native answer after a true reset, yet the stored answer still frequently loses to an unrelated vocabulary token. The selected read controller and the direct v2.2 checkpoint each gave 181/384 correct immediate crossed answers and 44/192 correct two-key assignments on the same new streams. The selected reader ranked the target first among 32 candidates on 382/384. Swapped and zero banks each scored 0/384 unrestricted. The original v2.2 result below describes its own held-out identities. [Study and paired error transitions](research/reliable-v2-3/RESULTS.md)
+
+| Fresh panel and seed | Immediate individual, v2.3 / direct v2.2 (of 96) | Immediate both keys, v2.3 / direct v2.2 (of 48) | After 32 competing writes, v2.3 / direct v2.2 (of 96) |
+|---|---:|---:|---:|
+| A · 201 | 36 / 36 | 8 / 6 | 36 / 35 |
+| A · 202 | 41 / 41 | 12 / 8 | 42 / 38 |
+| B · 201 | 52 / 55 | 13 / 16 | 51 / 55 |
+| B · 202 | 52 / 49 | 11 / 14 | 52 / 49 |
+
+The two seeds share each panel’s 24 contexts. All 56 paired correct-bank advantages over swapped and zero states had positive lower confidence bounds. None of the 56 paired individual-accuracy intervals favored the selected reader over v2.2 with a strictly positive lower bound. Two favored the historical reader, both for single facts after eight distractor associations at seed 201. The delayed absolute floor failed in all 48 comparisons. Relative retention passed in 45/48 and ordinary-language preservation in 4/4. All 203 unrestricted errors immediately and all 203 after 32 competing writes went to tokens outside the candidate set. The matched plain controller scored 180/384 immediately and 181/384 after those writes. [All controls, uncertainty and regressions](research/reliable-v2-3/QUALIFICATION.md)
+
+The study fixed the Qwen backbone, ridge writer, address maps, value encoder and 523,280-byte per-stream state. Development matched plain and region-supervised controllers at widths 4, 8, 16 and 32. Both inherited the same earlier supervision in v2.2 D. We required the target logit to exceed each rival by at least one unit after the actual final RMS normalization. At fixed read basis, the inequalities define second-order cones. Full-vocabulary separation and a forward pass through the native head validated witnesses inside a coefficient box, a bounded displacement and a halfspace limiting near-cancellation. Unresolved searches supply no infeasibility certificate. Sparse rival cuts from verified training cases supplied region supervision. No target IDs or privileged coefficients entered the deployed reader. [Derivation](research/reliable-v2-3/MATH.md) · [Training and selection](research/reliable-v2-3/DEVELOPMENT_RESULTS.md)
+
+At width 32, the target-aware solver reached the required margin on 32/32 monitoring queries and both questions in 16/16 assignments in each seed. On those same questions the width-32 plain controllers produced 19/32 unrestricted wins for each seed and the region-supervised controllers produced 11/32 and 18/32. This identifies a coefficient-prediction limitation on those monitored contexts. On the sealed panels the first demonstrated failure is immediate unrestricted answer selection. Its precise cause on every unseen item remains open. The grammar and multi-token extension received zero trials. Capacity, revision, compositional transfer, cross-backbone deployment and comparative benchmark utility remain unqualified. Development and qualification took 141.03 wall minutes in total, with a sampled peak of 19.615 GiB. [Geometry results](research/reliable-v2-3/GEOMETRY_RESULTS.md) · [Measured costs](research/reliable-v2-3/COSTS.md) · [Related memory and output-head research](research/reliable-v2-3/PRIOR_WORK.md) · [Reproduction](research/reliable-v2-3/REPLAY.md)
+
+## v2.2.0 · Historical native expression study
 
 **v2.2.0 · HOLD at human review.** Can the same stored binding win against the whole native vocabulary if only its readout changes? Two v2.1 ridge writers, their address and value maps, the 523,280-byte carried state and all Qwen weights remained frozen. Development compared the unchanged readout, scalar gain, a low-rank direction and background correction, and a bounded four-direction readout. The latter was selected after 384 updates per fitted arm and seed. Its training combined native objectives, a hinge on the weaker of the two crossed answers, and imitation of validated interventions on training examples. At inference it received the carried numerical memory and current query. Each answer used the full frozen vocabulary head after a true context reset. [Study results](research/expression-v2-2/RESULTS.md) · [Measured costs](research/expression-v2-2/COSTS.md)
 

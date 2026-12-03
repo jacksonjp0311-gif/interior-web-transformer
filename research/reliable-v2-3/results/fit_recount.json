@@ -1,0 +1,47 @@
+{
+  "training": {
+    "updates": 10240,
+    "by_model": {
+      "w4_plain.201": 640,
+      "w4_region.201": 640,
+      "w8_plain.201": 640,
+      "w8_region.201": 640,
+      "w16_plain.201": 640,
+      "w16_region.201": 640,
+      "w32_plain.201": 640,
+      "w32_region.201": 640,
+      "w4_plain.202": 640,
+      "w4_region.202": 640,
+      "w8_plain.202": 640,
+      "w8_region.202": 640,
+      "w16_plain.202": 640,
+      "w16_region.202": 640,
+      "w32_plain.202": 640,
+      "w32_region.202": 640
+    },
+    "training_decisions": 61440,
+    "teacher_case_uses_by_seed": {
+      "w4_region.201": 2560,
+      "w8_region.201": 2560,
+      "w16_region.201": 2560,
+      "w32_region.201": 2560,
+      "w4_region.202": 2560,
+      "w8_region.202": 2560,
+      "w16_region.202": 2560,
+      "w32_region.202": 2560
+    },
+    "worst_logged_ce_vs_log_partition_minus_logit": 0.00011591613292694092
+  },
+  "selection_status": "SELECTED",
+  "status": "reproduced",
+  "common_step": 640,
+  "selected_arm": "w4_region",
+  "development_gates_met": false,
+  "validation_cells": 96,
+  "validation_observations": 4224,
+  "language_observations": 1024,
+  "initialization_checks": 2160,
+  "opposite_arm": "w4_plain",
+  "stable_milestone": null,
+  "scope": "Recomputed CE, both hinges, donor margins, region-cut loss, complete weighted loss, selection and matched freeze. Teacher KL, regularizers and unrestricted head quantities rely on forward-time receipts."
+}

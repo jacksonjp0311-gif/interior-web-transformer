@@ -1,0 +1,102 @@
+{
+  "weights": {
+    "ce": 1.0,
+    "joint": 1.0,
+    "donor": 0.4,
+    "language": 0.5
+  },
+  "steps": 112,
+  "learning_rate": 0.03,
+  "source_digests": {
+    "201": "2878b575ef347458dce5256d71a92c36eb8ab07719c9f25a9557c8938c6b02ce",
+    "202": "a30f4890ab670d807c658cc7f8178ebc82e077e9d498fdda5ea58ea4e14693f5"
+  },
+  "parameters": {
+    "A.201": {
+      "trainable": 0,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "B_direct.201": {
+      "trainable": 0,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "B_gate.201": {
+      "trainable": 2,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "C_direct.201": {
+      "trainable": 0,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "C_gate.201": {
+      "trainable": 2,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "A.202": {
+      "trainable": 0,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "B_direct.202": {
+      "trainable": 0,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "B_gate.202": {
+      "trainable": 2,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "C_direct.202": {
+      "trainable": 0,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    },
+    "C_gate.202": {
+      "trainable": 2,
+      "frozen": 399401,
+      "bytes_per_stream": 523280
+    }
+  },
+  "monitor_groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "selection_groups": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ]
+}

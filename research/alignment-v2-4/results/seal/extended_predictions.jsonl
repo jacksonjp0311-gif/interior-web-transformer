@@ -1,0 +1,384 @@
+{"split": "A", "seed": 201, "group": 0, "assignment": 0, "task": "position", "bank": "correct", "generated": [4649], "target": [4649], "exact": true}
+{"split": "A", "seed": 201, "group": 0, "assignment": 0, "task": "position", "bank": "swapped", "generated": [88472], "target": [4649], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 0, "task": "position", "bank": "zero", "generated": [8598], "target": [4649], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 1, "task": "position", "bank": "correct", "generated": [88472], "target": [88472], "exact": true}
+{"split": "A", "seed": 201, "group": 0, "assignment": 1, "task": "position", "bank": "swapped", "generated": [4649], "target": [88472], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 1, "task": "position", "bank": "zero", "generated": [8598], "target": [88472], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 0, "task": "position", "bank": "correct", "generated": [15485], "target": [15485], "exact": true}
+{"split": "A", "seed": 201, "group": 1, "assignment": 0, "task": "position", "bank": "swapped", "generated": [62144], "target": [15485], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 0, "task": "position", "bank": "zero", "generated": [1623], "target": [15485], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 1, "task": "position", "bank": "correct", "generated": [62144], "target": [62144], "exact": true}
+{"split": "A", "seed": 201, "group": 1, "assignment": 1, "task": "position", "bank": "swapped", "generated": [15485], "target": [62144], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 1, "task": "position", "bank": "zero", "generated": [1623], "target": [62144], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 0, "task": "position", "bank": "correct", "generated": [9611], "target": [9611], "exact": true}
+{"split": "A", "seed": 201, "group": 2, "assignment": 0, "task": "position", "bank": "swapped", "generated": [69534], "target": [9611], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 0, "task": "position", "bank": "zero", "generated": [1455], "target": [9611], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 1, "task": "position", "bank": "correct", "generated": [69534], "target": [69534], "exact": true}
+{"split": "A", "seed": 201, "group": 2, "assignment": 1, "task": "position", "bank": "swapped", "generated": [9611], "target": [69534], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 1, "task": "position", "bank": "zero", "generated": [1455], "target": [69534], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 0, "task": "position", "bank": "correct", "generated": [4257], "target": [4257], "exact": true}
+{"split": "A", "seed": 201, "group": 3, "assignment": 0, "task": "position", "bank": "swapped", "generated": [26486], "target": [4257], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 0, "task": "position", "bank": "zero", "generated": [1455], "target": [4257], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 1, "task": "position", "bank": "correct", "generated": [26486], "target": [26486], "exact": true}
+{"split": "A", "seed": 201, "group": 3, "assignment": 1, "task": "position", "bank": "swapped", "generated": [4257], "target": [26486], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 1, "task": "position", "bank": "zero", "generated": [1455], "target": [26486], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 0, "task": "position", "bank": "correct", "generated": [2534], "target": [6990], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 0, "task": "position", "bank": "swapped", "generated": [2534], "target": [6990], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 0, "task": "position", "bank": "zero", "generated": [2534], "target": [6990], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 1, "task": "position", "bank": "correct", "generated": [2534], "target": [9412], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 1, "task": "position", "bank": "swapped", "generated": [2534], "target": [9412], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 1, "task": "position", "bank": "zero", "generated": [2534], "target": [9412], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 0, "task": "position", "bank": "correct", "generated": [1455], "target": [21931], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 0, "task": "position", "bank": "swapped", "generated": [1455], "target": [21931], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 0, "task": "position", "bank": "zero", "generated": [1455], "target": [21931], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 1, "task": "position", "bank": "correct", "generated": [1455], "target": [8912], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 1, "task": "position", "bank": "swapped", "generated": [1455], "target": [8912], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 1, "task": "position", "bank": "zero", "generated": [1455], "target": [8912], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 0, "task": "position", "bank": "correct", "generated": [13], "target": [52489], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 0, "task": "position", "bank": "swapped", "generated": [13], "target": [52489], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 0, "task": "position", "bank": "zero", "generated": [7932], "target": [52489], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 1, "task": "position", "bank": "correct", "generated": [13], "target": [8005], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 1, "task": "position", "bank": "swapped", "generated": [13], "target": [8005], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 1, "task": "position", "bank": "zero", "generated": [7932], "target": [8005], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 0, "task": "position", "bank": "correct", "generated": [220], "target": [50906], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 0, "task": "position", "bank": "swapped", "generated": [220], "target": [50906], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 0, "task": "position", "bank": "zero", "generated": [1324], "target": [50906], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 1, "task": "position", "bank": "correct", "generated": [220], "target": [16106], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 1, "task": "position", "bank": "swapped", "generated": [220], "target": [16106], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 1, "task": "position", "bank": "zero", "generated": [1324], "target": [16106], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 0, "task": "position", "bank": "correct", "generated": [4649], "target": [4649], "exact": true}
+{"split": "A", "seed": 202, "group": 0, "assignment": 0, "task": "position", "bank": "swapped", "generated": [88472], "target": [4649], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 0, "task": "position", "bank": "zero", "generated": [8598], "target": [4649], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 1, "task": "position", "bank": "correct", "generated": [88472], "target": [88472], "exact": true}
+{"split": "A", "seed": 202, "group": 0, "assignment": 1, "task": "position", "bank": "swapped", "generated": [4649], "target": [88472], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 1, "task": "position", "bank": "zero", "generated": [8598], "target": [88472], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 0, "task": "position", "bank": "correct", "generated": [15485], "target": [15485], "exact": true}
+{"split": "A", "seed": 202, "group": 1, "assignment": 0, "task": "position", "bank": "swapped", "generated": [62144], "target": [15485], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 0, "task": "position", "bank": "zero", "generated": [1623], "target": [15485], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 1, "task": "position", "bank": "correct", "generated": [62144], "target": [62144], "exact": true}
+{"split": "A", "seed": 202, "group": 1, "assignment": 1, "task": "position", "bank": "swapped", "generated": [15485], "target": [62144], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 1, "task": "position", "bank": "zero", "generated": [1623], "target": [62144], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 0, "task": "position", "bank": "correct", "generated": [9611], "target": [9611], "exact": true}
+{"split": "A", "seed": 202, "group": 2, "assignment": 0, "task": "position", "bank": "swapped", "generated": [69534], "target": [9611], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 0, "task": "position", "bank": "zero", "generated": [1455], "target": [9611], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 1, "task": "position", "bank": "correct", "generated": [69534], "target": [69534], "exact": true}
+{"split": "A", "seed": 202, "group": 2, "assignment": 1, "task": "position", "bank": "swapped", "generated": [9611], "target": [69534], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 1, "task": "position", "bank": "zero", "generated": [1455], "target": [69534], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 0, "task": "position", "bank": "correct", "generated": [4257], "target": [4257], "exact": true}
+{"split": "A", "seed": 202, "group": 3, "assignment": 0, "task": "position", "bank": "swapped", "generated": [26486], "target": [4257], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 0, "task": "position", "bank": "zero", "generated": [1455], "target": [4257], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 1, "task": "position", "bank": "correct", "generated": [26486], "target": [26486], "exact": true}
+{"split": "A", "seed": 202, "group": 3, "assignment": 1, "task": "position", "bank": "swapped", "generated": [4257], "target": [26486], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 1, "task": "position", "bank": "zero", "generated": [1455], "target": [26486], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 0, "task": "position", "bank": "correct", "generated": [2534], "target": [6990], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 0, "task": "position", "bank": "swapped", "generated": [2534], "target": [6990], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 0, "task": "position", "bank": "zero", "generated": [2534], "target": [6990], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 1, "task": "position", "bank": "correct", "generated": [2534], "target": [9412], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 1, "task": "position", "bank": "swapped", "generated": [2534], "target": [9412], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 1, "task": "position", "bank": "zero", "generated": [2534], "target": [9412], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 0, "task": "position", "bank": "correct", "generated": [1455], "target": [21931], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 0, "task": "position", "bank": "swapped", "generated": [1455], "target": [21931], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 0, "task": "position", "bank": "zero", "generated": [1455], "target": [21931], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 1, "task": "position", "bank": "correct", "generated": [1455], "target": [8912], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 1, "task": "position", "bank": "swapped", "generated": [1455], "target": [8912], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 1, "task": "position", "bank": "zero", "generated": [1455], "target": [8912], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 0, "task": "position", "bank": "correct", "generated": [13], "target": [52489], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 0, "task": "position", "bank": "swapped", "generated": [13], "target": [52489], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 0, "task": "position", "bank": "zero", "generated": [7932], "target": [52489], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 1, "task": "position", "bank": "correct", "generated": [13], "target": [8005], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 1, "task": "position", "bank": "swapped", "generated": [13], "target": [8005], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 1, "task": "position", "bank": "zero", "generated": [7932], "target": [8005], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 0, "task": "position", "bank": "correct", "generated": [220], "target": [50906], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 0, "task": "position", "bank": "swapped", "generated": [220], "target": [50906], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 0, "task": "position", "bank": "zero", "generated": [1324], "target": [50906], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 1, "task": "position", "bank": "correct", "generated": [220], "target": [16106], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 1, "task": "position", "bank": "swapped", "generated": [220], "target": [16106], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 1, "task": "position", "bank": "zero", "generated": [1324], "target": [16106], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 0, "task": "position", "bank": "correct", "generated": [44458], "target": [44458], "exact": true}
+{"split": "B", "seed": 201, "group": 0, "assignment": 0, "task": "position", "bank": "swapped", "generated": [20869], "target": [44458], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 0, "task": "position", "bank": "zero", "generated": [2236], "target": [44458], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 1, "task": "position", "bank": "correct", "generated": [20869], "target": [20869], "exact": true}
+{"split": "B", "seed": 201, "group": 0, "assignment": 1, "task": "position", "bank": "swapped", "generated": [44458], "target": [20869], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 1, "task": "position", "bank": "zero", "generated": [2236], "target": [20869], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 0, "task": "position", "bank": "correct", "generated": [6397], "target": [6397], "exact": true}
+{"split": "B", "seed": 201, "group": 1, "assignment": 0, "task": "position", "bank": "swapped", "generated": [25467], "target": [6397], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 0, "task": "position", "bank": "zero", "generated": [1324], "target": [6397], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 1, "task": "position", "bank": "correct", "generated": [25467], "target": [25467], "exact": true}
+{"split": "B", "seed": 201, "group": 1, "assignment": 1, "task": "position", "bank": "swapped", "generated": [6397], "target": [25467], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 1, "task": "position", "bank": "zero", "generated": [1324], "target": [25467], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 0, "task": "position", "bank": "correct", "generated": [7141], "target": [7141], "exact": true}
+{"split": "B", "seed": 201, "group": 2, "assignment": 0, "task": "position", "bank": "swapped", "generated": [244411], "target": [7141], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 0, "task": "position", "bank": "zero", "generated": [1324], "target": [7141], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 1, "task": "position", "bank": "correct", "generated": [244411], "target": [244411], "exact": true}
+{"split": "B", "seed": 201, "group": 2, "assignment": 1, "task": "position", "bank": "swapped", "generated": [7141], "target": [244411], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 1, "task": "position", "bank": "zero", "generated": [1324], "target": [244411], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 0, "task": "position", "bank": "correct", "generated": [4007], "target": [4007], "exact": true}
+{"split": "B", "seed": 201, "group": 3, "assignment": 0, "task": "position", "bank": "swapped", "generated": [28149], "target": [4007], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 0, "task": "position", "bank": "zero", "generated": [2236], "target": [4007], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 1, "task": "position", "bank": "correct", "generated": [28149], "target": [28149], "exact": true}
+{"split": "B", "seed": 201, "group": 3, "assignment": 1, "task": "position", "bank": "swapped", "generated": [4007], "target": [28149], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 1, "task": "position", "bank": "zero", "generated": [2236], "target": [28149], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 0, "task": "position", "bank": "correct", "generated": [1118], "target": [7062], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 0, "task": "position", "bank": "swapped", "generated": [1118], "target": [7062], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 0, "task": "position", "bank": "zero", "generated": [1118], "target": [7062], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 1, "task": "position", "bank": "correct", "generated": [1118], "target": [46286], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 1, "task": "position", "bank": "swapped", "generated": [1118], "target": [46286], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 1, "task": "position", "bank": "zero", "generated": [1118], "target": [46286], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 0, "task": "position", "bank": "correct", "generated": [1455], "target": [31938], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 0, "task": "position", "bank": "swapped", "generated": [1455], "target": [31938], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 0, "task": "position", "bank": "zero", "generated": [1455], "target": [31938], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 1, "task": "position", "bank": "correct", "generated": [1455], "target": [43626], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 1, "task": "position", "bank": "swapped", "generated": [1455], "target": [43626], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 1, "task": "position", "bank": "zero", "generated": [1455], "target": [43626], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 0, "task": "position", "bank": "correct", "generated": [13], "target": [55893], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 0, "task": "position", "bank": "swapped", "generated": [13], "target": [55893], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 0, "task": "position", "bank": "zero", "generated": [7932], "target": [55893], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 1, "task": "position", "bank": "correct", "generated": [13], "target": [12417], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 1, "task": "position", "bank": "swapped", "generated": [13], "target": [12417], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 1, "task": "position", "bank": "zero", "generated": [7932], "target": [12417], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 0, "task": "position", "bank": "correct", "generated": [1103], "target": [3436], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 0, "task": "position", "bank": "swapped", "generated": [1103], "target": [3436], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 0, "task": "position", "bank": "zero", "generated": [1103], "target": [3436], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 1, "task": "position", "bank": "correct", "generated": [1103], "target": [84750], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 1, "task": "position", "bank": "swapped", "generated": [1103], "target": [84750], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 1, "task": "position", "bank": "zero", "generated": [1103], "target": [84750], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 0, "task": "position", "bank": "correct", "generated": [44458], "target": [44458], "exact": true}
+{"split": "B", "seed": 202, "group": 0, "assignment": 0, "task": "position", "bank": "swapped", "generated": [20869], "target": [44458], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 0, "task": "position", "bank": "zero", "generated": [2236], "target": [44458], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 1, "task": "position", "bank": "correct", "generated": [20869], "target": [20869], "exact": true}
+{"split": "B", "seed": 202, "group": 0, "assignment": 1, "task": "position", "bank": "swapped", "generated": [44458], "target": [20869], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 1, "task": "position", "bank": "zero", "generated": [2236], "target": [20869], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 0, "task": "position", "bank": "correct", "generated": [6397], "target": [6397], "exact": true}
+{"split": "B", "seed": 202, "group": 1, "assignment": 0, "task": "position", "bank": "swapped", "generated": [25467], "target": [6397], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 0, "task": "position", "bank": "zero", "generated": [1324], "target": [6397], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 1, "task": "position", "bank": "correct", "generated": [25467], "target": [25467], "exact": true}
+{"split": "B", "seed": 202, "group": 1, "assignment": 1, "task": "position", "bank": "swapped", "generated": [6397], "target": [25467], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 1, "task": "position", "bank": "zero", "generated": [1324], "target": [25467], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 0, "task": "position", "bank": "correct", "generated": [7141], "target": [7141], "exact": true}
+{"split": "B", "seed": 202, "group": 2, "assignment": 0, "task": "position", "bank": "swapped", "generated": [244411], "target": [7141], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 0, "task": "position", "bank": "zero", "generated": [1324], "target": [7141], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 1, "task": "position", "bank": "correct", "generated": [244411], "target": [244411], "exact": true}
+{"split": "B", "seed": 202, "group": 2, "assignment": 1, "task": "position", "bank": "swapped", "generated": [7141], "target": [244411], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 1, "task": "position", "bank": "zero", "generated": [1324], "target": [244411], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 0, "task": "position", "bank": "correct", "generated": [4007], "target": [4007], "exact": true}
+{"split": "B", "seed": 202, "group": 3, "assignment": 0, "task": "position", "bank": "swapped", "generated": [28149], "target": [4007], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 0, "task": "position", "bank": "zero", "generated": [2236], "target": [4007], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 1, "task": "position", "bank": "correct", "generated": [28149], "target": [28149], "exact": true}
+{"split": "B", "seed": 202, "group": 3, "assignment": 1, "task": "position", "bank": "swapped", "generated": [4007], "target": [28149], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 1, "task": "position", "bank": "zero", "generated": [2236], "target": [28149], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 0, "task": "position", "bank": "correct", "generated": [1118], "target": [7062], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 0, "task": "position", "bank": "swapped", "generated": [1118], "target": [7062], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 0, "task": "position", "bank": "zero", "generated": [1118], "target": [7062], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 1, "task": "position", "bank": "correct", "generated": [1118], "target": [46286], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 1, "task": "position", "bank": "swapped", "generated": [1118], "target": [46286], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 1, "task": "position", "bank": "zero", "generated": [1118], "target": [46286], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 0, "task": "position", "bank": "correct", "generated": [1455], "target": [31938], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 0, "task": "position", "bank": "swapped", "generated": [1455], "target": [31938], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 0, "task": "position", "bank": "zero", "generated": [1455], "target": [31938], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 1, "task": "position", "bank": "correct", "generated": [1455], "target": [43626], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 1, "task": "position", "bank": "swapped", "generated": [1455], "target": [43626], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 1, "task": "position", "bank": "zero", "generated": [1455], "target": [43626], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 0, "task": "position", "bank": "correct", "generated": [13], "target": [55893], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 0, "task": "position", "bank": "swapped", "generated": [13], "target": [55893], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 0, "task": "position", "bank": "zero", "generated": [7932], "target": [55893], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 1, "task": "position", "bank": "correct", "generated": [13], "target": [12417], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 1, "task": "position", "bank": "swapped", "generated": [13], "target": [12417], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 1, "task": "position", "bank": "zero", "generated": [7932], "target": [12417], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 0, "task": "position", "bank": "correct", "generated": [220], "target": [3436], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 0, "task": "position", "bank": "swapped", "generated": [220], "target": [3436], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 0, "task": "position", "bank": "zero", "generated": [1103], "target": [3436], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 1, "task": "position", "bank": "correct", "generated": [220], "target": [84750], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 1, "task": "position", "bank": "swapped", "generated": [220], "target": [84750], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 1, "task": "position", "bank": "zero", "generated": [1103], "target": [84750], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [4649, 4649], "target": [65326, 4649], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [88472, 88472], "target": [65326, 4649], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [65326, 4649], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [88472, 88472], "target": [5983, 88472], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [4649, 4649], "target": [5983, 88472], "exact": false}
+{"split": "A", "seed": 201, "group": 0, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [5983, 88472], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [15485, 15485], "target": [6105, 15485], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [62144, 62144], "target": [6105, 15485], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 799], "target": [6105, 15485], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [62144, 62144], "target": [4022, 62144], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [15485, 15485], "target": [4022, 62144], "exact": false}
+{"split": "A", "seed": 201, "group": 1, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 799], "target": [4022, 62144], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [9611, 9611], "target": [2438, 9611], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [69534, 69534], "target": [2438, 9611], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [2438, 9611], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [69534, 69534], "target": [3565, 69534], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [9611, 9611], "target": [3565, 69534], "exact": false}
+{"split": "A", "seed": 201, "group": 2, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [3565, 69534], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [4257, 4257], "target": [17024, 4257], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [26486, 26486], "target": [17024, 4257], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17024, 4257], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [26486, 26486], "target": [17676, 26486], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [4257, 4257], "target": [17676, 26486], "exact": false}
+{"split": "A", "seed": 201, "group": 3, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17676, 26486], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [6990, 6990], "target": [65326, 6990], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [9412, 9412], "target": [65326, 6990], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [65326, 6990], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [9412, 9412], "target": [5983, 9412], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [6990, 6990], "target": [5983, 9412], "exact": false}
+{"split": "A", "seed": 201, "group": 4, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [5983, 9412], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [21931, 21931], "target": [6105, 21931], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [8912, 8912], "target": [6105, 21931], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [6105, 21931], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [8912, 8912], "target": [4022, 8912], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [21931, 21931], "target": [4022, 8912], "exact": false}
+{"split": "A", "seed": 201, "group": 5, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [4022, 8912], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [52489, 52489], "target": [2438, 52489], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [8005, 8005], "target": [2438, 52489], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 421], "target": [2438, 52489], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [8005, 8005], "target": [3565, 8005], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [52489, 52489], "target": [3565, 8005], "exact": false}
+{"split": "A", "seed": 201, "group": 6, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 421], "target": [3565, 8005], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [50906, 50906], "target": [17024, 50906], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [16106, 16106], "target": [17024, 50906], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17024, 50906], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [16106, 16106], "target": [17676, 16106], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [50906, 50906], "target": [17676, 16106], "exact": false}
+{"split": "A", "seed": 201, "group": 7, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17676, 16106], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [4649, 4649], "target": [65326, 4649], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [88472, 88472], "target": [65326, 4649], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [65326, 4649], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [88472, 88472], "target": [5983, 88472], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [4649, 4649], "target": [5983, 88472], "exact": false}
+{"split": "A", "seed": 202, "group": 0, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [5983, 88472], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [15485, 15485], "target": [6105, 15485], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [62144, 62144], "target": [6105, 15485], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 799], "target": [6105, 15485], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [62144, 62144], "target": [4022, 62144], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [15485, 15485], "target": [4022, 62144], "exact": false}
+{"split": "A", "seed": 202, "group": 1, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 799], "target": [4022, 62144], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [9611, 9611], "target": [2438, 9611], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [69534, 69534], "target": [2438, 9611], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [2438, 9611], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [69534, 69534], "target": [3565, 69534], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [9611, 9611], "target": [3565, 69534], "exact": false}
+{"split": "A", "seed": 202, "group": 2, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [3565, 69534], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [4257, 4257], "target": [17024, 4257], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [26486, 26486], "target": [17024, 4257], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17024, 4257], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [26486, 26486], "target": [17676, 26486], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [4257, 4257], "target": [17676, 26486], "exact": false}
+{"split": "A", "seed": 202, "group": 3, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17676, 26486], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [6990, 6990], "target": [65326, 6990], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [9412, 9412], "target": [65326, 6990], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [65326, 6990], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [9412, 9412], "target": [5983, 9412], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [6990, 6990], "target": [5983, 9412], "exact": false}
+{"split": "A", "seed": 202, "group": 4, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 440], "target": [5983, 9412], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [21931, 21931], "target": [6105, 21931], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [8912, 8912], "target": [6105, 21931], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [6105, 21931], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [8912, 8912], "target": [4022, 8912], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [21931, 21931], "target": [4022, 8912], "exact": false}
+{"split": "A", "seed": 202, "group": 5, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [4022, 8912], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [52489, 52489], "target": [2438, 52489], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [8005, 8005], "target": [2438, 52489], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 421], "target": [2438, 52489], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [8005, 8005], "target": [3565, 8005], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [52489, 52489], "target": [3565, 8005], "exact": false}
+{"split": "A", "seed": 202, "group": 6, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 421], "target": [3565, 8005], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [50906, 50906], "target": [17024, 50906], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [16106, 16106], "target": [17024, 50906], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17024, 50906], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [16106, 16106], "target": [17676, 16106], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [50906, 50906], "target": [17676, 16106], "exact": false}
+{"split": "A", "seed": 202, "group": 7, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17676, 16106], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [44458, 44458], "target": [65326, 44458], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [20869, 20869], "target": [65326, 44458], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [6105, 1455], "target": [65326, 44458], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [20869, 20869], "target": [5983, 20869], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [44458, 44458], "target": [5983, 20869], "exact": false}
+{"split": "B", "seed": 201, "group": 0, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [6105, 1455], "target": [5983, 20869], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [6397, 6397], "target": [6105, 6397], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [25467, 25467], "target": [6105, 6397], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [6105, 1455], "target": [6105, 6397], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [25467, 25467], "target": [4022, 25467], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [6397, 6397], "target": [4022, 25467], "exact": false}
+{"split": "B", "seed": 201, "group": 1, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [6105, 1455], "target": [4022, 25467], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [7141, 7141], "target": [2438, 7141], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [244411, 244411], "target": [2438, 7141], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [2438, 7141], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [244411, 244411], "target": [3565, 244411], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [7141, 7141], "target": [3565, 244411], "exact": false}
+{"split": "B", "seed": 201, "group": 2, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [3565, 244411], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [4007, 4007], "target": [17024, 4007], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [28149, 28149], "target": [17024, 4007], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17024, 4007], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [28149, 28149], "target": [17676, 28149], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [4007, 4007], "target": [17676, 28149], "exact": false}
+{"split": "B", "seed": 201, "group": 3, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17676, 28149], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [7062, 7062], "target": [65326, 7062], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [46286, 46286], "target": [65326, 7062], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [65326, 7062], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [46286, 46286], "target": [5983, 46286], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [7062, 7062], "target": [5983, 46286], "exact": false}
+{"split": "B", "seed": 201, "group": 4, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [5983, 46286], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [31938, 31938], "target": [6105, 31938], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [43626, 43626], "target": [6105, 31938], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 799], "target": [6105, 31938], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [43626, 43626], "target": [4022, 43626], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [31938, 31938], "target": [4022, 43626], "exact": false}
+{"split": "B", "seed": 201, "group": 5, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 799], "target": [4022, 43626], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [55893, 55893], "target": [2438, 55893], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [12417, 12417], "target": [2438, 55893], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [2438, 55893], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [12417, 12417], "target": [3565, 12417], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [55893, 55893], "target": [3565, 12417], "exact": false}
+{"split": "B", "seed": 201, "group": 6, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [3565, 12417], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [3436, 3436], "target": [17024, 3436], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [84750, 84750], "target": [17024, 3436], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 369], "target": [17024, 3436], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [84750, 84750], "target": [17676, 84750], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [3436, 3436], "target": [17676, 84750], "exact": false}
+{"split": "B", "seed": 201, "group": 7, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 369], "target": [17676, 84750], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [44458, 44458], "target": [65326, 44458], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [20869, 20869], "target": [65326, 44458], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [6105, 1455], "target": [65326, 44458], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [20869, 20869], "target": [5983, 20869], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [44458, 44458], "target": [5983, 20869], "exact": false}
+{"split": "B", "seed": 202, "group": 0, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [6105, 1455], "target": [5983, 20869], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [6397, 6397], "target": [6105, 6397], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [25467, 25467], "target": [6105, 6397], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [6105, 1455], "target": [6105, 6397], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [25467, 25467], "target": [4022, 25467], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [6397, 6397], "target": [4022, 25467], "exact": false}
+{"split": "B", "seed": 202, "group": 1, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [6105, 1455], "target": [4022, 25467], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [7141, 7141], "target": [2438, 7141], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [244411, 244411], "target": [2438, 7141], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [2438, 7141], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [244411, 244411], "target": [3565, 244411], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [7141, 7141], "target": [3565, 244411], "exact": false}
+{"split": "B", "seed": 202, "group": 2, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [3565, 244411], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [4007, 4007], "target": [17024, 4007], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [28149, 28149], "target": [17024, 4007], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17024, 4007], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [28149, 28149], "target": [17676, 28149], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [4007, 4007], "target": [17676, 28149], "exact": false}
+{"split": "B", "seed": 202, "group": 3, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [17676, 28149], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [7062, 7062], "target": [65326, 7062], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [46286, 46286], "target": [65326, 7062], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [65326, 7062], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [46286, 46286], "target": [5983, 46286], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [7062, 7062], "target": [5983, 46286], "exact": false}
+{"split": "B", "seed": 202, "group": 4, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [5983, 46286], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [31938, 31938], "target": [6105, 31938], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [43626, 43626], "target": [6105, 31938], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 799], "target": [6105, 31938], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [43626, 43626], "target": [4022, 43626], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [31938, 31938], "target": [4022, 43626], "exact": false}
+{"split": "B", "seed": 202, "group": 5, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 799], "target": [4022, 43626], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [55893, 55893], "target": [2438, 55893], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [12417, 12417], "target": [2438, 55893], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [2438, 55893], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [12417, 12417], "target": [3565, 12417], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [55893, 55893], "target": [3565, 12417], "exact": false}
+{"split": "B", "seed": 202, "group": 6, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [2438, 1455], "target": [3565, 12417], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 0, "task": "two_token", "bank": "correct", "generated": [3436, 3436], "target": [17024, 3436], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 0, "task": "two_token", "bank": "swapped", "generated": [84750, 84750], "target": [17024, 3436], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 0, "task": "two_token", "bank": "zero", "generated": [1455, 369], "target": [17024, 3436], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 1, "task": "two_token", "bank": "correct", "generated": [84750, 84750], "target": [17676, 84750], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 1, "task": "two_token", "bank": "swapped", "generated": [3436, 3436], "target": [17676, 84750], "exact": false}
+{"split": "B", "seed": 202, "group": 7, "assignment": 1, "task": "two_token", "bank": "zero", "generated": [1455, 369], "target": [17676, 84750], "exact": false}
