@@ -1,0 +1,106 @@
+{
+  "dev/201/shared": {
+    "seconds": 128.11000000001513,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/201/partitioned": {
+    "seconds": 74.54699999999139,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/201/v24": {
+    "seconds": 198.42199999999139,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 523280,
+    "cursor_bytes": 0
+  },
+  "dev/201/oracle_shared": {
+    "seconds": 38.578000000008615,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/201/oracle_partitioned": {
+    "seconds": 14.5,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/201/fixed_shared": {
+    "seconds": 6.796999999991385,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/201/fixed_partitioned": {
+    "seconds": 25.40600000001723,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/202/shared": {
+    "seconds": 14.265999999974156,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/202/partitioned": {
+    "seconds": 46.437999999994645,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/202/v24": {
+    "seconds": 76.18799999999464,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 523280,
+    "cursor_bytes": 0
+  },
+  "dev/202/oracle_shared": {
+    "seconds": 15.327999999979511,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/202/oracle_partitioned": {
+    "seconds": 14.328999999997905,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/202/fixed_shared": {
+    "seconds": 7.64000000001397,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev/202/fixed_partitioned": {
+    "seconds": 34.953000000008615,
+    "rows": 192,
+    "zero_prefixes": 128,
+    "state_bytes": 515964,
+    "cursor_bytes": 1
+  },
+  "dev": {
+    "distinct_query_prefixes": 446,
+    "distinct_legacy_store_chunks": 96,
+    "current_query_requests": 8208,
+    "distinct_role_calls": 1440
+  }
+}

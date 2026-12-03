@@ -1,0 +1,151 @@
+{
+  "selected_arm": "shared",
+  "ranking": {
+    "shared": [
+      true,
+      0.9375,
+      0.9583333333333334,
+      true
+    ],
+    "partitioned": [
+      true,
+      0.4375,
+      0.7890625,
+      false
+    ]
+  },
+  "ready_for_seal": true,
+  "checkpoints": {
+    "201": {
+      "file": "selector.201.pt",
+      "sha256": "99be5e0044f80540637382958341094cd44e3a35d1722da00a4916a983f47e4b"
+    },
+    "202": {
+      "file": "selector.202.pt",
+      "sha256": "b6dda7add0da70e4f36d9705b801624750eccde07e7c568cb09b41a452e2fd11"
+    }
+  },
+  "all_checkpoints": {
+    "201": {
+      "file": "selector.201.pt",
+      "sha256": "99be5e0044f80540637382958341094cd44e3a35d1722da00a4916a983f47e4b"
+    },
+    "202": {
+      "file": "selector.202.pt",
+      "sha256": "b6dda7add0da70e4f36d9705b801624750eccde07e7c568cb09b41a452e2fd11"
+    }
+  },
+  "structural": {
+    "dev/201": true,
+    "dev/202": true
+  },
+  "language": {
+    "dev/201/shared": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "dev/201/partitioned": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "dev/201/v24": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": -0.007256363984197378,
+        "ci95": [
+          -0.01460897633805871,
+          -0.001440162071958186
+        ]
+      }
+    },
+    "dev/202/shared": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "dev/202/partitioned": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "dev/202/v24": {
+      "zero": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "carried": {
+        "mean": -0.0041154702157655265,
+        "ci95": [
+          -0.009224318968881562,
+          -0.0006029304313415199
+        ]
+      }
+    }
+  },
+  "source_hashes": {
+    "201": {
+      "file": "B_gate.201.pt",
+      "sha256": "efc1599c0ad6e023547aebbfc2d8653c8a80d46ca90f20777fbfd047a543ef8c"
+    },
+    "202": {
+      "file": "B_gate.202.pt",
+      "sha256": "cfba068f9bbfea4199edb3f026578de843542eb7ab08ce0e44b5bb9b4f0b32bc"
+    }
+  },
+  "decision": "freeze_only"
+}

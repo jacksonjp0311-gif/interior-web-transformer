@@ -1,0 +1,26 @@
+{
+  "all_checkpoints": {
+    "201": {
+      "file": "selector.201.pt",
+      "sha256": "99be5e0044f80540637382958341094cd44e3a35d1722da00a4916a983f47e4b"
+    },
+    "202": {
+      "file": "selector.202.pt",
+      "sha256": "b6dda7add0da70e4f36d9705b801624750eccde07e7c568cb09b41a452e2fd11"
+    }
+  },
+  "checkpoints": {
+    "201": {
+      "file": "selector.201.pt",
+      "sha256": "99be5e0044f80540637382958341094cd44e3a35d1722da00a4916a983f47e4b"
+    },
+    "202": {
+      "file": "selector.202.pt",
+      "sha256": "b6dda7add0da70e4f36d9705b801624750eccde07e7c568cb09b41a452e2fd11"
+    }
+  },
+  "protocol_commit": "841d53b58d00e355a1c073529fc13ec1c56105f0",
+  "reset_sha256": "c2b70965a49484f6056cd5783a94ae977d759c1540a2d7c8aa25feeb5ba58962",
+  "selected_arm": "shared",
+  "selection_sha256": "e7d9b200a10f7b24def6312e39aa8402872957ebe87c12da2f1cefb259f9d458"
+}
