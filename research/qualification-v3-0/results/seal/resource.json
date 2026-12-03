@@ -1,0 +1,25 @@
+{
+  "stage": "seal",
+  "status": "worker_failed",
+  "error_type": null,
+  "exit_code": 1,
+  "wall_seconds": 373.56200000000536,
+  "aggregate_wall_seconds": 373.56200000000536,
+  "cpu_seconds": 1702.890625,
+  "peak_bytes": 19404673024,
+  "logical_cpus": 8,
+  "windows_job": {
+    "worker_tree_cpu_seconds": 1672.578125,
+    "worker_processes_created": 6,
+    "worker_processes_active": 0
+  },
+  "campaign_bytes_before_receipt": 41678,
+  "limits": {
+    "wall_seconds": 16200,
+    "aggregate_seconds": 16200,
+    "logical_cpus": 8,
+    "memory_bytes": 51539607552,
+    "campaign_bytes": 1073741824,
+    "reserve_seconds": 45
+  }
+}
