@@ -1,0 +1,89 @@
+{
+  "status": "SELECTED",
+  "ready_for_seal": true,
+  "checkpoints": {
+    "201": {
+      "file": "winner.201.pt",
+      "sha256": "9691f32dde7d73abc9169bd934bc012d03c6b788808fe4933057332c41803974"
+    },
+    "202": {
+      "file": "winner.202.pt",
+      "sha256": "769e169425331ba8ab6c5927dfc64c404e61f2ad68229f047582ef9e2ff46ff9"
+    }
+  },
+  "opposite_checkpoints": {
+    "201": {
+      "file": "opposite.201.pt",
+      "sha256": "7a98dc4b39da323767704dbd922a2501c6cf09731b6052e92be83ce124a46346"
+    },
+    "202": {
+      "file": "opposite.202.pt",
+      "sha256": "ee69c68b249f6df44241a4de088fa14e5842fd98b1b98ca596a5686e0c28aeae"
+    }
+  },
+  "source_checkpoints_sha256": {
+    "201": "644ec7de7479bfcd9b34444234f1751a1f4e2f7af3a411f7b12a9dc9cc3f0278",
+    "202": "7a6f10d5b4e63998f5a4f5c599b5c8e8811fe847c9d2cc59880d97ad6218c302"
+  },
+  "selected_arm": "w4_region",
+  "opposite_arm": "w4_plain",
+  "selected_reader": "w4_region",
+  "selected_writer": "ridge62",
+  "selected_readout": "w4_region",
+  "writer": "ridge62",
+  "readout": "w4_region",
+  "selected_width": 4,
+  "selected_distill": true,
+  "teacher_counts": {
+    "201.4": 17,
+    "201.8": 24,
+    "201.16": 28,
+    "201.32": 32,
+    "202.4": 13,
+    "202.8": 26,
+    "202.16": 28,
+    "202.32": 32
+  },
+  "seeds": [
+    201,
+    202
+  ],
+  "validation_groups": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "development_gates_met": false,
+  "common_step": 640,
+  "attempted_updates": {
+    "w4_plain.201": 640,
+    "w4_region.201": 640,
+    "w8_plain.201": 640,
+    "w8_region.201": 640,
+    "w16_plain.201": 640,
+    "w16_region.201": 640,
+    "w32_plain.201": 640,
+    "w32_region.201": 640,
+    "w4_plain.202": 640,
+    "w4_region.202": 640,
+    "w8_plain.202": 640,
+    "w8_region.202": 640,
+    "w16_plain.202": 640,
+    "w16_region.202": 640,
+    "w32_plain.202": 640,
+    "w32_region.202": 640
+  },
+  "stopping_rule": "640_step_ceiling",
+  "minimum_training_met": true,
+  "monitor_checkpoints_completed": 5,
+  "seconds": 6101.952999999994
+}

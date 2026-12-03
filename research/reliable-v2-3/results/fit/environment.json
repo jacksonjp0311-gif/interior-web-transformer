@@ -1,0 +1,30 @@
+{
+  "python": "3.12.10",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "platform": "Windows",
+  "architecture": "AMD64",
+  "stage_commit": "9d46340f236e3a7076c5dd7d6a269568d450a570",
+  "torch_threads": 8,
+  "deterministic": true,
+  "v21_checkpoints": {
+    "201": {
+      "file": "winner.201.pt",
+      "sha256": "d54ac0e7907db4ce237c3fbd7a33deca0ca554318cf565467c9139d03254ed00"
+    },
+    "202": {
+      "file": "winner.202.pt",
+      "sha256": "4c0c53dfad0f64b71fdedb28cc36ad6b2c0a16f571c1f2ec03c46ba9a25382ff"
+    }
+  },
+  "v22_checkpoints": {
+    "201": {
+      "file": "winner.201.pt",
+      "sha256": "644ec7de7479bfcd9b34444234f1751a1f4e2f7af3a411f7b12a9dc9cc3f0278"
+    },
+    "202": {
+      "file": "winner.202.pt",
+      "sha256": "7a6f10d5b4e63998f5a4f5c599b5c8e8811fe847c9d2cc59880d97ad6218c302"
+    }
+  }
+}

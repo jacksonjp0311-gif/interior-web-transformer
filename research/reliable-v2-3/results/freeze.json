@@ -1,0 +1,25 @@
+{
+  "checkpoints": {
+    "201": {
+      "file": "winner.201.pt",
+      "sha256": "9691f32dde7d73abc9169bd934bc012d03c6b788808fe4933057332c41803974"
+    },
+    "202": {
+      "file": "winner.202.pt",
+      "sha256": "769e169425331ba8ab6c5927dfc64c404e61f2ad68229f047582ef9e2ff46ff9"
+    }
+  },
+  "opposite_checkpoints": {
+    "201": {
+      "file": "opposite.201.pt",
+      "sha256": "7a98dc4b39da323767704dbd922a2501c6cf09731b6052e92be83ce124a46346"
+    },
+    "202": {
+      "file": "opposite.202.pt",
+      "sha256": "ee69c68b249f6df44241a4de088fa14e5842fd98b1b98ca596a5686e0c28aeae"
+    }
+  },
+  "protocol_commit": "9d46340f236e3a7076c5dd7d6a269568d450a570",
+  "reset_sha256": "259e7ca1dc96ea3524efddb8d888da9cf4957b9b14409c56e144cd2277f7d367",
+  "selection_sha256": "bd5a9c4d6763d03152282e8ff8bfedadc6da200a2f8c90d9b2852fbbe041ba72"
+}
