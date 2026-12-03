@@ -1,0 +1,38 @@
+{
+  "status": "reproduced",
+  "training": {
+    "updates": 448,
+    "training_decisions": 2688,
+    "final_parameters": {
+      "B_gate.201": [
+        -0.15934710709518043,
+        0.4702765520982084
+      ],
+      "C_gate.201": [
+        -0.18293392595330446,
+        0.5417348993547693
+      ],
+      "B_gate.202": [
+        -0.047427743321741996,
+        0.23906125353820581
+      ],
+      "C_gate.202": [
+        -0.059596933966309266,
+        0.2331496484782891
+      ]
+    }
+  },
+  "development": {
+    "native_rows": 6720,
+    "rows_by_tag": {
+      "monitor-step0": 1600,
+      "monitor-step112": 1600,
+      "selection-step112": 3520
+    },
+    "language_rows": 640
+  },
+  "selected_arm": "B_gate",
+  "development_gates_met": true,
+  "common_step": 112,
+  "scope": "Replayed gate updates from recorded gradients, CE, joint and donor terms, ordinary target loss, paired cells, gate ranking and checkpoint references. KL scalars, gradients and unrestricted head quantities rely on forward and backward receipts."
+}

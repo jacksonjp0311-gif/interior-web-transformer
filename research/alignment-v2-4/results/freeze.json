@@ -1,0 +1,58 @@
+{
+  "all_checkpoints": {
+    "A.201": {
+      "file": "A.201.pt",
+      "sha256": "78d6053e2be06b17bed43f1e05a18a444a4cc1fb67025c9dfdc289a2365e34bc"
+    },
+    "A.202": {
+      "file": "A.202.pt",
+      "sha256": "0ffcbcf8a6af6a0446bdd01173e4e3e02d1f074eb454524d50479fc2d8ed653b"
+    },
+    "B_direct.201": {
+      "file": "B_direct.201.pt",
+      "sha256": "9a1b79c9d4c49736dd32a7a8a129262ca30b61dd2529fa44e390967b06471965"
+    },
+    "B_direct.202": {
+      "file": "B_direct.202.pt",
+      "sha256": "0bd27a88883f3bc7117bdf8e645a9cf98e81308360712df49808c8aeb7887edd"
+    },
+    "B_gate.201": {
+      "file": "B_gate.201.pt",
+      "sha256": "efc1599c0ad6e023547aebbfc2d8653c8a80d46ca90f20777fbfd047a543ef8c"
+    },
+    "B_gate.202": {
+      "file": "B_gate.202.pt",
+      "sha256": "cfba068f9bbfea4199edb3f026578de843542eb7ab08ce0e44b5bb9b4f0b32bc"
+    },
+    "C_direct.201": {
+      "file": "C_direct.201.pt",
+      "sha256": "d2d34fb1e9a46564a6e7ae10b69013ddf0e4bca3ef8a0e6b31e8f2cd4f570cb6"
+    },
+    "C_direct.202": {
+      "file": "C_direct.202.pt",
+      "sha256": "2942efb1fa0d22d98c5f55ce2a8f09e12e93e3dc36001d21ad5bf56fcef55d3c"
+    },
+    "C_gate.201": {
+      "file": "C_gate.201.pt",
+      "sha256": "ed4a2b5fe2491b30175568a15d630bed996d4ca1b81a18ec898ca8bdfe3db531"
+    },
+    "C_gate.202": {
+      "file": "C_gate.202.pt",
+      "sha256": "c102edafbd1730201605ad487d64c0175727d53bb534b19c2cdfd8fc0d45ccff"
+    }
+  },
+  "checkpoints": {
+    "201": {
+      "file": "B_gate.201.pt",
+      "sha256": "efc1599c0ad6e023547aebbfc2d8653c8a80d46ca90f20777fbfd047a543ef8c"
+    },
+    "202": {
+      "file": "B_gate.202.pt",
+      "sha256": "cfba068f9bbfea4199edb3f026578de843542eb7ab08ce0e44b5bb9b4f0b32bc"
+    }
+  },
+  "protocol_commit": "0593aa7a391bc4830c967b1071ad97f629bce3d6",
+  "reset_sha256": "259e7ca1dc96ea3524efddb8d888da9cf4957b9b14409c56e144cd2277f7d367",
+  "selected_arm": "B_gate",
+  "selection_sha256": "5ffea6d2f2061448508f2e010b32555339fbe422f790d2624815dcd93a3b03e5"
+}

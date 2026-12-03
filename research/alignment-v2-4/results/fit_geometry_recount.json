@@ -1,0 +1,109 @@
+{
+  "status": "reproduced",
+  "archive_sha256": "23d46d56f4913dc5559193d2b420e2ae230a0363da33db35e48287934ae73ebf",
+  "observations": 508,
+  "splits": {
+    "dev": {
+      "events": 192,
+      "distinct_values": 76,
+      "B_seconds": 0.018965600000228733,
+      "solver_seconds": 101.6207802000281,
+      "verify_seconds": 34.06967030002852,
+      "seconds": 135.70941610005684,
+      "B": {
+        "certified": 192,
+        "strict_native_wins": 192,
+        "tied_at_target": 0,
+        "duplicate_targets": 0,
+        "gamma_min_median_max": [
+          0.16359588595610874,
+          0.28513194677796905,
+          0.43821126548927664
+        ],
+        "margin_min_median_max": [
+          9.56842041015625,
+          22.071849822998047,
+          52.260520935058594
+        ],
+        "max_native_error": 4.83532702020284e-05
+      },
+      "C": {
+        "certified": 192,
+        "strict_native_wins": 192,
+        "tied_at_target": 0,
+        "duplicate_targets": 0,
+        "gamma_min_median_max": [
+          0.46310329040390824,
+          0.5271750246418923,
+          0.5898041918149866
+        ],
+        "margin_min_median_max": [
+          25.256256103515625,
+          35.81429481506348,
+          63.53449630737305
+        ],
+        "max_native_error": 4.328030858857801e-05,
+        "status": {
+          "verified_optimum_tolerance": 192
+        },
+        "gap_min_median_max": [
+          8.473540757947262e-10,
+          5.776768274845523e-08,
+          9.295552168919752e-05
+        ]
+      }
+    },
+    "train": {
+      "events": 316,
+      "distinct_values": 140,
+      "B_seconds": 0.05788419995224103,
+      "solver_seconds": 269.3377233999199,
+      "verify_seconds": 83.93356470012804,
+      "seconds": 353.3291723000002,
+      "B": {
+        "certified": 316,
+        "strict_native_wins": 316,
+        "tied_at_target": 0,
+        "duplicate_targets": 0,
+        "gamma_min_median_max": [
+          0.15765929105671772,
+          0.28306747788658515,
+          0.456730561749734
+        ],
+        "margin_min_median_max": [
+          9.361343383789062,
+          18.765884399414062,
+          56.89488983154297
+        ],
+        "max_native_error": 4.83093376431043e-05
+      },
+      "C": {
+        "certified": 316,
+        "strict_native_wins": 316,
+        "tied_at_target": 0,
+        "duplicate_targets": 0,
+        "gamma_min_median_max": [
+          0.4764698538683527,
+          0.5262298155625249,
+          0.6006470106286711
+        ],
+        "margin_min_median_max": [
+          24.805950164794922,
+          34.836029052734375,
+          68.55307388305664
+        ],
+        "max_native_error": 4.237889805835948e-05,
+        "status": {
+          "verified_optimum_tolerance": 314,
+          "verified_lower_only": 2
+        },
+        "gap_min_median_max": [
+          8.114833249805997e-10,
+          5.771340896854049e-08,
+          0.00018307729492073044
+        ]
+      }
+    }
+  },
+  "scope": "Per-block rank, ties, strongest rival, guarded distance, active Gram and simplex checks. Recomputing the block scores and cosines from frozen head rows requires local native assets."
+}
