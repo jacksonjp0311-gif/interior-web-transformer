@@ -1,0 +1,346 @@
+{
+  "v26/A/201": {
+    "costs": {
+      "build_s": 21.212330300011672,
+      "active_s": 393.6323187999951,
+      "frozen_s": 68.67058999999426,
+      "empty_s": 304.0118694000121,
+      "total_with_stress_s": 1197.6373076000018
+    },
+    "cache": {
+      "distinct_query_prefixes": 827,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 5192,
+      "distinct_role_calls": 375
+    }
+  },
+  "v30/A/201": {
+    "costs": {
+      "build_s": 20.69361509999726,
+      "active_s": 153.9853310000035,
+      "frozen_s": 35.96779520000564,
+      "empty_s": 28.682566700008465,
+      "total_with_stress_s": 330.3951387999987
+    },
+    "cache": {
+      "distinct_query_prefixes": 964,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 10384,
+      "distinct_role_calls": 375
+    }
+  },
+  "v32/A/201": {
+    "costs": {
+      "build_s": 11.92504580001696,
+      "active_s": 118.03986719998647,
+      "controls_s": 28.610272499994608,
+      "total_with_stress_s": 212.16802870001993
+    },
+    "cache": {
+      "distinct_query_prefixes": 968,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 14034,
+      "distinct_role_calls": 375
+    }
+  },
+  "raw/A/201": {
+    "costs": {
+      "build_s": 12.818125599995255,
+      "active_s": 135.40193330001784,
+      "controls_s": 28.96372089997749,
+      "total_with_stress_s": 234.41855420000502
+    },
+    "cache": {
+      "distinct_query_prefixes": 970,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 17684,
+      "distinct_role_calls": 375
+    }
+  },
+  "shuffle/A/201": {
+    "costs": {
+      "build_s": 12.146546200005105,
+      "active_s": 260.0441368999891,
+      "controls_s": 29.038272000005236,
+      "total_with_stress_s": 410.2554538999975
+    },
+    "cache": {
+      "distinct_query_prefixes": 1130,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 21334,
+      "distinct_role_calls": 375
+    }
+  },
+  "candidate/A/201": {
+    "costs": {
+      "build_s": 12.69559630000731,
+      "active_s": 190.5430064999964,
+      "controls_s": 25.29701560002286,
+      "total_with_stress_s": 295.8012094000005
+    },
+    "cache": {
+      "distinct_query_prefixes": 1171,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 24984,
+      "distinct_role_calls": 375
+    }
+  },
+  "v26/A/202": {
+    "costs": {
+      "build_s": 21.03588939999463,
+      "active_s": 105.93614309999975,
+      "frozen_s": 43.147770799987484,
+      "empty_s": 26.249255400005495,
+      "total_with_stress_s": 217.5889166999841
+    },
+    "cache": {
+      "distinct_query_prefixes": 1185,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 30198,
+      "distinct_role_calls": 750
+    }
+  },
+  "v30/A/202": {
+    "costs": {
+      "build_s": 20.615857200027676,
+      "active_s": 103.66147709998768,
+      "frozen_s": 31.569126199989114,
+      "empty_s": 26.391551000007894,
+      "total_with_stress_s": 232.64055189999635
+    },
+    "cache": {
+      "distinct_query_prefixes": 1201,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 35412,
+      "distinct_role_calls": 750
+    }
+  },
+  "v32/A/202": {
+    "costs": {
+      "build_s": 12.108257699990645,
+      "active_s": 118.72588720000931,
+      "controls_s": 27.707484399987152,
+      "total_with_stress_s": 192.62037619997864
+    },
+    "cache": {
+      "distinct_query_prefixes": 1201,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 39062,
+      "distinct_role_calls": 750
+    }
+  },
+  "raw/A/202": {
+    "costs": {
+      "build_s": 13.324185500008753,
+      "active_s": 126.28187039998011,
+      "controls_s": 24.05048030000762,
+      "total_with_stress_s": 201.67239729998983
+    },
+    "cache": {
+      "distinct_query_prefixes": 1201,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 42712,
+      "distinct_role_calls": 750
+    }
+  },
+  "shuffle/A/202": {
+    "costs": {
+      "build_s": 12.02217229999951,
+      "active_s": 171.76960589998635,
+      "controls_s": 25.061347600014415,
+      "total_with_stress_s": 286.47520720001194
+    },
+    "cache": {
+      "distinct_query_prefixes": 1235,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 46362,
+      "distinct_role_calls": 750
+    }
+  },
+  "candidate/A/202": {
+    "costs": {
+      "build_s": 12.14124530000845,
+      "active_s": 163.47599619999528,
+      "controls_s": 30.17841339998995,
+      "total_with_stress_s": 267.96412439999403
+    },
+    "cache": {
+      "distinct_query_prefixes": 1251,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 50012,
+      "distinct_role_calls": 750
+    }
+  },
+  "v26/B/201": {
+    "costs": {
+      "build_s": 21.868852699990384,
+      "active_s": 404.75891020000563,
+      "frozen_s": 78.08274109999184,
+      "empty_s": 301.1052023000084,
+      "total_with_stress_s": 1199.4133662999957
+    },
+    "cache": {
+      "distinct_query_prefixes": 844,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 5214,
+      "distinct_role_calls": 375
+    }
+  },
+  "v30/B/201": {
+    "costs": {
+      "build_s": 19.11141330000828,
+      "active_s": 135.33326649997616,
+      "frozen_s": 31.21553380001569,
+      "empty_s": 25.392608699999982,
+      "total_with_stress_s": 289.69757990000653
+    },
+    "cache": {
+      "distinct_query_prefixes": 951,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 10428,
+      "distinct_role_calls": 375
+    }
+  },
+  "v32/B/201": {
+    "costs": {
+      "build_s": 11.188786599988816,
+      "active_s": 118.39173320002737,
+      "controls_s": 26.122022599971388,
+      "total_with_stress_s": 201.69522930000676
+    },
+    "cache": {
+      "distinct_query_prefixes": 954,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 14078,
+      "distinct_role_calls": 375
+    }
+  },
+  "raw/B/201": {
+    "costs": {
+      "build_s": 11.413192300009541,
+      "active_s": 131.97292880000896,
+      "controls_s": 25.026128400000744,
+      "total_with_stress_s": 206.502891000011
+    },
+    "cache": {
+      "distinct_query_prefixes": 954,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 17728,
+      "distinct_role_calls": 375
+    }
+  },
+  "shuffle/B/201": {
+    "costs": {
+      "build_s": 11.34372770000482,
+      "active_s": 239.72760280000512,
+      "controls_s": 26.749993899982655,
+      "total_with_stress_s": 380.90111340000294
+    },
+    "cache": {
+      "distinct_query_prefixes": 1123,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 21378,
+      "distinct_role_calls": 375
+    }
+  },
+  "candidate/B/201": {
+    "costs": {
+      "build_s": 11.465914400003385,
+      "active_s": 178.3041897000221,
+      "controls_s": 26.569499399978667,
+      "total_with_stress_s": 280.69785280001815
+    },
+    "cache": {
+      "distinct_query_prefixes": 1171,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 25028,
+      "distinct_role_calls": 375
+    }
+  },
+  "v26/B/202": {
+    "costs": {
+      "build_s": 18.732044399977894,
+      "active_s": 67.74856589999399,
+      "frozen_s": 51.76043840000057,
+      "empty_s": 26.040696400013985,
+      "total_with_stress_s": 213.46297170000616
+    },
+    "cache": {
+      "distinct_query_prefixes": 1188,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 30194,
+      "distinct_role_calls": 750
+    }
+  },
+  "v30/B/202": {
+    "costs": {
+      "build_s": 18.911760899994988,
+      "active_s": 92.75770320001175,
+      "frozen_s": 29.884106399986194,
+      "empty_s": 25.523238699999638,
+      "total_with_stress_s": 231.28932909999276
+    },
+    "cache": {
+      "distinct_query_prefixes": 1214,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 35360,
+      "distinct_role_calls": 750
+    }
+  },
+  "v32/B/202": {
+    "costs": {
+      "build_s": 14.406718400015961,
+      "active_s": 113.16798999998719,
+      "controls_s": 24.929189899994526,
+      "total_with_stress_s": 185.43296730000293
+    },
+    "cache": {
+      "distinct_query_prefixes": 1214,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 39010,
+      "distinct_role_calls": 750
+    }
+  },
+  "raw/B/202": {
+    "costs": {
+      "build_s": 10.536544700007653,
+      "active_s": 128.66654179999023,
+      "controls_s": 25.361917900008848,
+      "total_with_stress_s": 203.0014755000011
+    },
+    "cache": {
+      "distinct_query_prefixes": 1214,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 42660,
+      "distinct_role_calls": 750
+    }
+  },
+  "shuffle/B/202": {
+    "costs": {
+      "build_s": 11.000259299995378,
+      "active_s": 165.7942161000101,
+      "controls_s": 23.406738099991344,
+      "total_with_stress_s": 279.779936499981
+    },
+    "cache": {
+      "distinct_query_prefixes": 1251,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 46310,
+      "distinct_role_calls": 750
+    }
+  },
+  "candidate/B/202": {
+    "costs": {
+      "build_s": 10.834486900013871,
+      "active_s": 151.8714098999917,
+      "controls_s": 24.79028180000023,
+      "total_with_stress_s": 250.93117769999662
+    },
+    "cache": {
+      "distinct_query_prefixes": 1272,
+      "distinct_legacy_store_chunks": 0,
+      "current_query_requests": 49960,
+      "distinct_role_calls": 750
+    }
+  }
+}

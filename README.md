@@ -1,5 +1,39 @@
 # Interior Web Transformer
 
+**James Paul Jackson · v3.3.0 · HOLD at human review**
+
+Can a frozen transformer revise numerical knowledge after its text context resets and still preserve ordinary language? This repository publishes the code, preregistrations and raw evidence from that investigation.
+
+## What changed in v3.3
+
+We fitted a small linear map to successful intact Qwen representations. Its selected read direction improved held-out representation error. It also lost 880 exact answers against the raw direction at the same intervention magnitude.
+
+| Fresh marked records | Matched raw | Aligned tangent | Shuffled tangent |
+|---|---:|---:|---:|
+| Exact sequences /1,632 | 1,630 | 750 | 140 |
+| Ordered sequences /328 | 317 | 161 | 15 |
+| Forced excess loss, range of means in nats | 1.563–4.210 | 0.894–3.101 | 0.307–1.560 |
+
+**The first measured failure was native expression.** On all 882 first errors, the active bank ranked the right token first and the matched raw direction produced it. All six readers preserved automatic prose loss and failed the 0.25-nat forced gate. The primary observations repeat 24 independent synthetic contexts. Broader and second-backbone tests remain blocked.
+
+[White paper](WHITEPAPER.md) · [Results](research/alignment-v3-3/RESULTS.md) · [Decision ledger](research/alignment-v3-3/QUALIFICATION.md) · [Protocol](research/alignment-v3-3/PREREGISTRATION.md) · [Mathematics](research/alignment-v3-3/MATH.md)
+
+[Data split](research/alignment-v3-3/DATA.md) · [Implementation](research/alignment-v3-3/alignment33.py) · [Raw evidence](research/alignment-v3-3/results/seal/) · [Costs and hashes](research/alignment-v3-3/COSTS.md) · [Reproduction](research/alignment-v3-3/REPLAY.md)
+
+### Verify from a full clone
+
+Python and NumPy suffice for the portable checks. Native replay requires local frozen assets.
+
+```sh
+python -B research/alignment-v3-3/replay33.py --history
+python -B research/alignment-v3-3/ledger33.py --check
+python -B research/alignment-v3-3/contrast33.py --check
+```
+
+## v3.2 historical review
+
+Use commit `4709b4d36c80fa2f12230c9d72059d335ccb1afb` in a separate checkout for the following historical Git checks.
+
 **James Paul Jackson · v3.2.0 · HOLD at human review**
 
 Interior Web Transformer studies bounded numerical memory for a frozen transformer after a genuine context reset. This release tests whether stored information can influence native generation enough for recall while limiting the cost of a misplaced read.

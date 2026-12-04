@@ -2,7 +2,48 @@
 
 **James Paul Jackson**
 
-December 2026 · Research package v3.2.0 · Technical revision
+December 2026 · Research package v3.3.0 · Technical revision
+
+## v3.3 · Representation alignment and preservation
+
+**HOLD at Stage 1.** The clearest failure occurs after the system retrieves a usable numerical value. At the same generated prefix and displacement magnitude, changing the read direction changed which token won at the frozen vocabulary head. The intervention that better matched intact-context geometry lost 880 complete answers against the raw direction. Both failed the forced-language criterion.
+
+### Which representation should a memory read recover?
+
+[Platonic Reasoning](https://arxiv.org/html/2611.41696v1) motivates asking which part of an intact representation is predictable from the available view. [The Content–Geometry Tradeoff in World Models](https://arxiv.org/html/2611.35007v1) motivates measuring how the geometry of a representation affects its use. We test a specific analogue in language generation. The assumptions and empirical results of those studies do not establish the behavior of this architecture.
+
+Let $H$ be the unit final residual before the first answer token on intact histories where Qwen freely generated the complete stored content. Let $Z$ contain the reset residual direction, numerical read direction and its regularized head-covariance transform. For $m(Z)=E[H\mid Z]$ the cross term has conditional expectation zero, giving
+
+$$
+E\|H-f(Z)\|^2=E\|H-m(Z)\|^2+E\|m(Z)-f(Z)\|^2.
+$$
+
+We fitted three global ridge coefficients on 21 successful standardized histories across 11 training contexts. On 27 successful, independently held-out histories across 12 development contexts, the linear prediction had context-averaged squared error 0.5590 on seed 201 and 0.5589 on 202. Shuffling training references between contexts gave 0.5655 and 0.5653. Reset alone gave 0.7045. A separate literal format produced 13 eligible development examples. All 27 standardized joint feature vectors were distinct. The resulting zero empirical within-cell error is automatic. The population information limit remains unidentified.
+
+The selected policy projected the linear prediction onto the tangent plane at the reset direction. It moved the unit head input about 0.006 closer in squared distance to the standardized intact reference than a raw-direction intervention at equal norm. Shuffled tangent was statistically indistinguishable on that metric. Yet on all 48 development queries per seed, tangent gave 45 exact answers, shuffled tangent gave four and three, and raw gave 48 each. The alternative direct difference gave zero on both seeds. The [selection receipt](research/alignment-v3-3/results/seal/selection.json) precedes fresh scoring. No held-out answers or intact vectors enter the native generator.
+
+### What survives the reset?
+
+We held the transformer, bank, writer, addresses, transaction logic and structural stopping rule fixed across the new direction comparisons. After two different histories the disabled query reproduced all fresh logits exactly. Every generated token came from the unrestricted frozen head. We tested 24 independent marked contexts in two panels, with two seeds on the same contexts, reciprocal histories, revisions and competing writes. New identities required a wider lexical filter. The observations below repeat contexts and cannot be treated as independent binomial samples.
+
+| Reader | Exact /1,632 | Latest /672 | Unchanged /960 | Mean forced excess across strata, nats |
+|---|---:|---:|---:|---:|
+| Historical B_gate on shared stack | 1,632 | 672 | 960 | 66.113–76.455 |
+| v3.0 | 1,030 | 374 | 656 | 0.819–3.016 |
+| v3.2 contrast | 1,560 | 629 | 931 | 3.325–5.183 |
+| Matched raw | 1,630 | 670 | 960 | 1.563–4.210 |
+| Shuffled tangent | 140 | 29 | 111 | 0.307–1.560 |
+| Selected tangent | 750 | 266 | 484 | 0.894–3.101 |
+
+Across the four panel–seed strata the paired tangent-minus-raw exact differences ranged from −57.4 to −50.5 percentage points. Every 95% context-bootstrap interval excluded zero. All 882 first mistakes occurred on active reads with the correct raw bank argmax. At those very positions the matched raw direction produced the correct native token in every case. Two of its sequences failed later. This [paired comparison](research/alignment-v3-3/results/contrasts.json) identifies a direction-dependent expression failure on the tested paths. A separate full-occupancy singleton test also found one incorrect raw bank argmax. Storage cannot be assumed perfect.
+
+The structural stop preserved all 328 ordered lengths, with 161 exact sequences. At 61 slots all 200 ordered lengths were right and 101 entire answers were correct. The cap at four tokens limits evidence about longer answers. Tangent recovered 90 of 192 sequences after 32 competing writes. The swapped, empty and reset controls produced zero primary hits. Missing and deleted targets stayed inactive.
+
+### Why qualification stopped
+
+The normal route left all tested prose losses unchanged. Forced exposure transplanted the actual recall displacement, bypassing relevance without rescaling the vector. Tangent reduced mean loss against raw by 0.668–1.115 nats, while its upper 95% limits remained 1.480–5.129 nats against a ceiling of 0.25. No reader passed. The empirical test is distinct from the pointwise mixture bound below. Neither reference prediction nor native recall alone demonstrated a joint gain. Broader language and second-backbone qualification remain blocked pending human review.
+
+[Methods](research/alignment-v3-3/MATH.md) · [Results and uncertainty](research/alignment-v3-3/RESULTS.md) · [Qualification ledger](research/alignment-v3-3/QUALIFICATION.md) · [Resources](research/alignment-v3-3/COSTS.md) · [Independent replay](research/alignment-v3-3/REPLAY.md)
 
 ## v3.2 · Bounded memory influence
 

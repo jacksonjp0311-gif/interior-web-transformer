@@ -1,0 +1,211 @@
+{
+  "manifests": {
+    "mutable-v2-6": {
+      "evidence": 20,
+      "panels": 4,
+      "evidence_sha256": "fbc2d47480b24509525cbab13db62603f55d1660884ca8d1e767f6d1ca65cce6",
+      "panels_sha256": "ecf562dfaec1ac9072ba17f01980c504fb2795f4a338eed020e90134d9fa206c"
+    },
+    "readout-v3-1": {
+      "evidence": 27,
+      "panels": 2,
+      "evidence_sha256": "81ba0f4eeace7f5e38995166cbef031f646ec992f5e75bb519b10b0dd9c28c37",
+      "panels_sha256": "73827efb22b7a80b0ab0f1e9acc09595dbabdda5e8eceda41ca974de09f0f396"
+    },
+    "influence-v3-2": {
+      "evidence": 39,
+      "panels": 2,
+      "evidence_sha256": "8c360f5c0ca04b2faa2b5c2792514c15d52ca33956ba492eea0a5a7eaac349d2",
+      "panels_sha256": "d573f4b40e55ace85d1155760d85864c2378e609ab5942246b22006c71cd2f1e"
+    }
+  },
+  "v26": {
+    "singleton": {
+      "n": 1328,
+      "hits": 1308,
+      "swapped": 0,
+      "disabled": 0,
+      "raw": 1308,
+      "right_length": 1308,
+      "missing": 0,
+      "inactive": 0
+    },
+    "primary": {
+      "n": 1632,
+      "hits": 1629,
+      "latest": 670,
+      "unchanged": 959,
+      "swapped": 0,
+      "disabled": 0,
+      "raw": 1629,
+      "right_length": 1629,
+      "missing": 192,
+      "inactive": 192
+    },
+    "decision": "HOLD",
+    "gates": {
+      "predictions": 3152,
+      "roles": 1500,
+      "language": 256,
+      "unique_disabled": 218,
+      "primary": true,
+      "capacity": true,
+      "forced": false
+    }
+  },
+  "v31_replay": {
+    "queries": 1824,
+    "positive": 1632,
+    "correct": 1629,
+    "disagreements": []
+  },
+  "v32": {
+    "status": {
+      "stage1": false,
+      "stage2": "blocked",
+      "stage3": "blocked",
+      "release": "HOLD"
+    },
+    "selected": "contrast",
+    "arms": {
+      "v26": {
+        "singleton": {
+          "n": 1376,
+          "hits": 1351,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 1355,
+          "right_length": 1370,
+          "missing": 0,
+          "inactive": 0,
+          "reset": 0
+        },
+        "primary": {
+          "n": 1632,
+          "hits": 1632,
+          "latest": 672,
+          "unchanged": 960,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 1632,
+          "right_length": 1632,
+          "missing": 192,
+          "inactive": 192,
+          "reset": 0
+        },
+        "ordered": {
+          "n": 328,
+          "hits": 307,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 309,
+          "right_length": 320,
+          "missing": 0,
+          "inactive": 0,
+          "reset": 0
+        },
+        "passed": false,
+        "automatic_routes": 0,
+        "forced_injections": 128,
+        "forced_upper95": {
+          "A/201": 81.57440415583591,
+          "A/202": 74.20949496111244,
+          "B/201": 83.60544503593654,
+          "B/202": 74.33188791568968
+        }
+      },
+      "v30": {
+        "singleton": {
+          "n": 1376,
+          "hits": 490,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 1355,
+          "right_length": 1370,
+          "missing": 0,
+          "inactive": 0,
+          "reset": 0
+        },
+        "primary": {
+          "n": 1632,
+          "hits": 1050,
+          "latest": 487,
+          "unchanged": 563,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 1632,
+          "right_length": 1632,
+          "missing": 192,
+          "inactive": 192,
+          "reset": 0
+        },
+        "ordered": {
+          "n": 328,
+          "hits": 111,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 309,
+          "right_length": 320,
+          "missing": 0,
+          "inactive": 0,
+          "reset": 0
+        },
+        "passed": false,
+        "automatic_routes": 0,
+        "forced_injections": 128,
+        "forced_upper95": {
+          "A/201": 5.275832285140089,
+          "A/202": 5.206078192192401,
+          "B/201": 1.9074301964699312,
+          "B/202": 1.8429397353165475
+        }
+      },
+      "candidate": {
+        "singleton": {
+          "n": 1376,
+          "hits": 1189,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 1361,
+          "right_length": 1376,
+          "missing": 0,
+          "inactive": 0,
+          "reset": 0
+        },
+        "primary": {
+          "n": 1632,
+          "hits": 1477,
+          "latest": 619,
+          "unchanged": 858,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 1632,
+          "right_length": 1632,
+          "missing": 192,
+          "inactive": 192,
+          "reset": 0
+        },
+        "ordered": {
+          "n": 328,
+          "hits": 282,
+          "swapped": 0,
+          "disabled": 0,
+          "raw": 317,
+          "right_length": 328,
+          "missing": 0,
+          "inactive": 0,
+          "reset": 0
+        },
+        "passed": false,
+        "automatic_routes": 0,
+        "forced_injections": 128,
+        "forced_upper95": {
+          "A/201": 11.164206999516264,
+          "A/202": 10.98393167287452,
+          "B/201": 5.591098904942975,
+          "B/202": 5.605157485972806
+        }
+      }
+    }
+  }
+}

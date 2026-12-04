@@ -1,0 +1,89 @@
+{
+  "prefixes": {
+    "all": {
+      "n": 1632,
+      "both": 750,
+      "shared_correct_prefix": 3182,
+      "raw_only": 880,
+      "aligned_first_error_observable": 882,
+      "same_raw_argmax_correct": 882,
+      "raw_policy_correct_here": 882,
+      "active_here": 882,
+      "at_cap": 0,
+      "error_at_1": 236,
+      "error_at_2": 412,
+      "error_at_3": 173,
+      "error_at_4": 61,
+      "neither": 2
+    },
+    "A/201": {
+      "n": 408,
+      "both": 202,
+      "shared_correct_prefix": 828,
+      "raw_only": 206,
+      "aligned_first_error_observable": 206,
+      "same_raw_argmax_correct": 206,
+      "raw_policy_correct_here": 206,
+      "active_here": 206,
+      "at_cap": 0,
+      "error_at_1": 53,
+      "error_at_2": 93,
+      "error_at_3": 44,
+      "error_at_4": 16
+    },
+    "A/202": {
+      "n": 408,
+      "both": 191,
+      "shared_correct_prefix": 800,
+      "raw_only": 217,
+      "aligned_first_error_observable": 217,
+      "same_raw_argmax_correct": 217,
+      "raw_policy_correct_here": 217,
+      "active_here": 217,
+      "at_cap": 0,
+      "error_at_1": 64,
+      "error_at_2": 98,
+      "error_at_3": 38,
+      "error_at_4": 17
+    },
+    "B/201": {
+      "n": 408,
+      "both": 184,
+      "shared_correct_prefix": 772,
+      "raw_only": 223,
+      "aligned_first_error_observable": 224,
+      "same_raw_argmax_correct": 224,
+      "raw_policy_correct_here": 224,
+      "active_here": 224,
+      "at_cap": 0,
+      "error_at_2": 102,
+      "neither": 1,
+      "error_at_1": 64,
+      "error_at_3": 44,
+      "error_at_4": 14
+    },
+    "B/202": {
+      "n": 408,
+      "both": 173,
+      "shared_correct_prefix": 782,
+      "raw_only": 234,
+      "aligned_first_error_observable": 235,
+      "same_raw_argmax_correct": 235,
+      "raw_policy_correct_here": 235,
+      "active_here": 235,
+      "at_cap": 0,
+      "error_at_2": 119,
+      "neither": 1,
+      "error_at_1": 55,
+      "error_at_3": 47,
+      "error_at_4": 14
+    }
+  },
+  "joint_improvement": {
+    "v26": false,
+    "v30": false,
+    "v32": false,
+    "raw": false,
+    "shuffle": false
+  }
+}

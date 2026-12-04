@@ -1,0 +1,49 @@
+{
+  "paths": {
+    "current_chunk_features": {
+      "calls": 235,
+      "lanes": 2970,
+      "token_positions": 25339,
+      "seconds": 4466.762000000104
+    },
+    "native_context": {
+      "calls": 128,
+      "lanes": 674,
+      "token_positions": 22046,
+      "seconds": 2615.012999999977
+    },
+    "native_head": {
+      "calls": 11426,
+      "lanes": 317164,
+      "token_positions": 317164,
+      "seconds": 3272.940999999206
+    },
+    "reset_disabled_query": {
+      "calls": 2,
+      "lanes": 2,
+      "token_positions": 10,
+      "seconds": 14.60999999998603
+    },
+    "reset_reference_native_full": {
+      "calls": 1,
+      "lanes": 1,
+      "token_positions": 5,
+      "seconds": 9.469000000011874
+    }
+  },
+  "provenance": {
+    "model_sha256": "671e47e0ec53c665d048b98c3ecbfd5236b5ca9c3e02ed19fc8f81f7b85140c7",
+    "adapter_sha256": "c63c3d5aa72f6f6dc964585b8876d6024cab8b4c44eb1cb045f8b40477378cc9",
+    "library_sha256": "645538131f61107314a1fb38ee43b392ce76a16d1a6811f065b693c9552d8e18",
+    "loader_sha256": {
+      "surgery.py": "f7d106faf108452bfa85f99dea708baab9391e1154efb8c633b5a067eb0fb608",
+      "qwen_gguf.py": "1b0abdfb2ea6dac48cdc2e029bf51fef648da41d7c3e0e62b1b0670c8832fc59",
+      "gguf_weights.py": "2b2738bbf87f8fb646bea0cde1f764b086f4cc9e6000f3ace91710d78387239f"
+    }
+  },
+  "historical_state_bytes": 524288,
+  "frozen_head_bytes": 2034237440,
+  "head_cache_load_seconds": 1.0150000000139698,
+  "max_lanes_per_batch": 32,
+  "frozen_parameters_requiring_grad": 0
+}

@@ -1,5 +1,9 @@
 # Study review checkpoint
 
+## v3.3.0 · HOLD at Stage 1
+
+The locked tangent reader produced 750/1,632 exact answers against 1,630/1,632 for the equal-magnitude raw control. All 882 first errors occurred after a correct numerical read. Ordered stopping held on 328/328 cases. Every arm failed forced preservation. Broader qualification and second-backbone testing are blocked. No merge or further campaign before human review. [Results](research/alignment-v3-3/RESULTS.md) · [Qualification](research/alignment-v3-3/QUALIFICATION.md) · [Replay](research/alignment-v3-3/REPLAY.md)
+
 ## v3.2.0 · HOLD at Stage 1
 
 Structural termination reached the correct length on all fresh capacity trials. Contrast missed 155 primary sequences, failed per-task and load requirements, and exceeded the genuine forced 0.25-nat limit in every stratum. The mathematical exclusion applies to the original additive ray under the stronger all-token requirement. Broader and second-backbone testing remained blocked. Human review precedes further evaluation or merge. [Results](research/influence-v3-2/RESULTS.md) · [Ledger](research/influence-v3-2/QUALIFICATION.md) · [Replay](research/influence-v3-2/REPLAY.md)

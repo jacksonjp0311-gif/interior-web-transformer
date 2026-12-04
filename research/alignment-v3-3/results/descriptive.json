@@ -1,0 +1,2388 @@
+{
+  "arms": {
+    "v26": {
+      "primary": {
+        "n": 1632,
+        "hits": 1632,
+        "first": 1632,
+        "raw_first": 1632,
+        "initial_active": 1632,
+        "signed_end": 1632,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 1207,
+        "base_nll": 14.563699479196586,
+        "native_nll": 2.7582750739967864e-05
+      },
+      "latest": {
+        "n": 672,
+        "hits": 672,
+        "first": 672,
+        "raw_first": 672,
+        "initial_active": 672,
+        "signed_end": 672,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 247,
+        "base_nll": 14.570512902169,
+        "native_nll": 4.6575610808320346e-05
+      },
+      "unchanged": {
+        "n": 960,
+        "hits": 960,
+        "first": 960,
+        "raw_first": 960,
+        "initial_active": 960,
+        "signed_end": 960,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 960,
+        "base_nll": 14.558930083115895,
+        "native_nll": 1.4287748692121128e-05
+      },
+      "swapped": 0,
+      "by_length": {
+        "1": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 315,
+          "base_nll": 14.547767578386793,
+          "native_nll": 1.5392534558119684e-05
+        },
+        "2": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 288,
+          "base_nll": 14.676775675193936,
+          "native_nll": 1.3872440908681854e-05
+        },
+        "3": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 310,
+          "base_nll": 14.659286012836532,
+          "native_nll": 1.3248674450797517e-05
+        },
+        "4": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 294,
+          "base_nll": 14.370968650369083,
+          "native_nll": 6.781735304227241e-05
+        }
+      },
+      "tasks": {
+        "absent": {
+          "n": 96,
+          "hits": 96,
+          "first": 96,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 2.883336405190562e-06
+        },
+        "delay32": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 130,
+          "base_nll": 14.558199435472488,
+          "native_nll": 0.00019059768858187276
+        },
+        "delete": {
+          "n": 96,
+          "hits": 96,
+          "first": 96,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 2.6871410148121555e-06
+        },
+        "grow": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 132,
+          "base_nll": 14.395283341407776,
+          "native_nll": 2.761011637653077e-06
+        },
+        "relations": {
+          "n": 288,
+          "hits": 288,
+          "first": 288,
+          "raw_first": 288,
+          "initial_active": 288,
+          "signed_end": 288,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 224,
+          "base_nll": 14.569819317923653,
+          "native_nll": 1.7135188901537842e-05
+        },
+        "repeat": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.6747214217544744e-06
+        },
+        "restore": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 192,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.6852758901648364e-06
+        },
+        "reverse": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 129,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.6747214217544744e-06
+        },
+        "shrink": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 112,
+          "base_nll": 14.753497540950775,
+          "native_nll": 4.571940274219107e-06
+        }
+      },
+      "loads": {
+        "1": {
+          "n": 8,
+          "hits": 8,
+          "first": 8,
+          "complete": 8,
+          "raw_first": 8,
+          "signed_disagrees": 0
+        },
+        "2": {
+          "n": 16,
+          "hits": 16,
+          "first": 16,
+          "complete": 16,
+          "raw_first": 16,
+          "signed_disagrees": 0
+        },
+        "4": {
+          "n": 32,
+          "hits": 32,
+          "first": 32,
+          "complete": 32,
+          "raw_first": 32,
+          "signed_disagrees": 0
+        },
+        "8": {
+          "n": 64,
+          "hits": 64,
+          "first": 64,
+          "complete": 64,
+          "raw_first": 64,
+          "signed_disagrees": 0
+        },
+        "16": {
+          "n": 128,
+          "hits": 128,
+          "first": 128,
+          "complete": 128,
+          "raw_first": 128,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 256,
+          "hits": 256,
+          "first": 256,
+          "complete": 256,
+          "raw_first": 256,
+          "signed_disagrees": 0
+        },
+        "48": {
+          "n": 384,
+          "hits": 382,
+          "first": 384,
+          "complete": 382,
+          "raw_first": 384,
+          "signed_disagrees": 0
+        },
+        "61": {
+          "n": 488,
+          "hits": 476,
+          "first": 486,
+          "complete": 478,
+          "raw_first": 487,
+          "signed_disagrees": 0
+        }
+      },
+      "ordered": {
+        "8": {
+          "n": 24,
+          "hits": 24,
+          "first": 24,
+          "complete": 24,
+          "raw_first": 24,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 104,
+          "hits": 104,
+          "first": 104,
+          "complete": 104,
+          "raw_first": 104,
+          "signed_disagrees": 0
+        },
+        "61": {
+          "n": 200,
+          "hits": 194,
+          "first": 200,
+          "complete": 194,
+          "raw_first": 200,
+          "signed_disagrees": 0
+        }
+      },
+      "inactive_null": 192,
+      "routed": 0,
+      "injected": 128,
+      "changed": 128,
+      "recovered": 48,
+      "unrelated": 48,
+      "active_groups": {
+        "A/201": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 300,
+          "base_nll": 14.699652847121744,
+          "native_nll": 6.965742260177458e-06
+        },
+        "A/202": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 306,
+          "base_nll": 14.699652847121744,
+          "native_nll": 7.19766515012122e-05
+        },
+        "B/201": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 302,
+          "base_nll": 14.427746111271428,
+          "native_nll": 1.2576956706363893e-05
+        },
+        "B/202": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 299,
+          "base_nll": 14.427746111271428,
+          "native_nll": 1.8811652492117913e-05
+        }
+      }
+    },
+    "v30": {
+      "primary": {
+        "n": 1632,
+        "hits": 1030,
+        "first": 1030,
+        "raw_first": 1632,
+        "initial_active": 1632,
+        "signed_end": 1632,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 1207,
+        "base_nll": 14.563699479196586,
+        "native_nll": 2.694031089091261
+      },
+      "latest": {
+        "n": 672,
+        "hits": 374,
+        "first": 374,
+        "raw_first": 672,
+        "initial_active": 672,
+        "signed_end": 672,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 247,
+        "base_nll": 14.570512902169,
+        "native_nll": 3.3122195681304825
+      },
+      "unchanged": {
+        "n": 960,
+        "hits": 656,
+        "first": 656,
+        "raw_first": 960,
+        "initial_active": 960,
+        "signed_end": 960,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 960,
+        "base_nll": 14.558930083115895,
+        "native_nll": 2.261299153763806
+      },
+      "swapped": 0,
+      "by_length": {
+        "1": {
+          "n": 408,
+          "hits": 263,
+          "first": 263,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 315,
+          "base_nll": 14.547767578386793,
+          "native_nll": 2.436409939416027
+        },
+        "2": {
+          "n": 408,
+          "hits": 275,
+          "first": 275,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 288,
+          "base_nll": 14.676775675193936,
+          "native_nll": 2.747270970043781
+        },
+        "3": {
+          "n": 408,
+          "hits": 272,
+          "first": 272,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 310,
+          "base_nll": 14.659286012836532,
+          "native_nll": 2.3156801558547087
+        },
+        "4": {
+          "n": 408,
+          "hits": 220,
+          "first": 220,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 294,
+          "base_nll": 14.370968650369083,
+          "native_nll": 3.276763291050527
+        }
+      },
+      "tasks": {
+        "absent": {
+          "n": 96,
+          "hits": 68,
+          "first": 68,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 2.0471351348484554
+        },
+        "delay32": {
+          "n": 192,
+          "hits": 71,
+          "first": 71,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 130,
+          "base_nll": 14.558199435472488,
+          "native_nll": 4.256086678913562
+        },
+        "delete": {
+          "n": 96,
+          "hits": 69,
+          "first": 69,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 2.0025003191246165
+        },
+        "grow": {
+          "n": 192,
+          "hits": 129,
+          "first": 129,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 132,
+          "base_nll": 14.395283341407776,
+          "native_nll": 2.48342343090917
+        },
+        "relations": {
+          "n": 288,
+          "hits": 190,
+          "first": 190,
+          "raw_first": 288,
+          "initial_active": 288,
+          "signed_end": 288,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 224,
+          "base_nll": 14.569819317923653,
+          "native_nll": 2.6234089895959993
+        },
+        "repeat": {
+          "n": 192,
+          "hits": 127,
+          "first": 127,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.5268770531887035
+        },
+        "restore": {
+          "n": 192,
+          "hits": 127,
+          "first": 127,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 192,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.5236093710445857
+        },
+        "reverse": {
+          "n": 192,
+          "hits": 127,
+          "first": 127,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 129,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.5268770531887035
+        },
+        "shrink": {
+          "n": 192,
+          "hits": 122,
+          "first": 122,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 112,
+          "base_nll": 14.753497540950775,
+          "native_nll": 2.6224594586504586
+        }
+      },
+      "loads": {
+        "1": {
+          "n": 8,
+          "hits": 2,
+          "first": 2,
+          "complete": 8,
+          "raw_first": 8,
+          "signed_disagrees": 0
+        },
+        "2": {
+          "n": 16,
+          "hits": 5,
+          "first": 5,
+          "complete": 16,
+          "raw_first": 16,
+          "signed_disagrees": 0
+        },
+        "4": {
+          "n": 32,
+          "hits": 13,
+          "first": 13,
+          "complete": 32,
+          "raw_first": 32,
+          "signed_disagrees": 0
+        },
+        "8": {
+          "n": 64,
+          "hits": 29,
+          "first": 29,
+          "complete": 64,
+          "raw_first": 64,
+          "signed_disagrees": 0
+        },
+        "16": {
+          "n": 128,
+          "hits": 62,
+          "first": 62,
+          "complete": 128,
+          "raw_first": 128,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 256,
+          "hits": 107,
+          "first": 107,
+          "complete": 256,
+          "raw_first": 256,
+          "signed_disagrees": 0
+        },
+        "48": {
+          "n": 384,
+          "hits": 118,
+          "first": 118,
+          "complete": 382,
+          "raw_first": 384,
+          "signed_disagrees": 0
+        },
+        "61": {
+          "n": 488,
+          "hits": 110,
+          "first": 110,
+          "complete": 478,
+          "raw_first": 487,
+          "signed_disagrees": 0
+        }
+      },
+      "ordered": {
+        "8": {
+          "n": 24,
+          "hits": 13,
+          "first": 13,
+          "complete": 24,
+          "raw_first": 24,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 104,
+          "hits": 50,
+          "first": 50,
+          "complete": 104,
+          "raw_first": 104,
+          "signed_disagrees": 0
+        },
+        "61": {
+          "n": 200,
+          "hits": 52,
+          "first": 54,
+          "complete": 194,
+          "raw_first": 200,
+          "signed_disagrees": 0
+        }
+      },
+      "inactive_null": 192,
+      "routed": 0,
+      "injected": 128,
+      "changed": 79,
+      "recovered": 29,
+      "unrelated": 35,
+      "active_groups": {
+        "A/201": {
+          "n": 408,
+          "hits": 214,
+          "first": 214,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 300,
+          "base_nll": 14.699652847121744,
+          "native_nll": 3.10482458018255
+        },
+        "A/202": {
+          "n": 408,
+          "hits": 234,
+          "first": 234,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 306,
+          "base_nll": 14.699652847121744,
+          "native_nll": 2.9566001453549333
+        },
+        "B/201": {
+          "n": 408,
+          "hits": 289,
+          "first": 289,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 302,
+          "base_nll": 14.427746111271428,
+          "native_nll": 2.3604064026970746
+        },
+        "B/202": {
+          "n": 408,
+          "hits": 293,
+          "first": 293,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 299,
+          "base_nll": 14.427746111271428,
+          "native_nll": 2.3542932281304862
+        }
+      }
+    },
+    "v32": {
+      "primary": {
+        "n": 1632,
+        "hits": 1560,
+        "first": 1566,
+        "raw_first": 1632,
+        "initial_active": 1632,
+        "signed_end": 1632,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 1207,
+        "base_nll": 14.563699479196586,
+        "native_nll": 0.9786938186734915
+      },
+      "latest": {
+        "n": 672,
+        "hits": 629,
+        "first": 631,
+        "raw_first": 672,
+        "initial_active": 672,
+        "signed_end": 672,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 247,
+        "base_nll": 14.570512902169,
+        "native_nll": 0.9732451749788154
+      },
+      "unchanged": {
+        "n": 960,
+        "hits": 931,
+        "first": 935,
+        "raw_first": 960,
+        "initial_active": 960,
+        "signed_end": 960,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 960,
+        "base_nll": 14.558930083115895,
+        "native_nll": 0.9825078692597647
+      },
+      "swapped": 0,
+      "by_length": {
+        "1": {
+          "n": 408,
+          "hits": 387,
+          "first": 387,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 315,
+          "base_nll": 14.547767578386793,
+          "native_nll": 0.9852142216747298
+        },
+        "2": {
+          "n": 408,
+          "hits": 406,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 288,
+          "base_nll": 14.676775675193936,
+          "native_nll": 0.9805399900777083
+        },
+        "3": {
+          "n": 408,
+          "hits": 390,
+          "first": 390,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 310,
+          "base_nll": 14.659286012836532,
+          "native_nll": 1.0541797257667662
+        },
+        "4": {
+          "n": 408,
+          "hits": 377,
+          "first": 381,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 294,
+          "base_nll": 14.370968650369083,
+          "native_nll": 0.8948413371747616
+        }
+      },
+      "tasks": {
+        "absent": {
+          "n": 96,
+          "hits": 94,
+          "first": 94,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 0.9810429823895296
+        },
+        "delay32": {
+          "n": 192,
+          "hits": 179,
+          "first": 179,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 130,
+          "base_nll": 14.558199435472488,
+          "native_nll": 0.9950610319307694
+        },
+        "delete": {
+          "n": 96,
+          "hits": 94,
+          "first": 94,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 0.9709313210720817
+        },
+        "grow": {
+          "n": 192,
+          "hits": 184,
+          "first": 186,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 132,
+          "base_nll": 14.395283341407776,
+          "native_nll": 0.9689807801817855
+        },
+        "relations": {
+          "n": 288,
+          "hits": 273,
+          "first": 277,
+          "raw_first": 288,
+          "initial_active": 288,
+          "signed_end": 288,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 224,
+          "base_nll": 14.569819317923653,
+          "native_nll": 0.972443501258062
+        },
+        "repeat": {
+          "n": 192,
+          "hits": 183,
+          "first": 183,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.558199435472488,
+          "native_nll": 0.9707461482224365
+        },
+        "restore": {
+          "n": 192,
+          "hits": 184,
+          "first": 184,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 192,
+          "base_nll": 14.558199435472488,
+          "native_nll": 0.9701638659462333
+        },
+        "reverse": {
+          "n": 192,
+          "hits": 183,
+          "first": 183,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 129,
+          "base_nll": 14.558199435472488,
+          "native_nll": 0.9707461409270763
+        },
+        "shrink": {
+          "n": 192,
+          "hits": 186,
+          "first": 186,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 112,
+          "base_nll": 14.753497540950775,
+          "native_nll": 1.008547087898478
+        }
+      },
+      "loads": {
+        "1": {
+          "n": 8,
+          "hits": 8,
+          "first": 8,
+          "complete": 8,
+          "raw_first": 8,
+          "signed_disagrees": 0
+        },
+        "2": {
+          "n": 16,
+          "hits": 16,
+          "first": 16,
+          "complete": 16,
+          "raw_first": 16,
+          "signed_disagrees": 0
+        },
+        "4": {
+          "n": 32,
+          "hits": 30,
+          "first": 30,
+          "complete": 32,
+          "raw_first": 32,
+          "signed_disagrees": 0
+        },
+        "8": {
+          "n": 64,
+          "hits": 60,
+          "first": 60,
+          "complete": 64,
+          "raw_first": 64,
+          "signed_disagrees": 0
+        },
+        "16": {
+          "n": 128,
+          "hits": 113,
+          "first": 113,
+          "complete": 128,
+          "raw_first": 128,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 256,
+          "hits": 235,
+          "first": 235,
+          "complete": 256,
+          "raw_first": 256,
+          "signed_disagrees": 0
+        },
+        "48": {
+          "n": 384,
+          "hits": 344,
+          "first": 344,
+          "complete": 384,
+          "raw_first": 384,
+          "signed_disagrees": 2
+        },
+        "61": {
+          "n": 488,
+          "hits": 438,
+          "first": 438,
+          "complete": 488,
+          "raw_first": 487,
+          "signed_disagrees": 10
+        }
+      },
+      "ordered": {
+        "8": {
+          "n": 24,
+          "hits": 24,
+          "first": 24,
+          "complete": 24,
+          "raw_first": 24,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 104,
+          "hits": 94,
+          "first": 100,
+          "complete": 104,
+          "raw_first": 104,
+          "signed_disagrees": 0
+        },
+        "61": {
+          "n": 200,
+          "hits": 180,
+          "first": 190,
+          "complete": 200,
+          "raw_first": 200,
+          "signed_disagrees": 6
+        }
+      },
+      "inactive_null": 192,
+      "routed": 0,
+      "injected": 128,
+      "changed": 98,
+      "recovered": 44,
+      "unrelated": 48,
+      "active_groups": {
+        "A/201": {
+          "n": 408,
+          "hits": 374,
+          "first": 375,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 300,
+          "base_nll": 14.699652847121744,
+          "native_nll": 0.9464511647090024
+        },
+        "A/202": {
+          "n": 408,
+          "hits": 377,
+          "first": 378,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 306,
+          "base_nll": 14.699652847121744,
+          "native_nll": 0.9520623953830377
+        },
+        "B/201": {
+          "n": 408,
+          "hits": 405,
+          "first": 407,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 302,
+          "base_nll": 14.427746111271428,
+          "native_nll": 1.00901050997131
+        },
+        "B/202": {
+          "n": 408,
+          "hits": 404,
+          "first": 406,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 299,
+          "base_nll": 14.427746111271428,
+          "native_nll": 1.0072512046306157
+        }
+      }
+    },
+    "raw": {
+      "primary": {
+        "n": 1632,
+        "hits": 1630,
+        "first": 1632,
+        "raw_first": 1632,
+        "initial_active": 1632,
+        "signed_end": 1632,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 1207,
+        "base_nll": 14.563699479196586,
+        "native_nll": 1.4885320211212862
+      },
+      "latest": {
+        "n": 672,
+        "hits": 670,
+        "first": 672,
+        "raw_first": 672,
+        "initial_active": 672,
+        "signed_end": 672,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 247,
+        "base_nll": 14.570512902169,
+        "native_nll": 1.4761389316103997
+      },
+      "unchanged": {
+        "n": 960,
+        "hits": 960,
+        "first": 960,
+        "raw_first": 960,
+        "initial_active": 960,
+        "signed_end": 960,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 960,
+        "base_nll": 14.558930083115895,
+        "native_nll": 1.497207183778907
+      },
+      "swapped": 0,
+      "by_length": {
+        "1": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 315,
+          "base_nll": 14.547767578386793,
+          "native_nll": 1.4707654825247385
+        },
+        "2": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 288,
+          "base_nll": 14.676775675193936,
+          "native_nll": 1.5598307959004944
+        },
+        "3": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 310,
+          "base_nll": 14.659286012836532,
+          "native_nll": 1.4763294547504069
+        },
+        "4": {
+          "n": 408,
+          "hits": 406,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 294,
+          "base_nll": 14.370968650369083,
+          "native_nll": 1.4472023513095051
+        }
+      },
+      "tasks": {
+        "absent": {
+          "n": 96,
+          "hits": 96,
+          "first": 96,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 1.5011667096987367
+        },
+        "delay32": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 130,
+          "base_nll": 14.558199435472488,
+          "native_nll": 1.4722014870494604
+        },
+        "delete": {
+          "n": 96,
+          "hits": 96,
+          "first": 96,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 1.4848162593940895
+        },
+        "grow": {
+          "n": 192,
+          "hits": 190,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 132,
+          "base_nll": 14.395283341407776,
+          "native_nll": 1.4581531047200162
+        },
+        "relations": {
+          "n": 288,
+          "hits": 288,
+          "first": 288,
+          "raw_first": 288,
+          "initial_active": 288,
+          "signed_end": 288,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 224,
+          "base_nll": 14.569819317923653,
+          "native_nll": 1.4786400681671996
+        },
+        "repeat": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.558199435472488,
+          "native_nll": 1.4800662344011168
+        },
+        "restore": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 192,
+          "base_nll": 14.558199435472488,
+          "native_nll": 1.4796159078056614
+        },
+        "reverse": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 129,
+          "base_nll": 14.558199435472488,
+          "native_nll": 1.4800662344011168
+        },
+        "shrink": {
+          "n": 192,
+          "hits": 192,
+          "first": 192,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 112,
+          "base_nll": 14.753497540950775,
+          "native_nll": 1.5714676243563492
+        }
+      },
+      "loads": {
+        "1": {
+          "n": 8,
+          "hits": 8,
+          "first": 8,
+          "complete": 8,
+          "raw_first": 8,
+          "signed_disagrees": 0
+        },
+        "2": {
+          "n": 16,
+          "hits": 16,
+          "first": 16,
+          "complete": 16,
+          "raw_first": 16,
+          "signed_disagrees": 0
+        },
+        "4": {
+          "n": 32,
+          "hits": 32,
+          "first": 32,
+          "complete": 32,
+          "raw_first": 32,
+          "signed_disagrees": 0
+        },
+        "8": {
+          "n": 64,
+          "hits": 64,
+          "first": 64,
+          "complete": 64,
+          "raw_first": 64,
+          "signed_disagrees": 0
+        },
+        "16": {
+          "n": 128,
+          "hits": 128,
+          "first": 128,
+          "complete": 128,
+          "raw_first": 128,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 256,
+          "hits": 255,
+          "first": 255,
+          "complete": 256,
+          "raw_first": 256,
+          "signed_disagrees": 0
+        },
+        "48": {
+          "n": 384,
+          "hits": 376,
+          "first": 376,
+          "complete": 384,
+          "raw_first": 384,
+          "signed_disagrees": 2
+        },
+        "61": {
+          "n": 488,
+          "hits": 478,
+          "first": 478,
+          "complete": 488,
+          "raw_first": 487,
+          "signed_disagrees": 10
+        }
+      },
+      "ordered": {
+        "8": {
+          "n": 24,
+          "hits": 24,
+          "first": 24,
+          "complete": 24,
+          "raw_first": 24,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 104,
+          "hits": 102,
+          "first": 102,
+          "complete": 104,
+          "raw_first": 104,
+          "signed_disagrees": 0
+        },
+        "61": {
+          "n": 200,
+          "hits": 191,
+          "first": 193,
+          "complete": 200,
+          "raw_first": 200,
+          "signed_disagrees": 6
+        }
+      },
+      "inactive_null": 192,
+      "routed": 0,
+      "injected": 128,
+      "changed": 94,
+      "recovered": 48,
+      "unrelated": 48,
+      "active_groups": {
+        "A/201": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 300,
+          "base_nll": 14.699652847121744,
+          "native_nll": 1.331234481441332
+        },
+        "A/202": {
+          "n": 408,
+          "hits": 408,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 306,
+          "base_nll": 14.699652847121744,
+          "native_nll": 1.3615964524740098
+        },
+        "B/201": {
+          "n": 408,
+          "hits": 407,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 302,
+          "base_nll": 14.427746111271428,
+          "native_nll": 1.6338547976577984
+        },
+        "B/202": {
+          "n": 408,
+          "hits": 407,
+          "first": 408,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 299,
+          "base_nll": 14.427746111271428,
+          "native_nll": 1.6274423529120052
+        }
+      }
+    },
+    "shuffle": {
+      "primary": {
+        "n": 1632,
+        "hits": 140,
+        "first": 431,
+        "raw_first": 1632,
+        "initial_active": 1632,
+        "signed_end": 1632,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 1207,
+        "base_nll": 14.563699479196586,
+        "native_nll": 5.394848547300652
+      },
+      "latest": {
+        "n": 672,
+        "hits": 29,
+        "first": 125,
+        "raw_first": 672,
+        "initial_active": 672,
+        "signed_end": 672,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 247,
+        "base_nll": 14.570512902169,
+        "native_nll": 5.476272465328553
+      },
+      "unchanged": {
+        "n": 960,
+        "hits": 111,
+        "first": 306,
+        "raw_first": 960,
+        "initial_active": 960,
+        "signed_end": 960,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 960,
+        "base_nll": 14.558930083115895,
+        "native_nll": 5.337851804681122
+      },
+      "swapped": 0,
+      "by_length": {
+        "1": {
+          "n": 408,
+          "hits": 139,
+          "first": 139,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 315,
+          "base_nll": 14.547767578386793,
+          "native_nll": 5.146879330277443
+        },
+        "2": {
+          "n": 408,
+          "hits": 1,
+          "first": 103,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 288,
+          "base_nll": 14.676775675193936,
+          "native_nll": 5.7700059400761825
+        },
+        "3": {
+          "n": 408,
+          "hits": 0,
+          "first": 54,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 310,
+          "base_nll": 14.659286012836532,
+          "native_nll": 5.532476489012148
+        },
+        "4": {
+          "n": 408,
+          "hits": 0,
+          "first": 135,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 294,
+          "base_nll": 14.370968650369083,
+          "native_nll": 5.130032429836836
+        }
+      },
+      "tasks": {
+        "absent": {
+          "n": 96,
+          "hits": 12,
+          "first": 32,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 5.354229709133506
+        },
+        "delay32": {
+          "n": 192,
+          "hits": 14,
+          "first": 49,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 130,
+          "base_nll": 14.558199435472488,
+          "native_nll": 5.325286916146676
+        },
+        "delete": {
+          "n": 96,
+          "hits": 12,
+          "first": 32,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 5.243325630202889
+        },
+        "grow": {
+          "n": 192,
+          "hits": 12,
+          "first": 52,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 132,
+          "base_nll": 14.395283341407776,
+          "native_nll": 5.282562573207542
+        },
+        "relations": {
+          "n": 288,
+          "hits": 23,
+          "first": 76,
+          "raw_first": 288,
+          "initial_active": 288,
+          "signed_end": 288,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 224,
+          "base_nll": 14.569819317923653,
+          "native_nll": 5.388627476576302
+        },
+        "repeat": {
+          "n": 192,
+          "hits": 16,
+          "first": 48,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.558199435472488,
+          "native_nll": 5.401938951263825
+        },
+        "restore": {
+          "n": 192,
+          "hits": 15,
+          "first": 46,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 192,
+          "base_nll": 14.558199435472488,
+          "native_nll": 5.4012263386199875
+        },
+        "reverse": {
+          "n": 192,
+          "hits": 16,
+          "first": 48,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 129,
+          "base_nll": 14.558199435472488,
+          "native_nll": 5.4019389832392335
+        },
+        "shrink": {
+          "n": 192,
+          "hits": 20,
+          "first": 48,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 112,
+          "base_nll": 14.753497540950775,
+          "native_nll": 5.661540005045633
+        }
+      },
+      "loads": {
+        "1": {
+          "n": 8,
+          "hits": 2,
+          "first": 2,
+          "complete": 8,
+          "raw_first": 8,
+          "signed_disagrees": 0
+        },
+        "2": {
+          "n": 16,
+          "hits": 6,
+          "first": 6,
+          "complete": 16,
+          "raw_first": 16,
+          "signed_disagrees": 0
+        },
+        "4": {
+          "n": 32,
+          "hits": 8,
+          "first": 8,
+          "complete": 32,
+          "raw_first": 32,
+          "signed_disagrees": 0
+        },
+        "8": {
+          "n": 64,
+          "hits": 17,
+          "first": 17,
+          "complete": 64,
+          "raw_first": 64,
+          "signed_disagrees": 0
+        },
+        "16": {
+          "n": 128,
+          "hits": 33,
+          "first": 33,
+          "complete": 128,
+          "raw_first": 128,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 256,
+          "hits": 48,
+          "first": 48,
+          "complete": 256,
+          "raw_first": 256,
+          "signed_disagrees": 0
+        },
+        "48": {
+          "n": 384,
+          "hits": 83,
+          "first": 83,
+          "complete": 384,
+          "raw_first": 384,
+          "signed_disagrees": 2
+        },
+        "61": {
+          "n": 488,
+          "hits": 88,
+          "first": 88,
+          "complete": 488,
+          "raw_first": 487,
+          "signed_disagrees": 10
+        }
+      },
+      "ordered": {
+        "8": {
+          "n": 24,
+          "hits": 0,
+          "first": 10,
+          "complete": 24,
+          "raw_first": 24,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 104,
+          "hits": 2,
+          "first": 12,
+          "complete": 104,
+          "raw_first": 104,
+          "signed_disagrees": 0
+        },
+        "61": {
+          "n": 200,
+          "hits": 13,
+          "first": 33,
+          "complete": 200,
+          "raw_first": 200,
+          "signed_disagrees": 6
+        }
+      },
+      "inactive_null": 192,
+      "routed": 0,
+      "injected": 128,
+      "changed": 74,
+      "recovered": 4,
+      "unrelated": 4,
+      "active_groups": {
+        "A/201": {
+          "n": 408,
+          "hits": 58,
+          "first": 135,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 300,
+          "base_nll": 14.699652847121744,
+          "native_nll": 4.960671823727441
+        },
+        "A/202": {
+          "n": 408,
+          "hits": 58,
+          "first": 135,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 306,
+          "base_nll": 14.699652847121744,
+          "native_nll": 5.161859559077842
+        },
+        "B/201": {
+          "n": 408,
+          "hits": 12,
+          "first": 79,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 302,
+          "base_nll": 14.427746111271428,
+          "native_nll": 5.704141646039252
+        },
+        "B/202": {
+          "n": 408,
+          "hits": 12,
+          "first": 82,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 299,
+          "base_nll": 14.427746111271428,
+          "native_nll": 5.752721160358074
+        }
+      }
+    },
+    "candidate": {
+      "primary": {
+        "n": 1632,
+        "hits": 750,
+        "first": 1396,
+        "raw_first": 1632,
+        "initial_active": 1632,
+        "signed_end": 1632,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 1207,
+        "base_nll": 14.563699479196586,
+        "native_nll": 2.6980050808485303
+      },
+      "latest": {
+        "n": 672,
+        "hits": 266,
+        "first": 558,
+        "raw_first": 672,
+        "initial_active": 672,
+        "signed_end": 672,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 247,
+        "base_nll": 14.570512902169,
+        "native_nll": 2.7362734452666095
+      },
+      "unchanged": {
+        "n": 960,
+        "hits": 484,
+        "first": 838,
+        "raw_first": 960,
+        "initial_active": 960,
+        "signed_end": 960,
+        "disabled": 0,
+        "reset": 0,
+        "accumulated": 960,
+        "base_nll": 14.558930083115895,
+        "native_nll": 2.6712172257558753
+      },
+      "swapped": 0,
+      "by_length": {
+        "1": {
+          "n": 408,
+          "hits": 387,
+          "first": 387,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 315,
+          "base_nll": 14.547767578386793,
+          "native_nll": 2.5574839281319988
+        },
+        "2": {
+          "n": 408,
+          "hits": 193,
+          "first": 377,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 288,
+          "base_nll": 14.676775675193936,
+          "native_nll": 2.8887755859862354
+        },
+        "3": {
+          "n": 408,
+          "hits": 94,
+          "first": 286,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 310,
+          "base_nll": 14.659286012836532,
+          "native_nll": 2.747036763083409
+        },
+        "4": {
+          "n": 408,
+          "hits": 76,
+          "first": 346,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 294,
+          "base_nll": 14.370968650369083,
+          "native_nll": 2.598724046192479
+        }
+      },
+      "tasks": {
+        "absent": {
+          "n": 96,
+          "hits": 49,
+          "first": 84,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 2.67592693787689
+        },
+        "delay32": {
+          "n": 192,
+          "hits": 90,
+          "first": 159,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 130,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.677049621085947
+        },
+        "delete": {
+          "n": 96,
+          "hits": 49,
+          "first": 85,
+          "raw_first": 96,
+          "initial_active": 96,
+          "signed_end": 96,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.555137972036997,
+          "native_nll": 2.609969683146725
+        },
+        "grow": {
+          "n": 192,
+          "hits": 67,
+          "first": 160,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 132,
+          "base_nll": 14.395283341407776,
+          "native_nll": 2.6385307606542483
+        },
+        "relations": {
+          "n": 288,
+          "hits": 132,
+          "first": 250,
+          "raw_first": 288,
+          "initial_active": 288,
+          "signed_end": 288,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 224,
+          "base_nll": 14.569819317923653,
+          "native_nll": 2.690205848103182
+        },
+        "repeat": {
+          "n": 192,
+          "hits": 86,
+          "first": 164,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 96,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.6926913637823113
+        },
+        "restore": {
+          "n": 192,
+          "hits": 84,
+          "first": 164,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 192,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.6928075326917074
+        },
+        "reverse": {
+          "n": 192,
+          "hits": 86,
+          "first": 164,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 129,
+          "base_nll": 14.558199435472488,
+          "native_nll": 2.6926914407716445
+        },
+        "shrink": {
+          "n": 192,
+          "hits": 107,
+          "first": 166,
+          "raw_first": 192,
+          "initial_active": 192,
+          "signed_end": 192,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 112,
+          "base_nll": 14.753497540950775,
+          "native_nll": 2.8610153855600706
+        }
+      },
+      "loads": {
+        "1": {
+          "n": 8,
+          "hits": 8,
+          "first": 8,
+          "complete": 8,
+          "raw_first": 8,
+          "signed_disagrees": 0
+        },
+        "2": {
+          "n": 16,
+          "hits": 16,
+          "first": 16,
+          "complete": 16,
+          "raw_first": 16,
+          "signed_disagrees": 0
+        },
+        "4": {
+          "n": 32,
+          "hits": 27,
+          "first": 27,
+          "complete": 32,
+          "raw_first": 32,
+          "signed_disagrees": 0
+        },
+        "8": {
+          "n": 64,
+          "hits": 56,
+          "first": 56,
+          "complete": 64,
+          "raw_first": 64,
+          "signed_disagrees": 0
+        },
+        "16": {
+          "n": 128,
+          "hits": 111,
+          "first": 111,
+          "complete": 128,
+          "raw_first": 128,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 256,
+          "hits": 207,
+          "first": 207,
+          "complete": 256,
+          "raw_first": 256,
+          "signed_disagrees": 0
+        },
+        "48": {
+          "n": 384,
+          "hits": 309,
+          "first": 309,
+          "complete": 384,
+          "raw_first": 384,
+          "signed_disagrees": 2
+        },
+        "61": {
+          "n": 488,
+          "hits": 385,
+          "first": 385,
+          "complete": 488,
+          "raw_first": 487,
+          "signed_disagrees": 10
+        }
+      },
+      "ordered": {
+        "8": {
+          "n": 24,
+          "hits": 12,
+          "first": 22,
+          "complete": 24,
+          "raw_first": 24,
+          "signed_disagrees": 0
+        },
+        "32": {
+          "n": 104,
+          "hits": 48,
+          "first": 79,
+          "complete": 104,
+          "raw_first": 104,
+          "signed_disagrees": 0
+        },
+        "61": {
+          "n": 200,
+          "hits": 101,
+          "first": 156,
+          "complete": 200,
+          "raw_first": 200,
+          "signed_disagrees": 6
+        }
+      },
+      "inactive_null": 192,
+      "routed": 0,
+      "injected": 128,
+      "changed": 91,
+      "recovered": 21,
+      "unrelated": 26,
+      "active_groups": {
+        "A/201": {
+          "n": 408,
+          "hits": 202,
+          "first": 355,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 300,
+          "base_nll": 14.699652847121744,
+          "native_nll": 2.397977078150885
+        },
+        "A/202": {
+          "n": 408,
+          "hits": 191,
+          "first": 344,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 306,
+          "base_nll": 14.699652847121744,
+          "native_nll": 2.4878550787803295
+        },
+        "B/201": {
+          "n": 408,
+          "hits": 184,
+          "first": 344,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 302,
+          "base_nll": 14.427746111271428,
+          "native_nll": 2.9613712738980267
+        },
+        "B/202": {
+          "n": 408,
+          "hits": 173,
+          "first": 353,
+          "raw_first": 408,
+          "initial_active": 408,
+          "signed_end": 408,
+          "disabled": 0,
+          "reset": 0,
+          "accumulated": 299,
+          "base_nll": 14.427746111271428,
+          "native_nll": 2.944816892564881
+        }
+      }
+    }
+  },
+  "paired_forced_excess": {
+    "A/201": {
+      "v26": {
+        "groups": 32,
+        "mean": -73.35424854026107,
+        "ci95": [
+          -75.57995406461977,
+          -71.060013133326
+        ]
+      },
+      "v30": {
+        "groups": 32,
+        "mean": 2.28210825330002,
+        "ci95": [
+          0.5961734881599098,
+          4.145232670673368
+        ]
+      },
+      "v32": {
+        "groups": 32,
+        "mean": -2.0823517812069636,
+        "ci95": [
+          -2.948636922726161,
+          -1.224518486698295
+        ]
+      },
+      "raw": {
+        "groups": 32,
+        "mean": -1.1090909313671398,
+        "ci95": [
+          -1.5690973265053543,
+          -0.645034197990678
+        ]
+      },
+      "shuffle": {
+        "groups": 32,
+        "mean": 1.5411544401887647,
+        "ci95": [
+          0.6125378179821478,
+          2.5738845726646042
+        ]
+      }
+    },
+    "A/202": {
+      "v26": {
+        "groups": 32,
+        "mean": -66.90335962484748,
+        "ci95": [
+          -69.1078141011325,
+          -64.6265122555184
+        ]
+      },
+      "v30": {
+        "groups": 32,
+        "mean": 2.119250890516364,
+        "ci95": [
+          0.49252640949743276,
+          3.9316889638548114
+        ]
+      },
+      "v32": {
+        "groups": 32,
+        "mean": -2.1811773828443988,
+        "ci95": [
+          -3.1001799634143272,
+          -1.2836624040777789
+        ]
+      },
+      "raw": {
+        "groups": 32,
+        "mean": -1.114914086166289,
+        "ci95": [
+          -1.576415592321733,
+          -0.6474334820754606
+        ]
+      },
+      "shuffle": {
+        "groups": 32,
+        "mean": 1.51256771126595,
+        "ci95": [
+          0.5913645109763793,
+          2.542487371095924
+        ]
+      }
+    },
+    "B/201": {
+      "v26": {
+        "groups": 32,
+        "mean": -73.14126406004173,
+        "ci95": [
+          -75.63378443935993,
+          -70.68008327260196
+        ]
+      },
+      "v30": {
+        "groups": 32,
+        "mean": -2.0829677334835632,
+        "ci95": [
+          -3.930187331340957,
+          -0.4484662099188759
+        ]
+      },
+      "v32": {
+        "groups": 32,
+        "mean": -2.39168477747995,
+        "ci95": [
+          -3.5087054247884453,
+          -1.331724557295673
+        ]
+      },
+      "raw": {
+        "groups": 32,
+        "mean": -0.6761416783806966,
+        "ci95": [
+          -1.1347694814398122,
+          -0.2509216244829257
+        ]
+      },
+      "shuffle": {
+        "groups": 32,
+        "mean": 0.6027526673192078,
+        "ci95": [
+          0.15138310688264953,
+          1.127275673115773
+        ]
+      }
+    },
+    "B/202": {
+      "v26": {
+        "groups": 32,
+        "mean": -65.21897540851926,
+        "ci95": [
+          -68.08835622943377,
+          -62.36474773348263
+        ]
+      },
+      "v30": {
+        "groups": 32,
+        "mean": -2.0478991267349214,
+        "ci95": [
+          -3.875706472671003,
+          -0.45238737986009714
+        ]
+      },
+      "v32": {
+        "groups": 32,
+        "mean": -2.430356857712612,
+        "ci95": [
+          -3.5681457754812014,
+          -1.3420254751156104
+        ]
+      },
+      "raw": {
+        "groups": 32,
+        "mean": -0.6683038081320114,
+        "ci95": [
+          -1.1236143852810785,
+          -0.24425213966736126
+        ]
+      },
+      "shuffle": {
+        "groups": 32,
+        "mean": 0.5873605705418325,
+        "ci95": [
+          0.14556793698596987,
+          1.0944171317235742
+        ]
+      }
+    }
+  },
+  "saturation": {
+    "first_mismatches_by_ordinal": {
+      "0": 236,
+      "1": 412,
+      "2": 173,
+      "3": 61
+    },
+    "at_bound": 0,
+    "errors": 882,
+    "capped_first": 35,
+    "capped_first_correct": 35
+  }
+}
