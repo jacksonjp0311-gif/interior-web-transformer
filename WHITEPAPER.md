@@ -2,7 +2,31 @@
 
 **James Paul Jackson**
 
-December 2026 · Research package v3.1.0 · Technical revision
+December 2026 · Research package v3.2.0 · Technical revision
+
+## v3.2 · Bounded memory influence
+
+**HOLD at Stage 1.** On fresh controlled records a structural stop rule eliminated the observed length errors. The tested native reader still failed to combine reliable expression with preservation under a forced unrelated read. We froze Qwen, the bank, addressing, writer, revision logic and historical readers. The new policies operated only at readout. An independent replay checked the recorded targets, controls, selection and decisions.
+
+### The probability floor and the native constraint
+
+Let $p$ be the unassisted vocabulary distribution, $m$ the v2.6 B_gate distribution and $q=(1-\alpha)p+\alpha m$. Every token satisfies $\log(p_i/q_i)\le-\log(1-\alpha)$. Thus $\alpha\le1-e^{-0.25}$ protects every token at 0.25 nats. For each target and competitor we solved the affine inequality for winning probability and intersected the resulting intervals. A strict win requires a positive margin against every rival. For deterministic top-1, equality is allowed against higher token IDs.
+
+With $\kappa=e^{-0.25}$, every distribution meeting that floor has the form $\kappa p+(1-\kappa)s$ for some distribution $s$. Concentrating the remaining mass on the requested token gives the largest possible winning margin. On the same 48 development queries per seed, the reference mixture was feasible on 44 and this upper envelope was also feasible on 44. The other four were two assignment pairs on unchanged questions. This offline reference never chose a generated token.
+
+On the original additive residual ray, a winning gain existed on all 48 queries per seed. The variational lower bound on worst-token excess ruled out every such gain under that same pointwise requirement on all 48. Thus the original direction imposes a real constraint on the tested development inputs beyond the probability floor alone. This result concerns a specified direction and the simultaneous protection of every token. The mandatory empirical test instead measures mean harm on distinct ordinary prompts. The two questions have different quantifiers. [Full proof and precision limits](research/influence-v3-2/FRONTIER.md)
+
+### Testing different residual directions
+
+Both policies preconditioned the dense read by the regularized covariance of frozen output rows. The span rule bounded the range of logit changes and achieved 0/48 development sequences per seed. Contrast used smooth full-vocabulary competition with a displacement limit of 30% of the current residual norm. It achieved 47/48 per seed but already failed forced preservation on development. The registered fallback selected contrast before either fresh panel was opened. The only emitted tokens came from greedy application of the frozen normalized vocabulary head.
+
+Two independently constructed panels contributed 24 base contexts, repeated under reciprocal assignments, related questions and two frozen seeds. Contrast produced **1,477/1,632** exact sequences, compared with 1,632 for B_gate and 1,050 for v3.0. All raw primary directions were readable and swapped, empty and reset controls had zero primary hits. Contrast first failed at token one in 143 sequences and token two in 12. The cap bound at every first mismatch and also at 95 correct first tokens. This descriptive association does not establish a causal repair. Per-task revision and capacity tests failed despite pooled accuracy above 90%.
+
+The ten v3.1 singleton overruns came from negative interference in the ridge end coordinate. Checking valid next-ordinal membership used no new persistent bytes. On fresh capacity loads, the candidate reached the intended length on 1,376/1,376 singleton and 328/328 ordered observations. Only 282 ordered answers were exact. At 61 singleton slots even the raw first winner was wrong on five visits, a distinct high-load limitation. These nested probes share a single pool per panel.
+
+The automatic interface left ordinary target loss unchanged on 64 prompts under two seeds. Forcing the actual donor displacement onto those prompts raised contrast loss by 3.61–8.67 mean nats per stratum, exceeding the 0.25-nat gate in every stratum. B_gate incurred more harm and v3.0 less. No reader met every mandatory gate. This supports a narrow stopping result and leaves a jointly reliable influence policy unresolved. The evidence does not establish unrestricted language generalization, efficiency, portability or production readiness.
+
+[Preregistration](research/influence-v3-2/PREREGISTRATION.md) · [Results](research/influence-v3-2/RESULTS.md) · [Native derivation](research/influence-v3-2/MATH.md) · [Decision ledger](research/influence-v3-2/QUALIFICATION.md) · [Resources](research/influence-v3-2/COSTS.md) · [Replay](research/influence-v3-2/REPLAY.md)
 
 ## v3.1 · Read strength and the cost of a misplaced read
 

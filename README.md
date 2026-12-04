@@ -1,5 +1,38 @@
 # Interior Web Transformer
 
+**James Paul Jackson · v3.2.0 · HOLD at human review**
+
+Interior Web Transformer studies bounded numerical memory for a frozen transformer after a genuine context reset. This release tests whether stored information can influence native generation enough for recall while limiting the cost of a misplaced read.
+
+### What v3.2 established
+
+The new stopping rule used existing address membership. It ended **328/328** fresh ordered-load answers at the intended length. **282/328** sequences were entirely correct. The selected reader fell short on expression and forced preservation.
+
+| Same fresh synthetic queries | v2.6 B_gate | v3.0 | v3.2 contrast |
+|---|---:|---:|---:|
+| Primary native exact | 1,632/1,632 | 1,050/1,632 | 1,477/1,632 |
+| Automatic ordinary-language loss change | 0 | 0 | 0 |
+| Forced mean excess NLL across strata | 71.67–80.71 | 1.02–3.67 | 3.61–8.67 |
+
+The 1,632 observations repeat 24 independent contexts. Every reader exceeded the 0.25-nat forced ceiling. The probability mixture was an offline mathematical reference only. Broader qualification and second-backbone testing remain blocked.
+
+[Results](research/influence-v3-2/RESULTS.md) · [White paper](WHITEPAPER.md) · [Probability limits](research/influence-v3-2/FRONTIER.md) · [Native policies](research/influence-v3-2/MATH.md) · [Stopping](research/influence-v3-2/STOP.md) · [Decision ledger](research/influence-v3-2/QUALIFICATION.md)
+
+[Preregistration](research/influence-v3-2/PREREGISTRATION.md) · [Fresh panels](research/influence-v3-2/DATA.md) · [Raw evidence](research/influence-v3-2/results/seal/) · [Costs and hashes](research/influence-v3-2/COSTS.md) · [Reproduction](research/influence-v3-2/REPLAY.md)
+
+### Verify without private weights
+
+Run with Python and NumPy from a full review-branch clone.
+
+```sh
+python -B research/influence-v3-2/replay32.py --history
+python -B research/influence-v3-2/ledger32.py --check
+```
+
+## v3.1 historical review
+
+Use commit `83afc3e9d2f7e524f5d8949504c82f20113f5798` in a separate checkout for the following historical Git checks.
+
 **James Paul Jackson · v3.1.0 · HOLD at human review**
 
 Interior Web Transformer tests whether a frozen language model can answer from a bounded numerical state after its text context resets. The current interface stores up to 61 ordered token slots, revises bindings and suppresses stale reads. This study compares two frozen readers on the same states.

@@ -1,0 +1,14 @@
+{
+  "protocol_commit": "97dd17c553f3666a0326a039eaa94bf3ca5f9e2d",
+  "panel_hashes": {
+    "A.json": "4240196e2d86d5fca15f677008e1e5cc4cb0124a2f26492d58797c621c63bfb8",
+    "B.json": "4c6975bd5279fbaf512f40cfcab3dbcda020d9f176730f0494710e0c1b01eb44"
+  },
+  "inherited_sha256": "be5e48f75c9e5bcf4552a2d4d324cc2a927fd291dba45644dc2c5c646c127f5c",
+  "controller_files": {
+    "201": "6f32f7410f78ded202472940f7309e56eeeabceb22ced7623286f050d948165a",
+    "202": "3b2ee940594a251299f51d34d5a72b450fff14059c4884f4821378679ffa7c12"
+  },
+  "bank_payload": 515684,
+  "cursor_bytes": 1
+}

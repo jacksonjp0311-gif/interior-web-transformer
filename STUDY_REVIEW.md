@@ -1,5 +1,9 @@
 # Study review checkpoint
 
+## v3.2.0 · HOLD at Stage 1
+
+Structural termination reached the correct length on all fresh capacity trials. Contrast missed 155 primary sequences, failed per-task and load requirements, and exceeded the genuine forced 0.25-nat limit in every stratum. The mathematical exclusion applies to the original additive ray under the stronger all-token requirement. Broader and second-backbone testing remained blocked. Human review precedes further evaluation or merge. [Results](research/influence-v3-2/RESULTS.md) · [Ledger](research/influence-v3-2/QUALIFICATION.md) · [Replay](research/influence-v3-2/REPLAY.md)
+
 ## v3.1.0 · HOLD at Stage 1
 
 The authentic v2.6 replay matched every registered trace. The additive gain was insufficient on all 344 archived misses. B_gate recovered every fresh primary sequence through the common interface, but forced language preservation failed for both readers. The 61-slot stress also found ten shared stop-signal failures. No tested reader passed all gates. Human review precedes any new campaign or merge. [Results](research/readout-v3-1/RESULTS.md) · [Ledger](research/readout-v3-1/QUALIFICATION.md) · [Replay](research/readout-v3-1/REPLAY.md)
