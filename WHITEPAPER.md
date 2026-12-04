@@ -2,7 +2,33 @@
 
 **James Paul Jackson**
 
-December 2026 · Research package v3.0 · Technical revision
+December 2026 · Research package v3.1.0 · Technical revision
+
+## v3.1 · Read strength and the cost of a misplaced read
+
+**HOLD.** We tested whether the same frozen numerical memory could support unrestricted ordered recall after a reset while meeting the original language-preservation criteria. We froze both readers and the full Qwen, writer, addressing and revision stack. A replay of the original v2.6 system matched all 1,824 historical primary traces, including three errors on 1,632 positive questions. To isolate the reader, both arms then used the same v3.0 parser, quarantine logic and 515,684-byte numerical stream. Reset checks across two histories gave identical full-vocabulary logits and matched the attention and recurrent checks.
+
+### A first-token failure with a correct raw direction
+
+For the additive reader, let $h$ denote the query residual and $r$ the bank read. With frozen RMS multiplier $D$, output matrix $W$ and positive normalization constant $\varepsilon$, define $A=WDh$ and $B=WDr$. The head computes
+
+$$
+L(b)=\frac{A+bB}{\sqrt{\operatorname{mean}((h+br)^2)+\varepsilon}}.
+$$
+
+The common positive denominator cancels for ranking. Each competitor imposes a half-line constraint on $b$ with a strict endpoint when the competitor wins ties. Intersecting those constraints with the actual cap gives the answer’s winning interval. Normalization still matters for loss. The historical blend also attenuates the base residual, so we retained both of its actual coefficients in the tests. [Derivation, cap, ties and precision](research/readout-v3-1/MATH.md)
+
+We reconstructed all 344 archived v3.0 first-token errors. Every read was routed and its raw winner was the requested token. Every applied gain fell below the first winning threshold. On each fixed query, the capped additive forward and the historical blend each recovered that first token. The median applied gain was 0.05775 and the median threshold was 0.07417. These selected counterfactuals localize a read-strength failure against output competition. They do not estimate prospective sequence recall.
+
+### No joint qualification on the tested interface
+
+The paired development sweep compared 65 fractions of each query’s strength cap, transplanting exactly the same scalar to unrelated prose. Both seeds reached the 90% first-token criterion from 4/64 upward. The upper 95% limit for excess target loss stayed at or below 0.25 nats only through 1/64 and 2/64 respectively. Seven of twelve loss curves per seed were nonmonotone. Two pairs per seed admitted individual overlap. We found no jointly qualifying sampled fraction in either seed. Other policies and unsampled strengths remain unresolved.
+
+On fresh marked tasks, B_gate achieved **1,632/1,632** unrestricted positive sequences and v3.0 achieved **1,184/1,632**. Swapped, empty and explicitly reset controls had zero primary hits. The two panels contribute 24 independent contexts, with repeated assignments, questions and frozen seeds. All 448 fresh v3.0 misses started at token one. In the separate 61-slot test both readers overran ten singleton values when the signed stop read was negative. These load measurements share one nested pool per panel.
+
+Neither reader activated automatically on the 64 ordinary prompts repeated under two seeds, leaving target loss unchanged. Transplanting an actual donor read into each prompt raised mean loss by 69.25–78.68 nats for B_gate and 2.08–2.41 for v3.0 across strata. Every upper confidence bound exceeded the original 0.25-nat ceiling. Forced injection tests the consequences of a misplaced read. Its frequency in ordinary use remains unknown. The stronger reader therefore demonstrates bank-dependent native recall within a controlled grammar while failing mandatory preservation. Broader qualification remains closed pending human review.
+
+[Preregistration](research/readout-v3-1/PREREGISTRATION.md) · [Results and limitations](research/readout-v3-1/RESULTS.md) · [Paired ledger](research/readout-v3-1/QUALIFICATION.md) · [Resources](research/readout-v3-1/COSTS.md) · [Replay](research/readout-v3-1/REPLAY.md)
 
 ## v3.0 · When a correct memory read fails to become the answer
 

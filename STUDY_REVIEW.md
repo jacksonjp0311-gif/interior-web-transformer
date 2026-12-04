@@ -1,5 +1,9 @@
 # Study review checkpoint
 
+## v3.1.0 · HOLD at Stage 1
+
+The authentic v2.6 replay matched every registered trace. The additive gain was insufficient on all 344 archived misses. B_gate recovered every fresh primary sequence through the common interface, but forced language preservation failed for both readers. The 61-slot stress also found ten shared stop-signal failures. No tested reader passed all gates. Human review precedes any new campaign or merge. [Results](research/readout-v3-1/RESULTS.md) · [Ledger](research/readout-v3-1/QUALIFICATION.md) · [Replay](research/readout-v3-1/REPLAY.md)
+
 ## v3.0 · HOLD at Stage 1
 
 The numerical raw read was exact on the primary fresh positives. The additive blend failed native expression on 344 of those sequences, and forced preservation failed in every stratum. All malformed replacements blocked stale reads. A subsequent valid commit did not guarantee the correct native answer. The same historical primary tasks also showed a substantial regression from v2.6. [Results](research/qualification-v3-0/RESULTS.md) · [Ledger](research/qualification-v3-0/QUALIFICATION.md)

@@ -1,0 +1,5 @@
+.gitattributes -text
+# Preserve the native Windows line endings of these original worker receipts.
+older.json whitespace=cr-at-eol
+seal/failures.jsonl whitespace=cr-at-eol
+seal/historical.jsonl whitespace=cr-at-eol

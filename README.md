@@ -1,5 +1,37 @@
 # Interior Web Transformer
 
+**James Paul Jackson · v3.1.0 · HOLD at human review**
+
+Interior Web Transformer tests whether a frozen language model can answer from a bounded numerical state after its text context resets. The current interface stores up to 61 ordered token slots, revises bindings and suppresses stale reads. This study compares two frozen readers on the same states.
+
+### What the comparison established
+
+All **344 archived first-token failures** had an active route and a correct raw read. The applied strength was too low to beat the strongest competing output. Raising it within the existing cap recovered those first tokens in an offline diagnostic.
+
+| Fresh marked records | v2.6 B_gate | v3.0 controller |
+|---|---:|---:|
+| Exact positive answers | 1,632/1,632 | 1,184/1,632 |
+| Automatic ordinary-language loss change | 0 | 0 |
+| Forced mean excess loss across strata | 69.25–78.68 nats | 2.08–2.41 nats |
+| Complete Stage 1 | HOLD | HOLD |
+
+The 1,632 answers repeat 24 independent contexts under two assignments, related questions and two frozen seeds. The loss ceiling applies to the upper confidence limit, at 0.25 nats. Both readers exceeded it in every stratum. Neither qualifies for broader use.
+
+[Results](research/readout-v3-1/RESULTS.md) · [White paper](WHITEPAPER.md) · [Math](research/readout-v3-1/MATH.md) · [Decision ledger](research/readout-v3-1/QUALIFICATION.md) · [Preregistration](research/readout-v3-1/PREREGISTRATION.md) · [Data](research/readout-v3-1/DATA.md) · [Raw evidence](research/readout-v3-1/results/seal/) · [Costs and hashes](research/readout-v3-1/COSTS.md) · [Reproduction](research/readout-v3-1/REPLAY.md)
+
+### Verify the current evidence
+
+Use Python and NumPy from a full review-branch clone.
+
+```sh
+python -B research/readout-v3-1/replay31.py --history
+python -B research/readout-v3-1/ledger31.py --check
+```
+
+## v3.0 historical review
+
+Run that version’s history check in a separate checkout at `a1fcfc1057184acac2755b3defed006fdf2402e8`.
+
 **James Paul Jackson** · **v3.0 qualification · HOLD**
 
 Interior Web Transformer studies whether a frozen language model can use a bounded numerical memory after its text context has been reset. The current system stores up to 61 ordered token slots, replaces whole bindings and suppresses stale answers after rejected updates.
